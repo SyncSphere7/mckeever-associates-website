@@ -1,0 +1,67 @@
+import { Shield, Heart, Lightbulb } from "lucide-react";
+import Layout from "@/components/Layout";
+import { COMPANY_NAME, LEGAL_NAME } from "@/constants/contact";
+
+const VALUES = [
+  { icon: Shield, title: "Professionalism", description: "We handle every client's work with the same diligence and attention to detail, regardless of size." },
+  { icon: Heart, title: "Integrity", description: "Transparent pricing, honest timelines, and no hidden charges. We tell you what to expect upfront." },
+  { icon: Lightbulb, title: "Simplicity", description: "Government processes can be confusing — we break them down into plain language so you always know what's happening." },
+];
+
+const About = () => (
+  <Layout>
+    <section className="py-16">
+      <div className="container mx-auto max-w-3xl text-center">
+        <h1 className="font-display text-4xl font-bold">About Us</h1>
+        <p className="mt-4 text-lg text-muted-foreground">
+          Helping Ugandan entrepreneurs navigate government compliance since 2012.
+        </p>
+      </div>
+    </section>
+
+    {/* Story */}
+    <section className="border-t border-border bg-card py-16">
+      <div className="container mx-auto max-w-3xl">
+        <h2 className="mb-6 font-display text-2xl font-bold">Our Story</h2>
+        <div className="space-y-4 text-foreground/90 leading-relaxed">
+          <p>
+            {COMPANY_NAME} was founded with a simple mission: make business registration and tax compliance accessible to every Ugandan entrepreneur. Over 12 years later, that mission hasn't changed.
+          </p>
+          <p>
+            We've helped hundreds of businesses register with URSB, stay compliant with URA, and obtain their KCCA trading licences. From sole proprietors opening their first shop to established companies restructuring their tax affairs, we bring the same level of care and professionalism to every client.
+          </p>
+          <p>
+            Our team understands that government paperwork can feel overwhelming — especially when you'd rather be running your business. That's why we handle the process end‑to‑end, explaining every step in clear, simple language.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    {/* Mission & Values */}
+    <section className="border-t border-border py-16">
+      <div className="container">
+        <h2 className="mb-10 text-center font-display text-2xl font-bold">Our Values</h2>
+        <div className="grid gap-8 md:grid-cols-3">
+          {VALUES.map((v) => (
+            <div key={v.title} className="text-center">
+              <v.icon className="mx-auto mb-4 h-10 w-10 text-primary" />
+              <h3 className="font-display text-lg font-semibold">{v.title}</h3>
+              <p className="mt-2 text-sm text-muted-foreground">{v.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {/* Legal Note */}
+    <section className="border-t border-border bg-card py-12">
+      <div className="container text-center">
+        <p className="text-sm text-muted-foreground">
+          {COMPANY_NAME} is the trading name of <strong>{LEGAL_NAME}</strong>, a URSB‑registered Ugandan business.
+        </p>
+      </div>
+    </section>
+  </Layout>
+);
+
+export default About;
