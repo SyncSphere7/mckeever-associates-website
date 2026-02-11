@@ -1,4 +1,5 @@
 import Layout from "@/components/Layout";
+import ScrollReveal from "@/components/ScrollReveal";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const FAQS = [
@@ -36,19 +37,23 @@ const FAQsPage = () => (
   <Layout>
     <section className="py-16">
       <div className="container mx-auto max-w-3xl">
-        <h1 className="text-center font-display text-4xl font-bold">Frequently Asked Questions</h1>
-        <p className="mt-4 text-center text-lg text-muted-foreground">
-          Answers to common questions about our services, pricing and processes.
-        </p>
+        <ScrollReveal>
+          <h1 className="text-center font-display text-4xl font-bold">Frequently Asked Questions</h1>
+          <p className="mt-4 text-center text-lg text-muted-foreground">
+            Answers to common questions about our services, pricing and processes.
+          </p>
+        </ScrollReveal>
 
-        <Accordion type="single" collapsible className="mt-10">
-          {FAQS.map((faq, i) => (
-            <AccordionItem key={i} value={`faq-${i}`}>
-              <AccordionTrigger className="text-left font-display">{faq.q}</AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">{faq.a}</AccordionContent>
-            </AccordionItem>
-          ))}
-        </Accordion>
+        <ScrollReveal delay={0.1}>
+          <Accordion type="single" collapsible className="mt-10">
+            {FAQS.map((faq, i) => (
+              <AccordionItem key={i} value={`faq-${i}`}>
+                <AccordionTrigger className="text-left font-display">{faq.q}</AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">{faq.a}</AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </ScrollReveal>
       </div>
     </section>
   </Layout>
