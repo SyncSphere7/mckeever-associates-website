@@ -46,7 +46,7 @@ const WHY_US = [
 ];
 
 const STEPS = [
-  { step: "1", title: "Talk to us on WhatsApp", description: "Tell us what you need and we'll give you a clear quote." },
+  { step: "1", title: "Get in touch", description: "WhatsApp us, call us on +256-787-308-564, or visit our offices at Padre Pio House, 4th Floor, Lumumba Avenue. Office visits are STRICTLY by appointment." },
   { step: "2", title: "We prepare & submit documents", description: "We handle all forms, applications and follow‑ups." },
   { step: "3", title: "You receive certificates", description: "Licences, tax confirmations and certificates delivered to you." },
 ];
@@ -192,7 +192,7 @@ const Index = () => {
               Ready to register your business or clear your URA taxes?
             </h2>
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-              <Button size="lg" variant="outline" className="mt-6 gap-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+              <Button size="lg" className="mt-6 gap-2 bg-primary-foreground text-primary hover:bg-primary-foreground/90">
                 <MessageCircle className="h-5 w-5" /> Request a Free Consultation
               </Button>
             </a>
