@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { MessageCircle, Phone, MapPin, Clock } from "lucide-react";
+import { MessageCircle, Phone, MapPin, Clock, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -8,7 +8,7 @@ import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
-import { WHATSAPP_LINK, PHONE_NUMBER, LOCATION, OPENING_HOURS } from "@/constants/contact";
+import { WHATSAPP_LINK, PHONE_NUMBER, LOCATION, OPENING_HOURS, EMAIL } from "@/constants/contact";
 
 const SERVICES = [
   "Business Name Registration",
@@ -27,9 +27,16 @@ const Contact = () => {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitting(true);
+    const form = e.target as HTMLFormElement;
+    const formData = new FormData(form);
+    const subject = encodeURIComponent(`New enquiry: ${formData.get("service") || "General"}`);
+    const body = encodeURIComponent(
+      `Name: ${formData.get("name")}\nPhone: ${formData.get("phone")}\nEmail: ${formData.get("email") || "N/A"}\nService: ${formData.get("service") || "N/A"}\n\nMessage:\n${formData.get("message")}`
+    );
+    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
     setTimeout(() => {
-      toast({ title: "Message sent!", description: "We'll get back to you within 24 hours." });
-      (e.target as HTMLFormElement).reset();
+      toast({ title: "Opening your email client", description: "Your message details have been pre-filled. Just hit send!" });
+      form.reset();
       setSubmitting(false);
     }, 800);
   };
@@ -131,7 +138,15 @@ const Contact = () => {
                       <p className="font-semibold">Opening Hours</p>
                       <p className="text-sm text-muted-foreground">{OPENING_HOURS}</p>
                     </div>
-                  </div>
+                </div>
+
+                  <a href={`mailto:${EMAIL}`} className="flex items-center gap-4 rounded-lg border border-border bg-card p-4 transition-shadow hover:shadow-md">
+                    <Mail className="h-8 w-8 text-primary" />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <p className="text-sm text-muted-foreground">{EMAIL}</p>
+                    </div>
+                  </a>
                 </div>
               </div>
             </ScrollReveal>
