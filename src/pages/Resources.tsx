@@ -1,6 +1,7 @@
 import { ArrowRight, Calendar } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
+import ScrollReveal from "@/components/ScrollReveal";
 
 const ARTICLES = [
   {
@@ -28,30 +29,34 @@ const ARTICLES = [
 const Resources = () => (
   <Layout>
     <section className="py-16">
-      <div className="container mx-auto max-w-3xl text-center">
-        <h1 className="font-display text-4xl font-bold">Resources</h1>
-        <p className="mt-4 text-lg text-muted-foreground">
-          Guides and articles to help you understand business registration, tax compliance, and trading licences in Uganda.
-        </p>
-      </div>
+      <ScrollReveal>
+        <div className="container mx-auto max-w-3xl text-center">
+          <h1 className="font-display text-4xl font-bold">Resources</h1>
+          <p className="mt-4 text-lg text-muted-foreground">
+            Guides and articles to help you understand business registration, tax compliance, and trading licences in Uganda.
+          </p>
+        </div>
+      </ScrollReveal>
     </section>
 
     <section className="border-t border-border py-16">
       <div className="container">
         <div className="grid gap-6 sm:grid-cols-2">
-          {ARTICLES.map((article) => (
-            <Card key={article.title} className="transition-shadow hover:shadow-md">
-              <CardContent className="p-6">
-                <div className="mb-3 flex items-center gap-2 text-xs text-muted-foreground">
-                  <Calendar className="h-3 w-3" /> {article.date}
-                </div>
-                <h3 className="font-display text-lg font-semibold">{article.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{article.excerpt}</p>
-                <p className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary cursor-pointer hover:underline">
-                  Read more <ArrowRight className="h-3 w-3" />
-                </p>
-              </CardContent>
-            </Card>
+          {ARTICLES.map((article, i) => (
+            <ScrollReveal key={article.title} delay={i * 0.1}>
+              <Card className="h-full transition-shadow hover:shadow-md">
+                <CardContent className="p-6">
+                  <div className="mb-3 flex items-center gap-2 text-xs text-muted-foreground">
+                    <Calendar className="h-3 w-3" /> {article.date}
+                  </div>
+                  <h3 className="font-display text-lg font-semibold">{article.title}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{article.excerpt}</p>
+                  <p className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary cursor-pointer hover:underline">
+                    Read more <ArrowRight className="h-3 w-3" />
+                  </p>
+                </CardContent>
+              </Card>
+            </ScrollReveal>
           ))}
         </div>
       </div>

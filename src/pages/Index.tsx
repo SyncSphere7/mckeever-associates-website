@@ -3,6 +3,7 @@ import { MessageCircle, FileText, Building2, Receipt, Store, CheckCircle, ArrowR
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
+import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK } from "@/constants/contact";
 import logo from "@/assets/logo.png";
 
@@ -62,48 +63,54 @@ const Index = () => {
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="container">
-          <div className="mx-auto max-w-3xl text-center">
-            <img src={logo} alt="Mckeever & Associates" className="mx-auto mb-8 h-20 md:h-24" />
-            <h1 className="font-display text-4xl font-bold leading-tight tracking-tight md:text-5xl lg:text-6xl">
-              Business Registration & Tax Compliance, Done For You.
-            </h1>
-            <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
-              Mckeever & Associates helps Ugandan entrepreneurs handle URSB registrations, URA taxes and KCCA trading licences so they can focus on running the business.
-            </p>
-            <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-              <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-                <Button size="lg" className="gap-2">
-                  <MessageCircle className="h-5 w-5" /> WhatsApp Us Now
-                </Button>
-              </a>
-              <Link to="/services">
-                <Button size="lg" variant="outline" className="gap-2">
-                  View Services & Pricing <ArrowRight className="h-4 w-4" />
-                </Button>
-              </Link>
+          <ScrollReveal>
+            <div className="mx-auto max-w-3xl text-center">
+              <img src={logo} alt="Mckeever & Associates" className="mx-auto mb-8 h-20 md:h-24" />
+              <h1 className="font-display text-4xl font-bold leading-tight tracking-tight md:text-5xl lg:text-6xl">
+                Business Registration & Tax Compliance, Done For You.
+              </h1>
+              <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
+                Mckeever & Associates helps Ugandan entrepreneurs handle URSB registrations, URA taxes and KCCA trading licences so they can focus on running the business.
+              </p>
+              <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+                <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+                  <Button size="lg" className="gap-2">
+                    <MessageCircle className="h-5 w-5" /> WhatsApp Us Now
+                  </Button>
+                </a>
+                <Link to="/services">
+                  <Button size="lg" variant="outline" className="gap-2">
+                    View Services & Pricing <ArrowRight className="h-4 w-4" />
+                  </Button>
+                </Link>
+              </div>
+              <p className="mt-4 text-sm text-muted-foreground">Serving businesses in Kampala and across Uganda.</p>
             </div>
-            <p className="mt-4 text-sm text-muted-foreground">Serving businesses in Kampala and across Uganda.</p>
-          </div>
+          </ScrollReveal>
         </div>
       </section>
 
       {/* Services Cards */}
       <section className="border-t border-border py-16">
         <div className="container">
-          <h2 className="mb-10 text-center font-display text-3xl font-bold">Our Key Services</h2>
+          <ScrollReveal>
+            <h2 className="mb-10 text-center font-display text-3xl font-bold">Our Key Services</h2>
+          </ScrollReveal>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {SERVICES.map((s) => (
-              <Card key={s.title} className="transition-shadow hover:shadow-md">
-                <CardContent className="p-6">
-                  <s.icon className="mb-4 h-8 w-8 text-primary" />
-                  <h3 className="font-display text-lg font-semibold">{s.title}</h3>
-                  <p className="mt-1 text-sm font-semibold text-primary">{s.price}</p>
-                  <p className="mt-3 text-sm text-muted-foreground">{s.description}</p>
-                  <Link to={s.link} className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
-                    Learn more <ArrowRight className="h-3 w-3" />
-                  </Link>
-                </CardContent>
-              </Card>
+            {SERVICES.map((s, i) => (
+              <ScrollReveal key={s.title} delay={i * 0.1}>
+                <Card className="h-full transition-shadow hover:shadow-md">
+                  <CardContent className="p-6">
+                    <s.icon className="mb-4 h-8 w-8 text-primary" />
+                    <h3 className="font-display text-lg font-semibold">{s.title}</h3>
+                    <p className="mt-1 text-sm font-semibold text-primary">{s.price}</p>
+                    <p className="mt-3 text-sm text-muted-foreground">{s.description}</p>
+                    <Link to={s.link} className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+                      Learn more <ArrowRight className="h-3 w-3" />
+                    </Link>
+                  </CardContent>
+                </Card>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -112,13 +119,17 @@ const Index = () => {
       {/* Why Choose Us */}
       <section className="bg-card py-16">
         <div className="container">
-          <h2 className="mb-10 text-center font-display text-3xl font-bold">Why Choose Us</h2>
+          <ScrollReveal>
+            <h2 className="mb-10 text-center font-display text-3xl font-bold">Why Choose Us</h2>
+          </ScrollReveal>
           <div className="mx-auto grid max-w-3xl gap-6 sm:grid-cols-2">
-            {WHY_US.map((item) => (
-              <div key={item.text} className="flex gap-4">
-                <item.icon className="mt-0.5 h-6 w-6 shrink-0 text-primary" />
-                <p className="text-foreground">{item.text}</p>
-              </div>
+            {WHY_US.map((item, i) => (
+              <ScrollReveal key={item.text} delay={i * 0.1}>
+                <div className="flex gap-4">
+                  <item.icon className="mt-0.5 h-6 w-6 shrink-0 text-primary" />
+                  <p className="text-foreground">{item.text}</p>
+                </div>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -127,16 +138,20 @@ const Index = () => {
       {/* 3-Step Process */}
       <section className="border-t border-border py-16">
         <div className="container">
-          <h2 className="mb-10 text-center font-display text-3xl font-bold">How It Works</h2>
+          <ScrollReveal>
+            <h2 className="mb-10 text-center font-display text-3xl font-bold">How It Works</h2>
+          </ScrollReveal>
           <div className="grid gap-8 md:grid-cols-3">
-            {STEPS.map((s) => (
-              <div key={s.step} className="text-center">
-                <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-lg font-bold text-primary-foreground">
-                  {s.step}
+            {STEPS.map((s, i) => (
+              <ScrollReveal key={s.step} delay={i * 0.15}>
+                <div className="text-center">
+                  <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-lg font-bold text-primary-foreground">
+                    {s.step}
+                  </div>
+                  <h3 className="font-display text-lg font-semibold">{s.title}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{s.description}</p>
                 </div>
-                <h3 className="font-display text-lg font-semibold">{s.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{s.description}</p>
-              </div>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -145,21 +160,25 @@ const Index = () => {
       {/* Testimonials */}
       <section className="bg-card py-16">
         <div className="container">
-          <h2 className="mb-10 text-center font-display text-3xl font-bold">What Our Clients Say</h2>
+          <ScrollReveal>
+            <h2 className="mb-10 text-center font-display text-3xl font-bold">What Our Clients Say</h2>
+          </ScrollReveal>
           <div className="grid gap-6 md:grid-cols-3">
-            {TESTIMONIALS.map((t) => (
-              <Card key={t.name}>
-                <CardContent className="p-6">
-                  <div className="mb-3 flex gap-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 fill-primary text-primary" />
-                    ))}
-                  </div>
-                  <p className="text-sm italic text-foreground">"{t.quote}"</p>
-                  <p className="mt-4 text-sm font-semibold">{t.name}</p>
-                  <p className="text-xs text-muted-foreground">{t.role}</p>
-                </CardContent>
-              </Card>
+            {TESTIMONIALS.map((t, i) => (
+              <ScrollReveal key={t.name} delay={i * 0.1}>
+                <Card className="h-full">
+                  <CardContent className="p-6">
+                    <div className="mb-3 flex gap-1">
+                      {[...Array(5)].map((_, j) => (
+                        <Star key={j} className="h-4 w-4 fill-primary text-primary" />
+                      ))}
+                    </div>
+                    <p className="text-sm italic text-foreground">"{t.quote}"</p>
+                    <p className="mt-4 text-sm font-semibold">{t.name}</p>
+                    <p className="text-xs text-muted-foreground">{t.role}</p>
+                  </CardContent>
+                </Card>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -167,16 +186,18 @@ const Index = () => {
 
       {/* CTA Strip */}
       <section className="bg-primary py-12">
-        <div className="container text-center">
-          <h2 className="font-display text-2xl font-bold text-primary-foreground md:text-3xl">
-            Ready to register your business or clear your URA taxes?
-          </h2>
-          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-            <Button size="lg" variant="outline" className="mt-6 gap-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
-              <MessageCircle className="h-5 w-5" /> Request a Free Consultation
-            </Button>
-          </a>
-        </div>
+        <ScrollReveal>
+          <div className="container text-center">
+            <h2 className="font-display text-2xl font-bold text-primary-foreground md:text-3xl">
+              Ready to register your business or clear your URA taxes?
+            </h2>
+            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+              <Button size="lg" variant="outline" className="mt-6 gap-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+                <MessageCircle className="h-5 w-5" /> Request a Free Consultation
+              </Button>
+            </a>
+          </div>
+        </ScrollReveal>
       </section>
     </Layout>
   );

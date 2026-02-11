@@ -7,6 +7,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import Layout from "@/components/Layout";
+import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK, PHONE_NUMBER, LOCATION, OPENING_HOURS } from "@/constants/contact";
 
 const SERVICES = [
@@ -36,98 +37,104 @@ const Contact = () => {
   return (
     <Layout>
       <section className="py-16">
-        <div className="container mx-auto max-w-3xl text-center">
-          <h1 className="font-display text-4xl font-bold">Contact Us</h1>
-          <p className="mt-4 text-lg text-muted-foreground">
-            Get in touch — we'd love to help with your business registration, taxes or licences.
-          </p>
-        </div>
+        <ScrollReveal>
+          <div className="container mx-auto max-w-3xl text-center">
+            <h1 className="font-display text-4xl font-bold">Contact Us</h1>
+            <p className="mt-4 text-lg text-muted-foreground">
+              Get in touch — we'd love to help with your business registration, taxes or licences.
+            </p>
+          </div>
+        </ScrollReveal>
       </section>
 
       <section className="border-t border-border py-16">
         <div className="container">
           <div className="grid gap-12 md:grid-cols-2">
             {/* Form */}
-            <div>
-              <h2 className="mb-6 font-display text-2xl font-bold">Send Us a Message</h2>
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div>
-                  <Label htmlFor="name">Full Name</Label>
-                  <Input id="name" name="name" required maxLength={100} placeholder="Your full name" className="mt-1" />
-                </div>
-                <div>
-                  <Label htmlFor="phone">Phone Number</Label>
-                  <Input id="phone" name="phone" type="tel" required maxLength={20} placeholder="+256 7XX XXX XXX" className="mt-1" />
-                </div>
-                <div>
-                  <Label htmlFor="email">Email Address</Label>
-                  <Input id="email" name="email" type="email" maxLength={255} placeholder="you@example.com" className="mt-1" />
-                </div>
-                <div>
-                  <Label htmlFor="service">Preferred Service</Label>
-                  <Select name="service">
-                    <SelectTrigger className="mt-1">
-                      <SelectValue placeholder="Select a service" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      {SERVICES.map((s) => (
-                        <SelectItem key={s} value={s}>{s}</SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
-                </div>
-                <div>
-                  <Label htmlFor="message">Message</Label>
-                  <Textarea id="message" name="message" required maxLength={1000} rows={4} placeholder="How can we help you?" className="mt-1" />
-                </div>
-                <Button type="submit" disabled={submitting} className="w-full">
-                  {submitting ? "Sending…" : "Send Message"}
-                </Button>
-              </form>
-            </div>
+            <ScrollReveal>
+              <div>
+                <h2 className="mb-6 font-display text-2xl font-bold">Send Us a Message</h2>
+                <form onSubmit={handleSubmit} className="space-y-4">
+                  <div>
+                    <Label htmlFor="name">Full Name</Label>
+                    <Input id="name" name="name" required maxLength={100} placeholder="Your full name" className="mt-1" />
+                  </div>
+                  <div>
+                    <Label htmlFor="phone">Phone Number</Label>
+                    <Input id="phone" name="phone" type="tel" required maxLength={20} placeholder="+256 7XX XXX XXX" className="mt-1" />
+                  </div>
+                  <div>
+                    <Label htmlFor="email">Email Address</Label>
+                    <Input id="email" name="email" type="email" maxLength={255} placeholder="you@example.com" className="mt-1" />
+                  </div>
+                  <div>
+                    <Label htmlFor="service">Preferred Service</Label>
+                    <Select name="service">
+                      <SelectTrigger className="mt-1">
+                        <SelectValue placeholder="Select a service" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {SERVICES.map((s) => (
+                          <SelectItem key={s} value={s}>{s}</SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
+                  <div>
+                    <Label htmlFor="message">Message</Label>
+                    <Textarea id="message" name="message" required maxLength={1000} rows={4} placeholder="How can we help you?" className="mt-1" />
+                  </div>
+                  <Button type="submit" disabled={submitting} className="w-full">
+                    {submitting ? "Sending…" : "Send Message"}
+                  </Button>
+                </form>
+              </div>
+            </ScrollReveal>
 
             {/* Contact Info */}
-            <div>
-              <h2 className="mb-6 font-display text-2xl font-bold">Other Ways to Reach Us</h2>
-              <div className="space-y-6">
-                <a
-                  href={WHATSAPP_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-4 rounded-lg border border-border bg-card p-4 transition-shadow hover:shadow-md"
-                >
-                  <MessageCircle className="h-8 w-8 text-primary" />
-                  <div>
-                    <p className="font-semibold">WhatsApp</p>
-                    <p className="text-sm text-muted-foreground">Chat with us instantly</p>
-                  </div>
-                </a>
+            <ScrollReveal delay={0.15}>
+              <div>
+                <h2 className="mb-6 font-display text-2xl font-bold">Other Ways to Reach Us</h2>
+                <div className="space-y-6">
+                  <a
+                    href={WHATSAPP_LINK}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-4 rounded-lg border border-border bg-card p-4 transition-shadow hover:shadow-md"
+                  >
+                    <MessageCircle className="h-8 w-8 text-primary" />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <p className="text-sm text-muted-foreground">Chat with us instantly</p>
+                    </div>
+                  </a>
 
-                <div className="flex items-center gap-4 rounded-lg border border-border bg-card p-4">
-                  <Phone className="h-8 w-8 text-primary" />
-                  <div>
-                    <p className="font-semibold">Phone</p>
-                    <p className="text-sm text-muted-foreground">{PHONE_NUMBER}</p>
+                  <div className="flex items-center gap-4 rounded-lg border border-border bg-card p-4">
+                    <Phone className="h-8 w-8 text-primary" />
+                    <div>
+                      <p className="font-semibold">Phone</p>
+                      <p className="text-sm text-muted-foreground">{PHONE_NUMBER}</p>
+                    </div>
                   </div>
-                </div>
 
-                <div className="flex items-center gap-4 rounded-lg border border-border bg-card p-4">
-                  <MapPin className="h-8 w-8 text-primary" />
-                  <div>
-                    <p className="font-semibold">Location</p>
-                    <p className="text-sm text-muted-foreground">{LOCATION}</p>
+                  <div className="flex items-center gap-4 rounded-lg border border-border bg-card p-4">
+                    <MapPin className="h-8 w-8 text-primary" />
+                    <div>
+                      <p className="font-semibold">Location</p>
+                      <p className="text-sm text-muted-foreground">{LOCATION}</p>
+                    </div>
                   </div>
-                </div>
 
-                <div className="flex items-center gap-4 rounded-lg border border-border bg-card p-4">
-                  <Clock className="h-8 w-8 text-primary" />
-                  <div>
-                    <p className="font-semibold">Opening Hours</p>
-                    <p className="text-sm text-muted-foreground">{OPENING_HOURS}</p>
+                  <div className="flex items-center gap-4 rounded-lg border border-border bg-card p-4">
+                    <Clock className="h-8 w-8 text-primary" />
+                    <div>
+                      <p className="font-semibold">Opening Hours</p>
+                      <p className="text-sm text-muted-foreground">{OPENING_HOURS}</p>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
+            </ScrollReveal>
           </div>
         </div>
       </section>

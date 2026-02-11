@@ -1,31 +1,37 @@
-import { CheckCircle, MessageCircle, Store, Users, FileText, ClipboardList } from "lucide-react";
+import { CheckCircle, MessageCircle, Store, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
+import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK } from "@/constants/contact";
 
 const KCCALicences = () => (
   <Layout>
     {/* Overview */}
     <section className="py-16">
-      <div className="container mx-auto max-w-3xl text-center">
-        <h1 className="font-display text-4xl font-bold">KCCA Trading Licences</h1>
-        <p className="mt-4 text-lg text-muted-foreground">
-          We help businesses in Kampala apply for, renew, and manage their KCCA trading licences — so you can trade legally without the hassle.
-        </p>
-      </div>
+      <ScrollReveal>
+        <div className="container mx-auto max-w-3xl text-center">
+          <h1 className="font-display text-4xl font-bold">KCCA Trading Licences</h1>
+          <p className="mt-4 text-lg text-muted-foreground">
+            We help businesses in Kampala apply for, renew, and manage their KCCA trading licences — so you can trade legally without the hassle.
+          </p>
+        </div>
+      </ScrollReveal>
     </section>
 
     {/* Who We Help */}
     <section className="border-t border-border py-16 bg-card">
       <div className="container">
-        <h2 className="mb-6 font-display text-2xl font-bold">Who We Help</h2>
+        <ScrollReveal>
+          <h2 className="mb-6 font-display text-2xl font-bold">Who We Help</h2>
+        </ScrollReveal>
         <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-4">
-          {["Shops & retail stores", "Offices & consultancies", "Restaurants & cafés", "Small businesses in Kampala"].map((item) => (
-            <div key={item} className="flex items-center gap-3 rounded-lg border border-border bg-background p-4">
-              <Store className="h-5 w-5 shrink-0 text-primary" />
-              <p className="text-sm font-medium">{item}</p>
-            </div>
+          {["Shops & retail stores", "Offices & consultancies", "Restaurants & cafés", "Small businesses in Kampala"].map((item, i) => (
+            <ScrollReveal key={item} delay={i * 0.1}>
+              <div className="flex items-center gap-3 rounded-lg border border-border bg-background p-4">
+                <Store className="h-5 w-5 shrink-0 text-primary" />
+                <p className="text-sm font-medium">{item}</p>
+              </div>
+            </ScrollReveal>
           ))}
         </div>
       </div>
@@ -34,18 +40,22 @@ const KCCALicences = () => (
     {/* Services */}
     <section className="border-t border-border py-16">
       <div className="container">
-        <h2 className="mb-6 font-display text-2xl font-bold">Our KCCA Services</h2>
+        <ScrollReveal>
+          <h2 className="mb-6 font-display text-2xl font-bold">Our KCCA Services</h2>
+        </ScrollReveal>
         <div className="grid gap-3 sm:grid-cols-2">
           {[
             "New trading licence applications",
             "Annual licence renewals",
             "Category changes",
             "Basic guidance on KCCA inspections",
-          ].map((item) => (
-            <div key={item} className="flex items-start gap-3">
-              <CheckCircle className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-              <p>{item}</p>
-            </div>
+          ].map((item, i) => (
+            <ScrollReveal key={item} delay={i * 0.05}>
+              <div className="flex items-start gap-3">
+                <CheckCircle className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                <p>{item}</p>
+              </div>
+            </ScrollReveal>
           ))}
         </div>
       </div>
@@ -54,18 +64,22 @@ const KCCALicences = () => (
     {/* What Clients Provide */}
     <section className="border-t border-border bg-card py-16">
       <div className="container">
-        <h2 className="mb-6 font-display text-2xl font-bold">What You'll Need to Provide</h2>
+        <ScrollReveal>
+          <h2 className="mb-6 font-display text-2xl font-bold">What You'll Need to Provide</h2>
+        </ScrollReveal>
         <div className="grid gap-3 sm:grid-cols-2">
           {[
             "Business registration certificate or details",
             "Business location / physical address",
             "Tenancy agreement or proof of occupancy",
             "National ID of the business owner / director",
-          ].map((item) => (
-            <div key={item} className="flex items-start gap-3">
-              <FileText className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-              <p>{item}</p>
-            </div>
+          ].map((item, i) => (
+            <ScrollReveal key={item} delay={i * 0.05}>
+              <div className="flex items-start gap-3">
+                <FileText className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                <p>{item}</p>
+              </div>
+            </ScrollReveal>
           ))}
         </div>
       </div>
@@ -74,20 +88,24 @@ const KCCALicences = () => (
     {/* Process */}
     <section className="border-t border-border py-16">
       <div className="container">
-        <h2 className="mb-10 text-center font-display text-2xl font-bold">Simple 3-Step Process</h2>
+        <ScrollReveal>
+          <h2 className="mb-10 text-center font-display text-2xl font-bold">Simple 3-Step Process</h2>
+        </ScrollReveal>
         <div className="grid gap-8 md:grid-cols-3">
           {[
             { step: "1", title: "Contact us", desc: "Tell us about your business and what you need." },
             { step: "2", title: "We handle everything", desc: "We prepare and submit your KCCA application." },
             { step: "3", title: "You get your licence", desc: "Receive your trading licence without the hassle." },
-          ].map((s) => (
-            <div key={s.step} className="text-center">
-              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-lg font-bold text-primary-foreground">
-                {s.step}
+          ].map((s, i) => (
+            <ScrollReveal key={s.step} delay={i * 0.15}>
+              <div className="text-center">
+                <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-lg font-bold text-primary-foreground">
+                  {s.step}
+                </div>
+                <h3 className="font-display text-lg font-semibold">{s.title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
               </div>
-              <h3 className="font-display text-lg font-semibold">{s.title}</h3>
-              <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
-            </div>
+            </ScrollReveal>
           ))}
         </div>
       </div>
@@ -95,16 +113,18 @@ const KCCALicences = () => (
 
     {/* CTA */}
     <section className="bg-primary py-12">
-      <div className="container text-center">
-        <h2 className="font-display text-2xl font-bold text-primary-foreground">
-          Need a KCCA trading licence?
-        </h2>
-        <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-          <Button size="lg" variant="outline" className="mt-6 gap-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
-            <MessageCircle className="h-5 w-5" /> Chat on WhatsApp
-          </Button>
-        </a>
-      </div>
+      <ScrollReveal>
+        <div className="container text-center">
+          <h2 className="font-display text-2xl font-bold text-primary-foreground">
+            Need a KCCA trading licence?
+          </h2>
+          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+            <Button size="lg" variant="outline" className="mt-6 gap-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+              <MessageCircle className="h-5 w-5" /> Chat on WhatsApp
+            </Button>
+          </a>
+        </div>
+      </ScrollReveal>
     </section>
   </Layout>
 );
