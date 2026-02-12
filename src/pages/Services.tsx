@@ -108,7 +108,7 @@ const Services = () => (
           <h2 className="font-display text-2xl font-bold text-primary-foreground">Have Questions?</h2>
           <p className="mt-2 text-primary-foreground/80">Check our FAQ page for answers to common questions about registration, taxes and pricing.</p>
           <Link to="/faqs">
-            <Button size="lg" variant="outline" className="mt-6 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+            <Button size="lg" className="mt-6 gap-2 bg-primary-foreground text-primary hover:bg-primary-foreground/90">
               View FAQs
             </Button>
           </Link>

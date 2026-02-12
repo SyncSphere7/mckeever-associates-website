@@ -119,7 +119,7 @@ const KCCALicences = () => (
             Need a KCCA trading licence?
           </h2>
           <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-            <Button size="lg" variant="outline" className="mt-6 gap-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+            <Button size="lg" className="mt-6 gap-2 bg-primary-foreground text-primary hover:bg-primary-foreground/90">
               <MessageCircle className="h-5 w-5" /> Chat on WhatsApp
             </Button>
           </a>
