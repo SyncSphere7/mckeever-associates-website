@@ -49,7 +49,7 @@ const Services = () => (
                 <p className="mt-1 text-lg font-semibold text-primary">700,000/=</p>
                 <ul className="mt-4 space-y-2">
                   {[
-                    "Company incorporation forms (CR1–CR8)",
+                    "Company registration forms",
                     "Registered address arrangements",
                     "Board resolutions and director forms",
                     "Memorandum & Articles of Association",
