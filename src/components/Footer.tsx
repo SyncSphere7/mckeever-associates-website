@@ -1,6 +1,12 @@
 import { Link } from "react-router-dom";
-import { MessageCircle } from "lucide-react";
-import { WHATSAPP_LINK, COMPANY_NAME, LEGAL_NAME, PHONE_NUMBER } from "@/constants/contact";
+import { MessageCircle, Facebook, Instagram, Linkedin } from "lucide-react";
+import { WHATSAPP_LINK, COMPANY_NAME, LEGAL_NAME, PHONE_NUMBER, SOCIAL_LINKS } from "@/constants/contact";
+
+const XIcon = ({ className }: { className?: string }) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
 
 const Footer = () => (
   <footer className="border-t border-border bg-foreground text-primary-foreground">
@@ -47,6 +53,20 @@ const Footer = () => (
           >
             <MessageCircle className="h-4 w-4" /> Chat on WhatsApp
           </a>
+          <div className="mt-4 flex gap-3">
+            <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" className="text-primary-foreground/60 transition-colors hover:text-primary-foreground" aria-label="Facebook">
+              <Facebook className="h-5 w-5" />
+            </a>
+            <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="text-primary-foreground/60 transition-colors hover:text-primary-foreground" aria-label="Instagram">
+              <Instagram className="h-5 w-5" />
+            </a>
+            <a href={SOCIAL_LINKS.twitter} target="_blank" rel="noopener noreferrer" className="text-primary-foreground/60 transition-colors hover:text-primary-foreground" aria-label="X (Twitter)">
+              <XIcon className="h-5 w-5" />
+            </a>
+            <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="text-primary-foreground/60 transition-colors hover:text-primary-foreground" aria-label="LinkedIn">
+              <Linkedin className="h-5 w-5" />
+            </a>
+          </div>
         </div>
       </div>
 
