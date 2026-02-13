@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { MessageCircle, Phone, MapPin, Clock, Mail } from "lucide-react";
+import { MessageCircle, Phone, MapPin, Clock, Mail, Facebook, Instagram, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -8,7 +8,13 @@ import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
-import { WHATSAPP_LINK, PHONE_NUMBER, LOCATION, OPENING_HOURS, EMAIL } from "@/constants/contact";
+import { WHATSAPP_LINK, PHONE_NUMBER, LOCATION, OPENING_HOURS, EMAIL, SOCIAL_LINKS } from "@/constants/contact";
+
+const XIcon = ({ className }: { className?: string }) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
 
 const SERVICES = [
   "Business Name Registration",
@@ -147,6 +153,24 @@ const Contact = () => {
                       <p className="text-sm text-muted-foreground">{EMAIL}</p>
                     </div>
                   </a>
+
+                  <div className="rounded-lg border border-border bg-card p-4">
+                    <p className="mb-3 font-semibold">Follow Us</p>
+                    <div className="flex gap-3">
+                      <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" className="rounded-md p-2 text-muted-foreground transition-colors hover:bg-accent hover:text-primary" aria-label="Facebook">
+                        <Facebook className="h-6 w-6" />
+                      </a>
+                      <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="rounded-md p-2 text-muted-foreground transition-colors hover:bg-accent hover:text-primary" aria-label="Instagram">
+                        <Instagram className="h-6 w-6" />
+                      </a>
+                      <a href={SOCIAL_LINKS.twitter} target="_blank" rel="noopener noreferrer" className="rounded-md p-2 text-muted-foreground transition-colors hover:bg-accent hover:text-primary" aria-label="X (Twitter)">
+                        <XIcon className="h-6 w-6" />
+                      </a>
+                      <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="rounded-md p-2 text-muted-foreground transition-colors hover:bg-accent hover:text-primary" aria-label="LinkedIn">
+                        <Linkedin className="h-6 w-6" />
+                      </a>
+                    </div>
+                  </div>
                 </div>
               </div>
             </ScrollReveal>
