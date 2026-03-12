@@ -9,6 +9,7 @@ import { useToast } from "@/hooks/use-toast";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK, PHONE_NUMBER, LOCATION, OPENING_HOURS, EMAIL, SOCIAL_LINKS } from "@/constants/contact";
+import { useSEO } from "@/hooks/use-seo";
 
 const XIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
@@ -27,6 +28,13 @@ const SERVICES = [
 ];
 
 const Contact = () => {
+  useSEO({
+    title: "Contact Us — Get Help with Business Registration & Tax Compliance",
+    description:
+      "Reach Mckeever & Associates by WhatsApp, phone, or email. Based at Padre Pio House, Kampala. We're happy to help with URSB registrations, URA taxes, and KCCA licences.",
+    path: "/contact",
+  });
+
   const { toast } = useToast();
   const [submitting, setSubmitting] = useState(false);
 

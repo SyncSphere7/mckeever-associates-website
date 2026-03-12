@@ -5,8 +5,17 @@ import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK } from "@/constants/contact";
+import { useSEO } from "@/hooks/use-seo";
 
-const Services = () => (
+const Services = () => {
+  useSEO({
+    title: "Services & Pricing — Business Registration, URA Tax & KCCA Licences",
+    description:
+      "View clear, upfront pricing for URSB business registration, URA tax compliance, and KCCA trading licences. Mckeever & Associates — serving Ugandan entrepreneurs.",
+    path: "/services",
+  });
+
+  return (
   <Layout>
     {/* Intro */}
     <section className="py-16">
@@ -116,6 +125,7 @@ const Services = () => (
       </ScrollReveal>
     </section>
   </Layout>
-);
+  );
+};
 
 export default Services;

@@ -2,6 +2,7 @@ import { ArrowRight, Calendar } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
+import { useSEO } from "@/hooks/use-seo";
 
 const ARTICLES = [
   {
@@ -26,7 +27,15 @@ const ARTICLES = [
   },
 ];
 
-const Resources = () => (
+const Resources = () => {
+  useSEO({
+    title: "Resources — Guides on Business Registration & Tax Compliance in Uganda",
+    description:
+      "Free guides and articles on company registration with URSB, URA VAT and PAYE, KCCA trading licences, and choosing the right business structure in Uganda.",
+    path: "/resources",
+  });
+
+  return (
   <Layout>
     <section className="py-16">
       <ScrollReveal>
@@ -62,6 +71,7 @@ const Resources = () => (
       </div>
     </section>
   </Layout>
-);
+  );
+};
 
 export default Resources;

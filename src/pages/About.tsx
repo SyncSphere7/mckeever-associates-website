@@ -2,6 +2,7 @@ import { Shield, Heart, Lightbulb } from "lucide-react";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { COMPANY_NAME, LEGAL_NAME } from "@/constants/contact";
+import { useSEO } from "@/hooks/use-seo";
 
 const VALUES = [
   { icon: Shield, title: "Professionalism", description: "We handle every client's work with the same diligence and attention to detail, regardless of size." },
@@ -9,7 +10,15 @@ const VALUES = [
   { icon: Lightbulb, title: "Simplicity", description: "Government processes can be confusing — we break them down into plain language so you always know what's happening." },
 ];
 
-const About = () => (
+const About = () => {
+  useSEO({
+    title: "About Us — 12+ Years Helping Ugandan Businesses Comply",
+    description:
+      "Mckeever & Associates has helped hundreds of Ugandan entrepreneurs register businesses, file taxes, and obtain trading licences since 2012. Learn our story and values.",
+    path: "/about",
+  });
+
+  return (
   <Layout>
     <section className="py-16">
       <ScrollReveal>
@@ -73,6 +82,7 @@ const About = () => (
       </ScrollReveal>
     </section>
   </Layout>
-);
+  );
+};
 
 export default About;

@@ -3,8 +3,17 @@ import { Button } from "@/components/ui/button";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK } from "@/constants/contact";
+import { useSEO } from "@/hooks/use-seo";
 
-const KCCALicences = () => (
+const KCCALicences = () => {
+  useSEO({
+    title: "KCCA Trading Licences — Applications, Renewals & Category Changes in Kampala",
+    description:
+      "Get your KCCA trading licence without the hassle. We handle new applications, annual renewals, and category changes for businesses operating in Kampala, Uganda.",
+    path: "/kcca-licences",
+  });
+
+  return (
   <Layout>
     {/* Overview */}
     <section className="py-16">
@@ -127,6 +136,7 @@ const KCCALicences = () => (
       </ScrollReveal>
     </section>
   </Layout>
-);
+  );
+};
 
 export default KCCALicences;

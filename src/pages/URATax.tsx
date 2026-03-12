@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK } from "@/constants/contact";
+import { useSEO } from "@/hooks/use-seo";
 
 const SECTIONS = [
   {
@@ -42,7 +43,15 @@ const SECTIONS = [
   },
 ];
 
-const URATax = () => (
+const URATax = () => {
+  useSEO({
+    title: "URA Tax & Compliance — TIN Registration, Returns Filing & Tax Clearance",
+    description:
+      "We handle URA TIN registration, VAT, PAYE, income tax returns, and clearing outstanding tax liabilities for Ugandan businesses. Get expert help today.",
+    path: "/ura-tax",
+  });
+
+  return (
   <Layout>
     <section className="py-16">
       <ScrollReveal>
@@ -92,6 +101,7 @@ const URATax = () => (
       </ScrollReveal>
     </section>
   </Layout>
-);
+  );
+};
 
 export default URATax;

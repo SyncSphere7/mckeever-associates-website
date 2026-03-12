@@ -1,6 +1,7 @@
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { useSEO } from "@/hooks/use-seo";
 
 const FAQS = [
   {
@@ -33,7 +34,27 @@ const FAQS = [
   },
 ];
 
-const FAQsPage = () => (
+const FAQsPage = () => {
+  useSEO({
+    title: "FAQs — Business Registration, URA Taxes & KCCA Licences in Uganda",
+    description:
+      "Answers to common questions about business registration timelines, URA tax documents, KCCA trading licence fees, and how Mckeever & Associates works.",
+    path: "/faqs",
+    structuredData: {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: FAQS.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
+    },
+  });
+
+  return (
   <Layout>
     <section className="py-16">
       <div className="container mx-auto max-w-3xl">
@@ -57,6 +78,7 @@ const FAQsPage = () => (
       </div>
     </section>
   </Layout>
-);
+  );
+};
 
 export default FAQsPage;

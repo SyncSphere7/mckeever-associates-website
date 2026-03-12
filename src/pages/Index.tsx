@@ -6,6 +6,7 @@ import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK } from "@/constants/contact";
 import logo from "@/assets/logo.png";
+import { useSEO } from "@/hooks/use-seo";
 
 const SERVICES = [
   {
@@ -58,6 +59,13 @@ const TESTIMONIALS = [
 ];
 
 const Index = () => {
+  useSEO({
+    title: "Business Registration & Tax Compliance in Uganda",
+    description:
+      "Mckeever & Associates helps Ugandan entrepreneurs with URSB business registration, URA tax compliance, and KCCA trading licences. Clear pricing, professional service in Kampala.",
+    path: "/",
+  });
+
   return (
     <Layout>
       {/* Hero */}
