@@ -1,31 +1,16 @@
-import { ArrowRight, Calendar } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { useSEO } from "@/hooks/use-seo";
+import { ARTICLES } from "@/data/articles";
 
-const ARTICLES = [
-  {
-    title: "Requirements for Registering a Company in Uganda",
-    excerpt: "A step-by-step guide to incorporating a limited company with URSB, including the documents you need and the typical timeline.",
-    date: "January 2026",
-  },
-  {
-    title: "Understanding URA VAT and PAYE for Small Businesses",
-    excerpt: "An overview of when you need to register for VAT, how PAYE works, and common mistakes small business owners make with URA.",
-    date: "December 2025",
-  },
-  {
-    title: "How KCCA Trading Licences Work in Kampala",
-    excerpt: "Everything you need to know about obtaining, renewing and managing your KCCA trading licence as a Kampala-based business.",
-    date: "November 2025",
-  },
-  {
-    title: "Business Name vs. Company: Which One Should You Register?",
-    excerpt: "The key differences between a business name and a limited company in Uganda, and how to decide which structure is right for you.",
-    date: "October 2025",
-  },
-];
+const CATEGORY_COLORS: Record<string, string> = {
+  "Business Registration": "bg-blue-50 text-blue-700",
+  "URA Tax & Compliance": "bg-amber-50 text-amber-700",
+  "KCCA Licences": "bg-green-50 text-green-700",
+};
 
 const Resources = () => {
   useSEO({
@@ -42,7 +27,7 @@ const Resources = () => {
         <div className="container mx-auto max-w-3xl text-center">
           <h1 className="font-display text-4xl font-bold">Resources</h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            Guides and articles to help you understand business registration, tax compliance, and trading licences in Uganda.
+            Practical guides written for Ugandan entrepreneurs — on business registration, tax compliance, and trading licences.
           </p>
         </div>
       </ScrollReveal>
@@ -50,21 +35,37 @@ const Resources = () => {
 
     <section className="border-t border-border py-16">
       <div className="container">
-        <div className="grid gap-6 sm:grid-cols-2">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {ARTICLES.map((article, i) => (
-            <ScrollReveal key={article.title} delay={i * 0.1}>
-              <Card className="h-full transition-shadow hover:shadow-md">
-                <CardContent className="p-6">
-                  <div className="mb-3 flex items-center gap-2 text-xs text-muted-foreground">
-                    <Calendar className="h-3 w-3" /> {article.date}
-                  </div>
-                  <h3 className="font-display text-lg font-semibold">{article.title}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{article.excerpt}</p>
-                  <p className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary cursor-pointer hover:underline">
-                    Read more <ArrowRight className="h-3 w-3" />
-                  </p>
-                </CardContent>
-              </Card>
+            <ScrollReveal key={article.slug} delay={i * 0.08}>
+              <Link to={`/resources/${article.slug}`} className="group block h-full">
+                <Card className="h-full transition-shadow group-hover:shadow-md">
+                  <CardContent className="flex h-full flex-col p-6">
+                    <span
+                      className={`inline-block self-start rounded-full px-2.5 py-0.5 text-xs font-semibold ${
+                        CATEGORY_COLORS[article.category] ?? "bg-muted text-muted-foreground"
+                      }`}
+                    >
+                      {article.category}
+                    </span>
+                    <h2 className="mt-3 font-display text-lg font-semibold leading-snug group-hover:text-primary transition-colors">
+                      {article.title}
+                    </h2>
+                    <p className="mt-2 flex-1 text-sm text-muted-foreground">{article.description}</p>
+                    <div className="mt-4 flex items-center justify-between text-xs text-muted-foreground">
+                      <span className="flex items-center gap-1">
+                        <Calendar className="h-3 w-3" /> {article.date}
+                      </span>
+                      <span className="flex items-center gap-1">
+                        <Clock className="h-3 w-3" /> {article.readTime}
+                      </span>
+                    </div>
+                    <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:underline">
+                      Read article <ArrowRight className="h-3 w-3" />
+                    </span>
+                  </CardContent>
+                </Card>
+              </Link>
             </ScrollReveal>
           ))}
         </div>

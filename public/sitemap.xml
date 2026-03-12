@@ -39,8 +39,44 @@
   <url>
     <loc>https://mckeever-associates-website.vercel.app/resources</loc>
     <lastmod>2026-03-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mckeever-associates-website.vercel.app/resources/how-to-register-a-company-in-uganda</loc>
+    <lastmod>2026-01-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mckeever-associates-website.vercel.app/resources/ura-tax-returns-guide-for-small-businesses</loc>
+    <lastmod>2025-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mckeever-associates-website.vercel.app/resources/kcca-trading-licence-kampala-guide</loc>
+    <lastmod>2025-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mckeever-associates-website.vercel.app/resources/business-name-vs-company-registration-uganda</loc>
+    <lastmod>2025-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mckeever-associates-website.vercel.app/resources/ura-tax-amnesty-2026-clear-your-arrears</loc>
+    <lastmod>2026-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mckeever-associates-website.vercel.app/resources/ursb-annual-returns-avoid-deregistration</loc>
+    <lastmod>2026-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mckeever-associates-website.vercel.app/contact</loc>

@@ -10,6 +10,7 @@ import KCCALicences from "./pages/KCCALicences";
 import About from "./pages/About";
 import FAQsPage from "./pages/FAQs";
 import Resources from "./pages/Resources";
+import ArticlePage from "./pages/ArticlePage";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
@@ -29,6 +30,7 @@ const App = () => (
           <Route path="/about" element={<About />} />
           <Route path="/faqs" element={<FAQsPage />} />
           <Route path="/resources" element={<Resources />} />
+          <Route path="/resources/:slug" element={<ArticlePage />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

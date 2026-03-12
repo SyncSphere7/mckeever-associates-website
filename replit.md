@@ -16,8 +16,9 @@ src/
   assets/          — Logo and static images
   components/      — Layout, Header, Footer, NavLink, ScrollReveal, shadcn/ui
   constants/       — contact.ts (phone, email, WhatsApp link, social URLs)
+  data/            — articles.ts (all blog article content and metadata)
   hooks/           — use-mobile, use-toast, use-seo
-  pages/           — One file per route
+  pages/           — One file per route; ArticlePage.tsx for dynamic article routes
   lib/             — utils.ts (cn helper)
 ```
 
@@ -29,18 +30,35 @@ src/
 | `/ura-tax` | URATax | URA tax compliance services detail |
 | `/kcca-licences` | KCCALicences | KCCA trading licence services detail |
 | `/about` | About | Company story and values |
-| `/faqs` | FAQs | Accordion FAQ with structured data |
-| `/resources` | Resources | Article cards (guides and posts) |
-| `/contact` | Contact | Contact form + contact info |
+| `/faqs` | FAQs | Accordion FAQ with FAQPage structured data |
+| `/resources` | Resources | Article cards grid linking to full articles |
+| `/resources/:slug` | ArticlePage | Dynamic full article page with breadcrumbs |
+| `/contact` | Contact | Contact form + contact info + Google review CTA |
+
+## Blog Articles (in `src/data/articles.ts`)
+All 6 articles are research-backed, covering real problems Ugandan businesses face:
+1. **How to Register a Company in Uganda** — URSB guide, steps, costs, annual obligations
+2. **URA Tax Returns Guide for Small Businesses** — taxes, deadlines, penalties, EFRIS
+3. **KCCA Trading Licence Guide** — application, renewal, required documents
+4. **Business Name vs. Company Registration** — comparison with table, decision guide
+5. **URA Tax Amnesty 2026** — active waiver deadline June 30 2026, how to use it
+6. **5 Mistakes That Get Your Company Struck Off** — annual returns, deregistration penalties
 
 ## SEO Setup
-- **`src/hooks/use-seo.ts`**: Custom hook that dynamically sets `document.title`, meta description, canonical URL, Open Graph and Twitter card tags, and injects page-specific `application/ld+json` structured data.
-- Every page calls `useSEO()` with a unique title and description.
-- **FAQs page** injects a `FAQPage` schema for Google rich results.
-- **`index.html`**: Base SEO tags — ProfessionalService schema, default OG/Twitter tags.
-- **`public/sitemap.xml`**: All 8 routes with priorities and lastmod dates.
+- **`src/hooks/use-seo.ts`**: Dynamically sets `document.title`, meta description, canonical URL, OG/Twitter tags, and page-specific JSON-LD structured data.
+- **All pages** call `useSEO()` with unique titles and descriptions.
+- **FAQs page** injects `FAQPage` schema for Google rich results.
+- **Article pages** inject `Article` + `BreadcrumbList` schema.
+- **`index.html`**: `lang="en-UG"`, ProfessionalService schema, base OG/Twitter tags.
+- **`public/sitemap.xml`**: All 15 routes with priorities and `lastmod` dates.
 - **`public/robots.txt`**: Allows all crawlers and references the sitemap.
-- All URLs reference `https://mckeever-associates-website.vercel.app`.
+- Base URL: `https://mckeever-associates-website.vercel.app`
+
+## UI Features
+- **Floating WhatsApp button** on every page (bottom-right, expands on hover)
+- **Breadcrumb navigation** on article pages
+- **Category badges** on article cards (colour-coded by topic)
+- **Google Business Profile CTA** on Contact page
 
 ## Key Constants
 All contact details live in `src/constants/contact.ts` — update there to change phone, email, WhatsApp link, social URLs, or location across the whole site.

@@ -185,6 +185,38 @@ const Contact = () => {
           </div>
         </div>
       </section>
+      {/* Google Business Profile CTA */}
+      <section className="border-t border-border bg-card py-12">
+        <ScrollReveal>
+          <div className="container mx-auto max-w-2xl text-center">
+            <h2 className="font-display text-2xl font-bold">Find Us on Google Maps</h2>
+            <p className="mt-3 text-muted-foreground">
+              We're listed on Google. If we've helped your business, leaving a review helps other Ugandan entrepreneurs find us — and takes less than a minute.
+            </p>
+            <div className="mt-6 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+              <a
+                href="https://maps.google.com/?q=Padre+Pio+House+Lumumba+Avenue+Kampala+Uganda"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-2.5 text-sm font-medium transition-shadow hover:shadow-md"
+              >
+                <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#EA4335"/>
+                </svg>
+                View on Google Maps
+              </a>
+              <a
+                href="https://g.page/r/mckeever-associates/review"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+              >
+                ★ Leave Us a Google Review
+              </a>
+            </div>
+          </div>
+        </ScrollReveal>
+      </section>
     </Layout>
   );
 };
