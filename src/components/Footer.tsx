@@ -26,11 +26,12 @@ const Footer = () => (
           <h4 className="mb-3 font-display text-sm font-semibold uppercase tracking-wider">Quick Links</h4>
           <ul className="space-y-2 text-sm text-primary-foreground/70">
             {[
-              { label: "Services & Pricing", to: "/services" },
+              { label: "Company Registration", to: "/services" },
               { label: "URA Tax & Compliance", to: "/ura-tax" },
-              { label: "KCCA Trading Licences", to: "/kcca-licences" },
+              { label: "KCCA Licences", to: "/kcca-licences" },
               { label: "About Us", to: "/about" },
               { label: "FAQs", to: "/faqs" },
+              { label: "Resources", to: "/resources" },
               { label: "Contact", to: "/contact" },
             ].map((link) => (
               <li key={link.to}>
