@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
 const SITE_NAME = "Mckeever & Associates";
-const BASE_URL = "https://mckeeverandassociates.co.ug";
+const BASE_URL = "https://mckeever-associates-website.vercel.app";
 const DEFAULT_IMAGE = `${BASE_URL}/og-image.png`;
 
 interface SEOProps {

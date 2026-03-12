@@ -40,7 +40,7 @@ src/
 - **`index.html`**: Base SEO tags — ProfessionalService schema, default OG/Twitter tags.
 - **`public/sitemap.xml`**: All 8 routes with priorities and lastmod dates.
 - **`public/robots.txt`**: Allows all crawlers and references the sitemap.
-- All URLs reference `https://mckeeverandassociates.co.ug`.
+- All URLs reference `https://mckeever-associates-website.vercel.app`.
 
 ## Key Constants
 All contact details live in `src/constants/contact.ts` — update there to change phone, email, WhatsApp link, social URLs, or location across the whole site.
