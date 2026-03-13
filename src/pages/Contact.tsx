@@ -195,7 +195,7 @@ const Contact = () => {
             </p>
             <div className="mt-6 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
               <a
-                href="https://maps.google.com/?q=Padre+Pio+House+Lumumba+Avenue+Kampala+Uganda"
+                href="https://share.google/M1D4ec5SOwD7rupi4"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-2.5 text-sm font-medium transition-shadow hover:shadow-md"
@@ -206,7 +206,7 @@ const Contact = () => {
                 View on Google Maps
               </a>
               <a
-                href="https://g.page/r/mckeever-associates/review"
+                href="https://share.google/M1D4ec5SOwD7rupi4"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
