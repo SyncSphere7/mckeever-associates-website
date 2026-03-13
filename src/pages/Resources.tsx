@@ -3,7 +3,7 @@ import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
-import { useSEO } from "@/hooks/use-seo";
+import { useSEO, BASE_URL } from "@/hooks/use-seo";
 import { ARTICLES } from "@/data/articles";
 
 const CATEGORY_COLORS: Record<string, string> = {
@@ -14,10 +14,47 @@ const CATEGORY_COLORS: Record<string, string> = {
 
 const Resources = () => {
   useSEO({
-    title: "Resources — Guides on Company Registration & Tax Compliance in Uganda",
+    title: "Resources — Free Guides on Company Registration & Tax Compliance in Uganda",
     description:
-      "Free guides and articles on company registration with URSB, URA VAT and PAYE, KCCA trading licences, and choosing the right business structure in Uganda.",
+      "Free guides for Ugandan entrepreneurs on URSB company registration, URA VAT, PAYE, EFRIS, income tax returns, KCCA trading licences, and more. Updated March 2026.",
     path: "/resources",
+    keywords: [
+      "company registration guides Uganda",
+      "URA tax compliance Uganda",
+      "KCCA trading licence guide Uganda",
+      "VAT PAYE Uganda guide",
+      "EFRIS Uganda guide",
+      "business registration Uganda",
+      "Uganda tax resources",
+    ],
+    type: "website",
+    structuredData: [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: "Resources — Mckeever & Associates",
+        description:
+          "Free guides for Ugandan entrepreneurs on company registration with URSB, URA tax compliance, EFRIS, KCCA trading licences, and more.",
+        url: `${BASE_URL}/resources`,
+        publisher: {
+          "@type": "Organization",
+          name: "Mckeever & Associates",
+          url: BASE_URL,
+        },
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Business Compliance Guides for Uganda",
+        itemListElement: ARTICLES.map((article, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: article.title,
+          url: `${BASE_URL}/resources/${article.slug}`,
+          description: article.description,
+        })),
+      },
+    ],
   });
 
   return (

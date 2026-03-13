@@ -15,6 +15,7 @@ export interface Article {
   dateISO: string;
   category: string;
   readTime: string;
+  keywords: string[];
   sections: Section[];
 }
 
@@ -30,6 +31,17 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "8 min read",
+    keywords: [
+      "company registration Uganda",
+      "how to register a company Uganda",
+      "URSB company registration",
+      "incorporate a company Uganda",
+      "limited company Uganda",
+      "URSB forms Uganda",
+      "Form 20 URSB",
+      "Form 18 URSB",
+      "annual returns Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -154,6 +166,15 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "6 min read",
+    keywords: [
+      "business name registration Uganda",
+      "sole proprietor Uganda",
+      "company registration vs business name Uganda",
+      "limited company Uganda",
+      "URSB business registration",
+      "sole trader Uganda",
+      "partnership registration Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -286,6 +307,15 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "6 min read",
+    keywords: [
+      "URSB annual returns Uganda",
+      "company struck off Uganda",
+      "URSB deregistration Uganda",
+      "annual returns filing Uganda",
+      "company reinstatement Uganda",
+      "beneficial ownership Form 1 Uganda",
+      "URSB compliance Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -389,6 +419,14 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "7 min read",
+    keywords: [
+      "foreign company registration Uganda",
+      "branch office registration Uganda",
+      "external company URSB Uganda",
+      "multinational company Uganda",
+      "register foreign business Uganda",
+      "URSB external company forms",
+    ],
     sections: [
       {
         type: "para",
@@ -522,6 +560,15 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "6 min read",
+    keywords: [
+      "TIN registration Uganda",
+      "URA TIN Uganda",
+      "how to get TIN Uganda",
+      "tax identification number Uganda",
+      "URA registration Uganda",
+      "non-individual TIN Uganda",
+      "company TIN Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -668,6 +715,16 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "8 min read",
+    keywords: [
+      "URA tax returns Uganda",
+      "small business tax Uganda",
+      "VAT filing Uganda",
+      "PAYE Uganda",
+      "URA compliance Uganda",
+      "tax returns small business Uganda",
+      "EFRIS Uganda",
+      "URA penalties Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -793,6 +850,16 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "7 min read",
+    keywords: [
+      "VAT registration Uganda",
+      "VAT returns Uganda",
+      "URA VAT Uganda",
+      "18% VAT Uganda",
+      "value added tax Uganda",
+      "VAT threshold Uganda",
+      "input tax credit Uganda",
+      "EFRIS VAT Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -930,6 +997,15 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "7 min read",
+    keywords: [
+      "PAYE Uganda",
+      "pay as you earn Uganda",
+      "employer PAYE guide Uganda",
+      "URA PAYE filing Uganda",
+      "payroll tax Uganda",
+      "NSSF Uganda employer",
+      "PAYE return Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -1053,6 +1129,14 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "6 min read",
+    keywords: [
+      "withholding tax Uganda",
+      "WHT Uganda",
+      "URA withholding tax rates Uganda",
+      "withholding agent Uganda",
+      "professional fees tax Uganda",
+      "withholding tax return Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -1164,6 +1248,15 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "7 min read",
+    keywords: [
+      "income tax returns Uganda",
+      "URA income tax filing Uganda",
+      "provisional return Uganda",
+      "final income tax return Uganda",
+      "corporate tax Uganda",
+      "presumptive tax Uganda",
+      "self assessment tax Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -1298,6 +1391,15 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "5 min read",
+    keywords: [
+      "URA tax amnesty 2026 Uganda",
+      "clear tax arrears Uganda",
+      "URA waiver Uganda",
+      "tax penalty waiver Uganda",
+      "URA tax arrears Uganda",
+      "URA interest waiver Uganda",
+      "tax compliance Uganda 2026",
+    ],
     sections: [
       {
         type: "para",
@@ -1395,20 +1497,15 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "Many businesses have more accumulated debt than they realise — and some have less, due to incorrect URA assessments or returns that were never processed correctly. Mckeever & Associates reviews your URA account, identifies qualifying arrears, corrects any errors in your returns, and helps you pay only what is genuinely owed before the deadline. This is time-sensitive — the June 30, 2026 deadline is firm.",
-      },
-      {
-        type: "table",
-        headers: ["Service", "Our Fee (Starting From)"],
-        rows: [
-          ["URA account review and amnesty assessment", "UGX 150,000"],
-          ["Return corrections and resubmission", "UGX 100,000 per return"],
-          ["Full tax position review and clearance plan", "Contact us for quotation"],
-        ],
+        text: "Many businesses have more accumulated debt than they realise — and some have less, due to incorrect URA assessments or returns that were never processed correctly. Mckeever & Associates reviews your URA account, identifies which arrears qualify under the waiver, corrects any errors in your returns, and helps you pay only what is genuinely owed before the deadline.",
       },
       {
         type: "para",
-        text: "Contact us on WhatsApp immediately. The sooner you act, the more time you have to reconcile your account and pay the correct amount before the window closes.",
+        text: "Every tax position is different. The number of periods to reconcile, the types of tax involved, and the complexity of corrections required all affect the scope of work. We assess your situation and give you a clear picture of what is owed and what can be resolved — before you commit to anything. This is time-sensitive — the June 30, 2026 deadline is firm.",
+      },
+      {
+        type: "callout",
+        text: "Contact us on WhatsApp now. We will review your URA account, tell you exactly where you stand, and work with you to clear your position before the window closes.",
       },
     ],
   },
@@ -1424,6 +1521,15 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "7 min read",
+    keywords: [
+      "EFRIS Uganda",
+      "electronic invoicing Uganda",
+      "URA EFRIS registration",
+      "EFRIS registration Uganda",
+      "electronic fiscal receipting Uganda",
+      "EFRIS non-VAT businesses Uganda",
+      "digital invoicing Uganda",
+    ],
     sections: [
       {
         type: "para",
@@ -1565,6 +1671,15 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "KCCA Licences",
     readTime: "6 min read",
+    keywords: [
+      "KCCA trading licence",
+      "trading licence Kampala",
+      "KCCA licence renewal",
+      "KCCA business licence Uganda",
+      "how to get trading licence Kampala",
+      "KCCA licence application Uganda",
+      "Kampala business licence",
+    ],
     sections: [
       {
         type: "para",
@@ -1708,6 +1823,14 @@ export const ARTICLES: Article[] = [
     dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "6 min read",
+    keywords: [
+      "beneficial ownership Uganda",
+      "URSB Form 1",
+      "beneficial ownership declaration Uganda",
+      "URSB beneficial ownership filing",
+      "Companies Amendment Act 2022 Uganda",
+      "beneficial owner disclosure Uganda",
+    ],
     sections: [
       {
         type: "para",

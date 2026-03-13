@@ -3,7 +3,7 @@ import { ArrowLeft, Clock, Calendar, MessageCircle, ChevronRight } from "lucide-
 import { Button } from "@/components/ui/button";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
-import { useSEO } from "@/hooks/use-seo";
+import { useSEO, BASE_URL } from "@/hooks/use-seo";
 import { getArticleBySlug } from "@/data/articles";
 import { WHATSAPP_LINK } from "@/constants/contact";
 import type { Section } from "@/data/articles";
@@ -82,37 +82,57 @@ const ArticlePage = () => {
   const { slug } = useParams<{ slug: string }>();
   const article = getArticleBySlug(slug ?? "");
 
+  const articleUrl = article ? `${BASE_URL}/resources/${article.slug}` : `${BASE_URL}/resources`;
+
   useSEO(
     article
       ? {
           title: article.title,
           description: article.description,
           path: `/resources/${article.slug}`,
-          structuredData: {
-            "@context": "https://schema.org",
-            "@type": "Article",
-            headline: article.title,
-            description: article.description,
-            datePublished: article.dateISO,
-            author: {
-              "@type": "Organization",
-              name: "Mckeever & Associates",
-              url: "https://mckeever-associates-website.vercel.app",
+          keywords: article.keywords,
+          type: "article",
+          twitterCard: "summary_large_image",
+          structuredData: [
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              mainEntityOfPage: {
+                "@type": "WebPage",
+                "@id": articleUrl,
+              },
+              headline: article.title,
+              description: article.description,
+              keywords: article.keywords.join(", "),
+              datePublished: article.dateISO,
+              dateModified: article.dateISO,
+              inLanguage: "en-UG",
+              author: {
+                "@type": "Organization",
+                name: "Mckeever & Associates",
+                url: BASE_URL,
+              },
+              publisher: {
+                "@type": "Organization",
+                name: "Mckeever & Associates",
+                url: BASE_URL,
+                logo: {
+                  "@type": "ImageObject",
+                  url: `${BASE_URL}/og-image.png`,
+                },
+              },
+              image: `${BASE_URL}/og-image.png`,
             },
-            publisher: {
-              "@type": "Organization",
-              name: "Mckeever & Associates",
-              url: "https://mckeever-associates-website.vercel.app",
-            },
-            breadcrumb: {
+            {
+              "@context": "https://schema.org",
               "@type": "BreadcrumbList",
               itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: "https://mckeever-associates-website.vercel.app/" },
-                { "@type": "ListItem", position: 2, name: "Resources", item: "https://mckeever-associates-website.vercel.app/resources" },
-                { "@type": "ListItem", position: 3, name: article.title, item: `https://mckeever-associates-website.vercel.app/resources/${article.slug}` },
+                { "@type": "ListItem", position: 1, name: "Home", item: `${BASE_URL}/` },
+                { "@type": "ListItem", position: 2, name: "Resources", item: `${BASE_URL}/resources` },
+                { "@type": "ListItem", position: 3, name: article.title, item: articleUrl },
               ],
             },
-          },
+          ],
         }
       : {
           title: "Article Not Found",
