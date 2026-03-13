@@ -58,7 +58,7 @@
     function downloadAd(adId, adFile, w, h, platform) {
       const btn = document.getElementById(`btn-${adId}-${platform}`);
       btn.disabled = true;
-      btn.textContent = 'Rendering...';
+      btn.textContent = 'Loading fonts…';
 
       const iframe = document.createElement('iframe');
       iframe.style.cssText = `position:fixed;left:-9999px;top:0;width:${w}px;height:${h}px;border:none;`;
@@ -66,27 +66,38 @@
       iframe.src = adFile;
 
       iframe.onload = () => {
-        setTimeout(() => {
-          html2canvas(iframe.contentDocument.body, {
-            width: w, height: h,
-            windowWidth: w, windowHeight: h,
-            scale: 1, useCORS: true, allowTaint: true,
-            backgroundColor: null,
-          }).then(canvas => {
-            const link = document.createElement('a');
-            link.download = `mckeever-${adId}-${platform}-${w}x${h}.png`;
-            link.href = canvas.toDataURL('image/png');
-            link.click();
-            document.body.removeChild(iframe);
-            btn.disabled = false;
-            btn.textContent = `↓ ${w}×${h}`;
-          }).catch(() => {
-            btn.disabled = false;
-            btn.textContent = `↓ ${w}×${h}`;
-            document.body.removeChild(iframe);
-            alert('Could not render. Try opening the ad HTML file in a new tab and using your browser screenshot tool.');
+        const doc = iframe.contentDocument;
+        btn.textContent = 'Rendering…';
+
+        // Wait for ALL fonts inside the iframe to finish loading before capture
+        const fontsReady = doc.fonts ? doc.fonts.ready : Promise.resolve();
+        fontsReady.then(() => {
+          // Extra tick to let layout settle after font swap
+          requestAnimationFrame(() => {
+            html2canvas(doc.body, {
+              width: w, height: h,
+              windowWidth: w, windowHeight: h,
+              scale: 2,           // 2× for sharper output
+              useCORS: true,
+              allowTaint: true,
+              backgroundColor: null,
+              logging: false,
+            }).then(canvas => {
+              const link = document.createElement('a');
+              link.download = `mckeever-${adId}-${platform}-${w}x${h}.png`;
+              link.href = canvas.toDataURL('image/png');
+              link.click();
+              document.body.removeChild(iframe);
+              btn.disabled = false;
+              btn.textContent = `↓ ${w}×${h}`;
+            }).catch(() => {
+              btn.disabled = false;
+              btn.textContent = `↓ ${w}×${h}`;
+              document.body.removeChild(iframe);
+              alert('Could not render. Try opening the ad HTML file in a new tab and using your browser screenshot tool.');
+            });
           });
-        }, 1500);
+        });
       };
     }
 
