@@ -26,8 +26,8 @@ export const ARTICLES: Article[] = [
     title: "How to Register a Company in Uganda — The Complete URSB Guide",
     description:
       "A step-by-step guide to incorporating a limited company with URSB, including required documents, forms, timelines, and the annual obligations every director must know.",
-    date: "January 2026",
-    dateISO: "2026-01-15",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "8 min read",
     sections: [
@@ -61,7 +61,7 @@ export const ARTICLES: Article[] = [
           "Search for your preferred business name to confirm it is available",
           "Reserve the name — reservation is valid for 30 days",
           "Complete the registration forms with owner and partner details",
-          "Pay the applicable registration fees",
+          "Pay the applicable government registration fees",
           "Receive your Certificate of Registration — typically within 3 to 5 working days",
         ],
       },
@@ -76,7 +76,7 @@ export const ARTICLES: Article[] = [
           "Prepare a Memorandum and Articles of Association (MAA) — you can use the standard URSB template or a custom version drafted by a professional",
           "Complete Form A1 — Statement of Nominal Capital, which states the company's share capital, number of shares, and their value",
           "Complete Form 18 (S.18) — Notice of Registered Office, confirming the physical and postal address of the company including a Posta Uganda box number",
-          "Complete Form 20 — Appointment of Directors and Company Secretary, with names and details of all directors and the secretary",
+          "Complete Form 20 — Appointment of Directors and Company Secretary, with names and details of all directors and the secretary. Note: Form 20 is the updated version of the older Form 7, which was reformed when the URSB forms were updated.",
           "Complete Form 1 — Beneficial Ownership Declaration, disclosing the natural persons who ultimately own or control the company",
           "Attach National ID cards or passports for all directors, the secretary, and shareholders",
           "Pay stamp duty and registration fees through the portal",
@@ -85,7 +85,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "callout",
-        text: "Important: The URSB OBRS portal can experience outages and delays. If you encounter errors or slow processing, submit a support ticket at supportdesk.ursb.go.ug rather than re-submitting. Duplicate submissions create complications that are time-consuming to resolve.",
+        text: "The URSB OBRS portal can experience outages and delays. If you encounter errors or slow processing, submit a support ticket at supportdesk.ursb.go.ug rather than re-submitting. Duplicate submissions create complications that are time-consuming to resolve.",
       },
       {
         type: "h2",
@@ -97,7 +97,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "In February 2025, URSB struck off over 186,000 companies for persistent non-compliance, with 10,001 permanently deregistered after failing to apply for restoration. Operating a struck-off company carries a fine of UGX 4 million per day — a figure that can destroy a small business overnight.",
+        text: "In February 2025, URSB struck off over 186,000 companies for persistent non-compliance, with 10,001 permanently deregistered after failing to apply for restoration. Operating a struck-off company carries a fine of UGX 4 million per day.",
       },
       {
         type: "h2",
@@ -118,16 +118,29 @@ export const ARTICLES: Article[] = [
           "Register for PAYE if you will have employees on payroll",
           "Apply for a KCCA trading licence if you operate from a physical premises in Kampala",
           "Register for VAT once your annual turnover reaches or is expected to reach UGX 150 million",
-          "Consider registering for EFRIS early — it is mandatory for VAT-registered businesses and increasingly required for other sectors",
+          "Consider registering for EFRIS early — it is mandatory for VAT-registered businesses and now also covers 12 non-VAT sectors from July 2025",
         ],
       },
       {
         type: "h2",
-        text: "Need Help? Let Professionals Handle It",
+        text: "Register Your Company with Mckeever & Associates",
       },
       {
         type: "para",
-        text: "The URSB online system has improved significantly, but it can still be frustrating — especially for first-time registrants dealing with document formatting, stamp duty, and portal errors. Mckeever & Associates handles the entire process for you, from name search to receiving your certificate, including annual return filing reminders so you never get caught out. Contact us on WhatsApp for a free consultation.",
+        text: "The URSB online system has improved significantly, but it can still be frustrating — particularly when dealing with document formatting, stamp duty, portal errors, and follow-ups. Mckeever & Associates handles the entire company registration process for you, from name search to receiving your certificate.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["Company Registration Only", "UGX 800,000"],
+          ["Full Business Setup (Company + TIN + KCCA Application)", "UGX 1,000,000"],
+          ["Business Name Registration", "UGX 300,000"],
+        ],
+      },
+      {
+        type: "para",
+        text: "All packages include a postal address, a certified copy of Form 18, and a board resolution for bank account opening. Contact us on WhatsApp to get your company registered — we handle everything.",
       },
     ],
   },
@@ -137,8 +150,8 @@ export const ARTICLES: Article[] = [
     title: "Business Name vs. Company Registration in Uganda — Which Is Right for You?",
     description:
       "The key differences between registering a business name and incorporating a limited company with URSB — and how to decide which structure fits your situation.",
-    date: "October 2025",
-    dateISO: "2025-10-05",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "6 min read",
     sections: [
@@ -157,7 +170,7 @@ export const ARTICLES: Article[] = [
       {
         type: "ul",
         items: [
-          "Cheaper and faster to register than a limited company",
+          "Cheaper and faster to register — from UGX 300,000 with Mckeever & Associates",
           "Simpler administration with fewer ongoing obligations",
           "You personally own all profits — and all debts",
           "If the business cannot pay its debts, your personal assets (savings, property) can be used to settle them",
@@ -179,7 +192,7 @@ export const ARTICLES: Article[] = [
           "More credible with banks, investors, and large corporate or institutional clients",
           "Required for most government tenders and formal procurement processes",
           "Can have multiple shareholders — easier to bring in partners or investors formally",
-          "Costs more to register and carries more ongoing obligations than a business name",
+          "Registration from UGX 800,000 with Mckeever & Associates, including postal address and bank account resolution",
           "Must file Annual Returns with URSB every year within 42 days of your Annual General Meeting",
         ],
       },
@@ -198,6 +211,7 @@ export const ARTICLES: Article[] = [
           ["Credibility for tenders and loans", "Lower", "Higher"],
           ["Beneficial ownership filing required", "No", "Yes — mandatory under 2022 Act"],
           ["Complexity of ongoing administration", "Low", "Medium"],
+          ["Mckeever & Associates fee (from)", "UGX 300,000", "UGX 800,000"],
         ],
       },
       {
@@ -237,15 +251,28 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "A partnership is similar to a business name registration but involves two or more people. Each partner is jointly and severally liable for all business debts — meaning any one partner can be pursued personally for the full amount owed. For serious business partnerships, a limited company (with a shareholders' agreement) provides much stronger legal protection.",
+        text: "A partnership is similar to a business name registration but involves two or more people. Each partner is jointly and severally liable for all business debts — meaning any one partner can be pursued personally for the full amount owed. For serious business partnerships, a limited company with a shareholders' agreement provides much stronger legal protection.",
       },
       {
         type: "h2",
-        text: "Ready to Register?",
+        text: "Get Registered with Mckeever & Associates",
       },
       {
         type: "para",
-        text: "Mckeever & Associates registers both business names and limited companies. We guide you through the decision, handle all the paperwork, and follow up until you have your certificate in hand. Reach out on WhatsApp and tell us about your business — we will advise on the right structure for you.",
+        text: "Whether you are registering a business name or incorporating a full limited company, Mckeever & Associates handles the entire process. We advise you on the right structure, prepare all the documents, and follow up until your certificate is in hand.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["Business Name Registration", "UGX 300,000"],
+          ["Company Registration Only", "UGX 800,000"],
+          ["Full Business Setup (Company + TIN + KCCA)", "UGX 1,000,000"],
+        ],
+      },
+      {
+        type: "para",
+        text: "Not sure which option is right for you? Tell us about your business and we will advise you at no charge. Contact us on WhatsApp to get started.",
       },
     ],
   },
@@ -256,7 +283,7 @@ export const ARTICLES: Article[] = [
     description:
       "URSB struck off over 186,000 companies in February 2025. Learn the five most common compliance mistakes that lead to deregistration — and the heavy penalties that follow.",
     date: "March 2026",
-    dateISO: "2026-03-01",
+    dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "6 min read",
     sections: [
@@ -314,7 +341,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "If your company has already been struck off, there is a window to apply for reinstatement — but many business owners only discover the problem during a tender application or bank loan process, often months or years after the strike-off occurred. The consequences of operating a struck-off company are severe:",
+        text: "If your company has already been struck off, there is a window to apply for reinstatement — but many business owners only discover the problem during a tender application or bank loan process, often months or years after the strike-off. The consequences of operating a struck-off company are severe:",
       },
       {
         type: "ul",
@@ -340,11 +367,15 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h2",
-        text: "Prevention Is Far Cheaper Than the Fix",
+        text: "Stay Compliant — Let Mckeever Handle Your Annual Returns",
       },
       {
         type: "para",
-        text: "Filing annual returns on time costs a fraction of what reinstatement proceedings or legal disputes cost. Mckeever & Associates offers annual return filing and compliance monitoring services, including reminders so you never miss a deadline. If your company has already been struck off, we can guide you through the reinstatement process. Contact us on WhatsApp to get started.",
+        text: "Filing annual returns on time costs a fraction of what reinstatement proceedings or legal disputes cost. Mckeever & Associates offers annual return filing and company compliance monitoring, including reminders so you never miss a deadline. If your company has already been struck off, we can guide you through the reinstatement process.",
+      },
+      {
+        type: "callout",
+        text: "Already struck off? Do not panic — but do act immediately. Reinstatement is possible within the prescribed period. Contact us on WhatsApp and we will assess your situation and guide you through the steps.",
       },
     ],
   },
@@ -355,7 +386,7 @@ export const ARTICLES: Article[] = [
     description:
       "A foreign company wishing to operate in Uganda must register with URSB as an external company or branch. Here is what is required, which forms to use, and what happens after registration.",
     date: "March 2026",
-    dateISO: "2026-03-05",
+    dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "7 min read",
     sections: [
@@ -386,7 +417,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h3",
-        text: "From the Country of Origin (must be certified and apostilled or authenticated):",
+        text: "From the Country of Origin (must be certified and apostilled or notarially authenticated):",
       },
       {
         type: "ul",
@@ -431,13 +462,9 @@ export const ARTICLES: Article[] = [
           "Obtain certified copies of your Certificate of Incorporation and constitutional documents from the registrar in your home country",
           "Complete Forms 24, 25, 26, and 13 (if applicable) with accurate company and director details",
           "Submit documents either online via the URSB e-Services portal or in person at URSB offices at Plot 1 Baskerville Avenue, Kololo, Kampala",
-          "Pay the applicable registration fees at URSB",
-          "Receive your Certificate of Compliance or Certificate of Registration — typically within 2 working days after approval and payment",
+          "Pay the applicable government registration fees at URSB",
+          "Receive your Certificate of Compliance — typically within 2 working days after approval and payment",
         ],
-      },
-      {
-        type: "callout",
-        text: "Foreign company registration fees are assessed in US dollars and are significantly higher than local company registration fees. The exact amount depends on the type of registration and the number of forms filed. Contact us for a full quotation before beginning the process.",
       },
       {
         type: "h2",
@@ -456,7 +483,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h2",
-        text: "Key Differences Between a Branch and a Subsidiary",
+        text: "Key Differences Between a Branch and a Local Subsidiary",
       },
       {
         type: "table",
@@ -465,17 +492,21 @@ export const ARTICLES: Article[] = [
           ["Legal entity", "Extension of parent company", "Separate Ugandan company"],
           ["Liability", "Parent company is liable", "Subsidiary liability is separate"],
           ["Tax treatment", "Taxed on Uganda-sourced income", "Taxed as a Uganda company"],
-          ["Registration authority", "URSB — external company", "URSB — local company"],
-          ["Perceived credibility", "Depends on parent reputation", "Fully localised entity"],
+          ["Registration authority", "URSB — external company forms", "URSB — local company forms"],
+          ["Perceived credibility locally", "Depends on parent reputation", "Fully localised entity"],
         ],
       },
       {
         type: "h2",
-        text: "How We Can Help",
+        text: "Register Your Foreign Company with Mckeever & Associates",
       },
       {
         type: "para",
-        text: "Foreign company registration in Uganda involves legal translation and authentication of documents, coordinating between your home country and Uganda, and navigating both URSB and URA requirements. Mckeever & Associates manages the entire process, from document preparation through to your Certificate of Compliance. Contact us on WhatsApp for a detailed consultation and quotation.",
+        text: "Foreign company registration involves legal authentication of documents, coordinating between your home country and Uganda, and navigating both URSB and URA requirements simultaneously. The process is more complex than a standard local company registration and government fees are assessed in US dollars.",
+      },
+      {
+        type: "para",
+        text: "Mckeever & Associates manages the entire foreign company registration process — from document preparation and authentication guidance through to your Certificate of Compliance and TIN registration. Fees are assessed on a case-by-case basis depending on the structure and country of origin. Contact us on WhatsApp for a detailed consultation and quotation.",
       },
     ],
   },
@@ -487,8 +518,8 @@ export const ARTICLES: Article[] = [
     title: "How to Get a TIN in Uganda — Individual and Non-Individual Registration",
     description:
       "Everything you need to know about Uganda Revenue Authority TIN registration — who needs one, what documents are required, and how to apply as an individual or as a business.",
-    date: "February 2026",
-    dateISO: "2026-02-10",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "6 min read",
     sections: [
@@ -498,7 +529,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "callout",
-        text: "TIN registration is completely free of charge for both individuals and non-individuals. Any person or agent claiming to charge a government fee for TIN registration is acting unlawfully.",
+        text: "TIN registration is free of charge from URA for both individuals and non-individuals. Any person or agent claiming to charge a government fee for TIN registration is acting unlawfully. You only pay the service fee to Mckeever & Associates for handling the application on your behalf.",
       },
       {
         type: "h2",
@@ -602,16 +633,28 @@ export const ARTICLES: Article[] = [
           "PAYE — required as soon as you employ staff and pay salaries",
           "VAT — required once your annual turnover reaches or is expected to reach UGX 150 million",
           "EFRIS — mandatory for VAT-registered businesses and now extended to several non-VAT sectors from July 2025",
-          "Withholding tax — relevant if your business makes payments to suppliers or professionals",
+          "Withholding tax — relevant if your business makes payments to suppliers, consultants, or professionals",
         ],
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "Get Your TIN Registered by Mckeever & Associates",
       },
       {
         type: "para",
-        text: "We handle both individual and non-individual TIN registration, ensuring all documents are correctly prepared and submitted to avoid delays. We also ensure your TIN is correctly linked to your URSB company registration and that you are set up for all relevant tax types from the start. Contact us on WhatsApp to get started.",
+        text: "We handle both individual and non-individual TIN registration, ensuring all documents are correctly prepared and submitted to avoid delays. We also ensure your TIN is correctly linked to your URSB company registration and that you are set up for all relevant tax types from day one.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["Individual TIN Registration", "UGX 50,000"],
+          ["Non-Individual TIN Registration (Company)", "UGX 150,000"],
+        ],
+      },
+      {
+        type: "para",
+        text: "Contact us on WhatsApp to get your TIN registration done quickly and correctly.",
       },
     ],
   },
@@ -621,8 +664,8 @@ export const ARTICLES: Article[] = [
     title: "URA Tax Returns: What Every Small Business Owner in Uganda Must Know",
     description:
       "Which URA taxes apply to your business, when to file, penalties for late filing, and how to avoid the most common tax mistakes Ugandan SMEs make.",
-    date: "December 2025",
-    dateISO: "2025-12-10",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "8 min read",
     sections: [
@@ -692,7 +735,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "callout",
-        text: "File even if you have nothing to pay. A nil return submitted on time costs you nothing. A nil return filed late still attracts a penalty. This is one of the most avoidable compliance mistakes in Uganda.",
+        text: "File even if you have nothing to pay. A nil return submitted on time costs you nothing. A nil return filed late still attracts a penalty. This is one of the most avoidable and expensive compliance mistakes in Uganda.",
       },
       {
         type: "h2",
@@ -718,11 +761,25 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "Let Mckeever Handle Your URA Compliance",
       },
       {
         type: "para",
-        text: "We handle URA TIN registration, all return types (VAT, PAYE, income tax, withholding tax, rental income), and EFRIS registration and compliance. If you have existing arrears, we can review your URA account, identify the correct liability, and help you take advantage of the current amnesty waiver before the deadline. Reach out on WhatsApp for a free initial assessment.",
+        text: "Mckeever & Associates handles URA TIN registration, all return types (VAT, PAYE, income tax, withholding tax, rental income), and EFRIS registration and compliance. If you have existing arrears, we can review your URA account, identify the correct liability, and help you take advantage of the current amnesty waiver before the June 30, 2026 deadline.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["Non-Individual TIN Registration", "UGX 150,000"],
+          ["Monthly Tax Returns (VAT, PAYE, WHT)", "UGX 100,000 per return type"],
+          ["Annual Income Tax Return", "UGX 150,000"],
+          ["EFRIS Registration", "UGX 200,000"],
+        ],
+      },
+      {
+        type: "para",
+        text: "Contact us on WhatsApp for a free initial assessment of your tax position.",
       },
     ],
   },
@@ -732,8 +789,8 @@ export const ARTICLES: Article[] = [
     title: "VAT in Uganda — Registration, Returns, and Everything In Between",
     description:
       "When must you register for VAT with URA, how do you file monthly returns, what are the penalties for non-compliance, and what is the difference between taxable and exempt supplies?",
-    date: "January 2026",
-    dateISO: "2026-01-20",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "7 min read",
     sections: [
@@ -758,7 +815,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "Once either threshold is reached — or is reasonably expected to be reached — you are legally required to apply for VAT registration with URA. Voluntary registration is also available for businesses below the threshold that satisfy URA they have a fixed place of business, maintain proper records, and are fit and proper persons.",
+        text: "Once either threshold is reached — or is reasonably expected to be reached — you are legally required to apply for VAT registration with URA. Voluntary registration is also available for businesses below the threshold that can satisfy URA they have a fixed place of business, maintain proper records, and are fit and proper persons.",
       },
       {
         type: "h2",
@@ -817,15 +874,15 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "One of the key benefits of VAT registration is the ability to claim back (recover) VAT you have paid on your business inputs. For example, if you paid VAT on stock, equipment, or professional services, you can offset that input tax against the VAT you owe on your sales. Only the net difference is remitted to URA. To claim input tax, you must hold a valid EFRIS-generated tax invoice from a VAT-registered supplier.",
+        text: "One of the key benefits of VAT registration is the ability to claim back VAT you have paid on your business inputs. For example, if you paid VAT on stock, equipment, or professional services, you can offset that input tax against the VAT you owe on your sales. Only the net difference is remitted to URA. To claim input tax, you must hold a valid EFRIS-generated tax invoice from a VAT-registered supplier.",
       },
       {
         type: "h2",
-        text: "EFRIS — Mandatory for VAT Businesses",
+        text: "EFRIS — Mandatory for All VAT Businesses",
       },
       {
         type: "para",
-        text: "All VAT-registered businesses in Uganda are legally required to use EFRIS (Electronic Fiscal Receipting and Invoicing Solution) to generate all invoices and receipts. Paper invoices that are not generated through EFRIS are not recognised as valid tax invoices for input tax recovery or audit purposes. If your VAT-registered business is not yet on EFRIS, you are exposed to penalties that are explicitly excluded from the current tax amnesty waiver.",
+        text: "All VAT-registered businesses in Uganda are legally required to use EFRIS (Electronic Fiscal Receipting and Invoicing Solution) to generate all invoices and receipts. Paper invoices not generated through EFRIS are not recognised as valid tax invoices for input tax recovery or audit purposes. If your VAT-registered business is not yet on EFRIS, you are exposed to penalties that are explicitly excluded from the current tax amnesty waiver.",
       },
       {
         type: "h2",
@@ -842,11 +899,24 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "Let Mckeever Manage Your VAT Compliance",
       },
       {
         type: "para",
-        text: "We handle VAT registration, monthly return filing, EFRIS registration and setup, and reconciliation of your VAT account with URA. If you have outstanding VAT arrears, we can assess your position and help you use the current amnesty waiver to clear penalties before the June 30, 2026 deadline. Contact us on WhatsApp for a free assessment.",
+        text: "VAT compliance requires accurate bookkeeping, timely monthly filing, EFRIS-compliant invoicing, and reconciliation with your URA account. A single month of missed filing compounds quickly. Mckeever & Associates handles VAT registration, monthly return filing, EFRIS setup, and URA account reconciliation.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["VAT Registration", "UGX 150,000"],
+          ["Monthly VAT Return Filing", "UGX 100,000 per month"],
+          ["EFRIS Registration", "UGX 200,000"],
+        ],
+      },
+      {
+        type: "para",
+        text: "If you have outstanding VAT arrears, we can assess your position and help you use the current amnesty waiver to clear penalties before the June 30, 2026 deadline. Contact us on WhatsApp to get started.",
       },
     ],
   },
@@ -856,8 +926,8 @@ export const ARTICLES: Article[] = [
     title: "PAYE in Uganda — A Complete Guide for Employers",
     description:
       "Everything an employer in Uganda needs to know about Pay As You Earn: who it applies to, how to calculate it, monthly filing deadlines, and the penalties for getting it wrong.",
-    date: "November 2025",
-    dateISO: "2025-11-15",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "7 min read",
     sections: [
@@ -952,11 +1022,24 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "Outsource Your Payroll Compliance to Mckeever",
       },
       {
         type: "para",
-        text: "We handle PAYE registration, monthly payroll calculations, return filing, NSSF registration, and annual reconciliation returns. If you have outstanding PAYE arrears, we can help you take advantage of the current amnesty waiver. Contact us on WhatsApp to discuss your payroll compliance requirements.",
+        text: "Monthly PAYE filing is a recurring obligation that must be met whether you have one employee or fifty. Mckeever & Associates handles PAYE registration, monthly payroll calculations, PAYE return filing, NSSF registration, and annual reconciliation returns. We ensure every deadline is met without you having to track it.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["PAYE Registration", "UGX 100,000"],
+          ["Monthly PAYE Return Filing", "UGX 100,000 per month"],
+          ["Annual PAYE Reconciliation Return", "UGX 150,000"],
+        ],
+      },
+      {
+        type: "para",
+        text: "Contact us on WhatsApp to discuss your payroll compliance requirements.",
       },
     ],
   },
@@ -966,8 +1049,8 @@ export const ARTICLES: Article[] = [
     title: "Withholding Tax in Uganda — What Your Business Needs to Know",
     description:
       "Which payments attract withholding tax in Uganda, who must deduct it, the applicable rates, and how to file your monthly withholding tax return with URA.",
-    date: "October 2025",
-    dateISO: "2025-10-20",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "6 min read",
     sections: [
@@ -987,7 +1070,7 @@ export const ARTICLES: Article[] = [
         type: "ul",
         items: [
           "Government entities — required to withhold on most payments they make for goods and services",
-          "Designated withholding agents — companies specifically listed by URA as designated agents are required to withhold on payments such as rent and goods and services contracts",
+          "Designated withholding agents — companies specifically listed by URA are required to withhold on payments such as rent and goods and services contracts",
           "Any resident person — required to withhold on professional and management fees paid to resident providers",
           "Any person making payments to non-residents — dividends, interest, royalties, rent, and service fees paid to foreign persons attract withholding tax regardless of who is paying",
         ],
@@ -1002,10 +1085,10 @@ export const ARTICLES: Article[] = [
         rows: [
           ["Professional and management fees", "6%", "15%"],
           ["Rent (if payer is a designated agent)", "6%", "15%"],
-          ["Dividends", "15% (10% if listed)", "15%"],
+          ["Dividends", "15% (10% if listed company)", "15%"],
           ["Interest", "15%", "15%"],
           ["Royalties", "—", "15%"],
-          ["Goods and services contracts (government/designated agents)", "6%", "15%"],
+          ["Goods and services (government or designated agents)", "6%", "15%"],
           ["Insurance and advertising commissions", "10%", "—"],
         ],
       },
@@ -1015,11 +1098,11 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "When a resident person pays professional fees — to a lawyer, accountant, engineer, consultant, architect, or surveyor — they are required to deduct 6% withholding tax from the payment and remit it to URA. This is one of the most commonly overlooked obligations for small businesses. For example, if your business pays a lawyer UGX 500,000, you should remit UGX 30,000 to URA and pay the lawyer only UGX 470,000.",
+        text: "When a resident person pays professional fees — to a lawyer, accountant, engineer, consultant, architect, or surveyor — they are required to deduct 6% withholding tax from the payment and remit it to URA. This is one of the most commonly overlooked obligations for small businesses. For example, if your business pays a consultant UGX 500,000, you should remit UGX 30,000 to URA and pay the consultant only UGX 470,000.",
       },
       {
         type: "callout",
-        text: "Withholding tax is a tax on the recipient, not an additional cost to you as the payer. The obligation is to deduct from the gross amount due — not to add on top of it. Failing to deduct makes you liable to URA for the full amount that should have been withheld.",
+        text: "Withholding tax is a tax on the recipient, not an additional cost to you as the payer. The obligation is to deduct from the gross amount due. Failing to deduct makes you liable to URA for the full amount that should have been withheld.",
       },
       {
         type: "h2",
@@ -1027,7 +1110,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "Withholding tax deducted during a calendar month must be remitted to URA by the 15th of the following month. A monthly withholding tax return must also be filed through the URA e-services portal, even in months where no withholding was made (nil returns are required).",
+        text: "Withholding tax deducted during a calendar month must be remitted to URA by the 15th of the following month. A monthly withholding tax return must also be filed through the URA e-services portal, even in months where no withholding was made — nil returns are required.",
       },
       {
         type: "h2",
@@ -1051,11 +1134,23 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "Let Mckeever Handle Your Withholding Tax Returns",
       },
       {
         type: "para",
-        text: "We advise businesses on their withholding tax obligations, assist with registration, handle monthly return filing, and help correct any historic non-compliance. If you have outstanding withholding tax liabilities, the current URA Tax Amnesty Waiver (June 30, 2026 deadline) may allow you to pay only the principal and have all penalties and interest waived. Contact us on WhatsApp for a free assessment.",
+        text: "Withholding tax obligations catch many businesses off guard — especially when it comes to professional fees and rent. Mckeever & Associates advises businesses on their obligations, handles monthly return filing, issues withholding tax certificates, and helps correct any historic non-compliance.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["Monthly Withholding Tax Return Filing", "UGX 100,000 per month"],
+          ["WHT compliance review and catch-up", "Contact us for quotation"],
+        ],
+      },
+      {
+        type: "para",
+        text: "If you have outstanding withholding tax liabilities, the current URA Tax Amnesty Waiver (June 30, 2026 deadline) may allow you to pay only the principal and have all penalties and interest waived. Contact us on WhatsApp for a free assessment.",
       },
     ],
   },
@@ -1065,8 +1160,8 @@ export const ARTICLES: Article[] = [
     title: "Income Tax Returns in Uganda — A Guide for Businesses and Individuals",
     description:
       "How Uganda's income tax self-assessment system works, when provisional and final returns are due, how to file through URA's e-services portal, and the penalties for missing deadlines.",
-    date: "September 2025",
-    dateISO: "2025-09-10",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "7 min read",
     sections: [
@@ -1092,7 +1187,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "The provisional return is an estimate of your income tax liability for the current tax year, filed before the year ends. It is accompanied by payment of at least 50% of the estimated liability. For non-individual taxpayers (companies), this is due by the end of the 6th month of your accounting year. For individual taxpayers with business income, the provisional return is due by the end of your 6th month as well.",
+        text: "The provisional return is an estimate of your income tax liability for the current tax year, filed before the year ends. It is accompanied by payment of at least 50% of the estimated liability. For non-individual taxpayers (companies), this is due by the end of the 6th month of your accounting year.",
       },
       {
         type: "h3",
@@ -1118,11 +1213,11 @@ export const ARTICLES: Article[] = [
         type: "ol",
         items: [
           "Log into www.ura.go.ug with your TIN and password",
-          "Navigate to e-Returns → File a Return and select the relevant return type (provisional or final) and the applicable period",
-          "Download the Excel return template (macros must be enabled)",
+          "Navigate to e-Returns → File a Return and select the return type (provisional or final) and the applicable period",
+          "Download the Excel return template — enable macros before completing",
           "Complete the template with your income, allowable deductions, and calculated tax",
-          "Validate the template within the file before uploading",
-          "Upload and submit the return — you will receive an e-acknowledgement slip as confirmation",
+          "Validate the template before uploading",
+          "Upload and submit — you will receive an e-acknowledgement slip as confirmation",
           "Pay any tax due through the URA payment gateway or at any authorised bank",
         ],
       },
@@ -1143,7 +1238,7 @@ export const ARTICLES: Article[] = [
           "Depreciation on business assets at URA-prescribed rates",
           "Interest on business loans from financial institutions",
           "Professional fees — legal, accounting, and consultancy costs",
-          "Bad debts that have been written off and meet URA's criteria",
+          "Bad debts written off that meet URA's qualifying criteria",
         ],
       },
       {
@@ -1164,19 +1259,32 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h2",
-        text: "Tax Amnesty — Clearing Old Arrears",
+        text: "Tax Amnesty — Clear Old Arrears Before June 2026",
       },
       {
         type: "para",
-        text: "If your business has outstanding income tax principal from periods before June 30, 2024, the current URA Tax Amnesty Waiver allows you to pay only the principal tax and have 100% of accumulated interest and penalties cancelled. The deadline for this waiver is June 30, 2026. See our separate article for full details.",
+        text: "If your business has outstanding income tax principal from periods before June 30, 2024, the current URA Tax Amnesty Waiver allows you to pay only the principal tax and have 100% of accumulated interest and penalties cancelled. The deadline for this waiver is June 30, 2026.",
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "File Your Returns with Mckeever & Associates",
       },
       {
         type: "para",
-        text: "We prepare and file provisional and final income tax returns for both companies and individuals, ensure your allowable deductions are correctly claimed, and advise on any URA queries or audit notices. If you have outstanding arrears, we can help you resolve them before the amnesty deadline. Contact us on WhatsApp to discuss your situation.",
+        text: "Income tax returns — especially the final return — require accurate books of accounts, correct application of allowable deductions, and knowledge of URA's current assessment rules. An incorrectly filed return can trigger a URA audit. Mckeever & Associates prepares and files provisional and final income tax returns for both companies and individuals.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["Annual Income Tax Return (company or individual)", "UGX 150,000"],
+          ["Provisional Tax Return", "UGX 100,000"],
+          ["Tax Amnesty assessment and filing", "Contact us for quotation"],
+        ],
+      },
+      {
+        type: "para",
+        text: "Contact us on WhatsApp to discuss your income tax filing requirements.",
       },
     ],
   },
@@ -1186,8 +1294,8 @@ export const ARTICLES: Article[] = [
     title: "URA Tax Amnesty 2026: How to Clear Your Tax Arrears Before the Deadline",
     description:
       "Uganda's active URA tax waiver lets businesses pay only their principal tax and wipe 100% of penalties and interest. The deadline is June 30, 2026. Here is how to use it.",
-    date: "February 2026",
-    dateISO: "2026-02-01",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "5 min read",
     sections: [
@@ -1248,7 +1356,7 @@ export const ARTICLES: Article[] = [
         headers: ["What You Pay", "What Gets Waived"],
         rows: [
           ["100% of principal tax by June 30, 2026", "100% of accumulated interest and penalties"],
-          ["50% of principal tax", "50% of interest and penalties (pro-rata waiver)"],
+          ["50% of principal tax", "50% of interest and penalties (pro-rata)"],
         ],
       },
       {
@@ -1261,7 +1369,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "URA offers instalment arrangements for businesses that cannot settle the full amount in a single payment. Small liabilities may be spread over 2 instalments; larger amounts may qualify for extended arrangements. Contact URA on 0800 217 000 (toll-free) or WhatsApp 0772 140 000 to arrange a payment plan before the deadline.",
+        text: "URA offers instalment arrangements for businesses that cannot settle the full amount in one payment. Small liabilities can be spread over 2 instalments; larger amounts may qualify for extended arrangements. Contact URA on 0800 217 000 (toll-free) or WhatsApp 0772 140 000 to arrange a payment plan before the deadline.",
       },
       {
         type: "h2",
@@ -1272,22 +1380,35 @@ export const ARTICLES: Article[] = [
         items: [
           "Log into your URA account at ura.go.ug using your TIN and password",
           "Check your tax ledger carefully to identify all outstanding principal balances",
-          "Contact URA to reconcile your account if any figures look incorrect — do this before making payment",
+          "Contact URA to reconcile your account if any figures look incorrect — do this before making any payment",
           "Pay the principal tax (full or partial) through URA's payment system",
-          "Keep all payment receipts — the waiver is automatic but a written confirmation from URA is advisable for your records",
+          "Keep all payment receipts — the waiver is automatic but a written confirmation from URA is advisable",
         ],
       },
       {
         type: "callout",
-        text: "Do not pay without first checking your ledger. Some tax debts may be disputed or incorrectly assessed. Reconcile with URA before paying to ensure you are not settling an amount that is wrong.",
+        text: "Do not pay without checking your ledger first. Some tax debts may be disputed or incorrectly assessed. Reconcile with URA before paying to ensure you are not settling an amount that is wrong.",
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "Use the Amnesty Before It Expires — Let Mckeever Help",
       },
       {
         type: "para",
-        text: "Many businesses have more accumulated debt than they realise — and some have less, due to incorrect URA assessments or returns that were never processed correctly. We review your URA account, identify qualifying arrears, correct any errors in your returns, and help you pay only what is genuinely owed before the deadline. This is time-sensitive. Contact us on WhatsApp to get your situation assessed quickly.",
+        text: "Many businesses have more accumulated debt than they realise — and some have less, due to incorrect URA assessments or returns that were never processed correctly. Mckeever & Associates reviews your URA account, identifies qualifying arrears, corrects any errors in your returns, and helps you pay only what is genuinely owed before the deadline. This is time-sensitive — the June 30, 2026 deadline is firm.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["URA account review and amnesty assessment", "UGX 150,000"],
+          ["Return corrections and resubmission", "UGX 100,000 per return"],
+          ["Full tax position review and clearance plan", "Contact us for quotation"],
+        ],
+      },
+      {
+        type: "para",
+        text: "Contact us on WhatsApp immediately. The sooner you act, the more time you have to reconcile your account and pay the correct amount before the window closes.",
       },
     ],
   },
@@ -1298,15 +1419,15 @@ export const ARTICLES: Article[] = [
     slug: "what-is-efris-and-how-to-register",
     title: "What Is EFRIS and Who Must Register? Uganda's Electronic Invoicing System Explained",
     description:
-      "EFRIS is Uganda's mandatory digital invoicing system managed by URA. Find out who must register, how to set it up, and the penalties for non-compliance — including the July 2025 expansion.",
-    date: "February 2026",
-    dateISO: "2026-02-20",
+      "EFRIS is Uganda's mandatory digital invoicing system managed by URA. Find out who must register, how to set it up, and the penalties for non-compliance — including the July 2025 expansion to 12 new sectors.",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "URA Tax & Compliance",
     readTime: "7 min read",
     sections: [
       {
         type: "para",
-        text: "EFRIS — the Electronic Fiscal Receipting and Invoicing Solution — is a digital system managed by the Uganda Revenue Authority (URA) that requires businesses to generate and issue invoices and receipts electronically, with each transaction transmitted to URA in real time for validation. It was established under Section 73A of the Tax Procedures Code Act 2014 and has been in mandatory operation for VAT-registered businesses since January 1, 2021.",
+        text: "EFRIS — the Electronic Fiscal Receipting and Invoicing Solution — is a digital system managed by the Uganda Revenue Authority (URA) that requires businesses to generate and issue invoices and receipts electronically, with each transaction transmitted to URA in real time for validation. It was established under Section 73A of the Tax Procedures Code Act 2014 and has been mandatory for VAT-registered businesses since January 1, 2021.",
       },
       {
         type: "h2",
@@ -1314,7 +1435,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "EFRIS was introduced to reduce tax evasion through suppressed invoices and undeclared transactions, improve the accuracy of VAT and income tax filing, create a real-time audit trail for URA without requiring physical inspections, and bring Uganda's tax administration in line with regional and international digital standards.",
+        text: "EFRIS was introduced to reduce tax evasion through suppressed invoices and undeclared transactions, improve the accuracy of VAT and income tax filing, create a real-time audit trail for URA without requiring physical inspections, and align Uganda's tax administration with regional and international digital standards.",
       },
       {
         type: "h2",
@@ -1334,7 +1455,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h3",
-        text: "Expanded Mandatory Coverage from July 1, 2025 (non-VAT businesses in these sectors):",
+        text: "Expanded from July 1, 2025 — now also includes non-VAT businesses in:",
       },
       {
         type: "ul",
@@ -1355,7 +1476,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "callout",
-        text: "If your business operates in any of the sectors listed above — even if you are not VAT-registered — you are now required to register for and use EFRIS. Operating without EFRIS in these sectors is a compliance violation that carries its own penalty regime, separate from and not covered by the current tax amnesty waiver.",
+        text: "As of March 2026: if your business operates in any sector listed above — even if you are not VAT-registered — you are legally required to use EFRIS. EFRIS non-compliance penalties are excluded from the current Tax Amnesty Waiver. There is no relief for this. Act now.",
       },
       {
         type: "h2",
@@ -1363,7 +1484,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "When you make a sale or issue a service invoice, you generate it through the EFRIS system rather than a paper book or generic accounting software. EFRIS validates the transaction and returns a unique verification code. The receipt or invoice is then issued to your customer with this code, which they can verify on URA's platform. URA has a real-time record of every transaction.",
+        text: "When you make a sale or issue a service invoice, you generate it through the EFRIS system rather than a paper book or generic accounting software. EFRIS validates the transaction and returns a unique verification code. The receipt or invoice is issued to your customer with this code, which they can verify on URA's platform. URA has a real-time record of every transaction.",
       },
       {
         type: "h2",
@@ -1375,7 +1496,7 @@ export const ARTICLES: Article[] = [
           "A valid TIN registered with URA",
           "An active URA portal account with a working password",
           "A registered email address or phone number on your URA account",
-          "An internet connection (for e-invoicing) or an Electronic Fiscal Device (EFD) for point-of-sale businesses",
+          "An internet connection (for e-invoicing) or an Electronic Fiscal Device (EFD) for point-of-sale retail businesses",
         ],
       },
       {
@@ -1400,7 +1521,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "After EFRIS registration and approval, every receipt or invoice you issue must come through the system. Paper or generic invoices are no longer valid for tax purposes. Your customers who are VAT-registered can only claim input tax credit on purchases supported by valid EFRIS invoices.",
+        text: "After EFRIS registration, every receipt or invoice you issue must come through the system. Paper or generic invoices are no longer valid for tax purposes. Your VAT-registered customers can only claim input tax credit on purchases backed by valid EFRIS invoices.",
       },
       {
         type: "h2",
@@ -1408,15 +1529,27 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "EFRIS penalties are handled under a dedicated regime that is separate from other tax penalties. Critically, EFRIS non-compliance penalties are explicitly excluded from the current URA Tax Amnesty Waiver — meaning there is no shortcut. If your business should be on EFRIS and is not, this must be corrected as a matter of urgency.",
+        text: "EFRIS penalties are handled under a dedicated regime that is separate from other tax penalties. Critically, EFRIS non-compliance penalties are explicitly excluded from the current URA Tax Amnesty Waiver. If your business should be on EFRIS and is not, this must be corrected immediately.",
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "Get Registered on EFRIS — Mckeever & Associates",
       },
       {
         type: "para",
-        text: "We register businesses on EFRIS, train staff on how to use the system correctly, and assist with the setup of accounting software integration where applicable. We also advise on which invoicing method best suits your business type. Contact us on WhatsApp to get your EFRIS registration done correctly.",
+        text: "EFRIS registration sounds straightforward but commonly runs into portal issues, incorrect setup of business locations, and confusion over which invoicing method is appropriate for your business type. Mckeever & Associates registers your business on EFRIS, trains you or your staff on generating compliant invoices, and assists with accounting software integration where applicable.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["EFRIS Registration", "UGX 200,000"],
+          ["EFRIS per invoice issuance (managed service)", "UGX 100,000 per issuance"],
+        ],
+      },
+      {
+        type: "para",
+        text: "Contact us on WhatsApp to get your EFRIS registration done correctly and quickly.",
       },
     ],
   },
@@ -1428,8 +1561,8 @@ export const ARTICLES: Article[] = [
     title: "KCCA Trading Licence: How to Apply, Renew, and Avoid Fines in Kampala",
     description:
       "Everything Kampala businesses need to know about obtaining and renewing a KCCA trading licence — required documents, the application process, licence duration, and consequences of operating without one.",
-    date: "November 2025",
-    dateISO: "2025-11-20",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "KCCA Licences",
     readTime: "6 min read",
     sections: [
@@ -1462,11 +1595,11 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "A KCCA trading licence is valid for one year from the date it is issued. For example, if your licence is issued on 13 March 2025, it expires on 13 March 2026. Your renewal date is tied to your original issue date — not to a calendar year. Once your licence expires, you are technically operating unlicensed and exposed to enforcement action until you renew.",
+        text: "A KCCA trading licence is valid for exactly one year from the date it is issued. For example, if your licence is issued on 13 March 2025, it expires on 13 March 2026. Your renewal date is tied to your original issue date — not to a calendar year. Once your licence expires, you are technically operating unlicensed and are immediately exposed to enforcement action.",
       },
       {
         type: "callout",
-        text: "Keep a record of the exact date your licence was issued. KCCA does not always send renewal reminders. Your responsibility is to track your expiry date and initiate renewal before it lapses.",
+        text: "Keep a record of the exact date your licence was issued — this is your annual renewal date. KCCA does not always send renewal reminders. The responsibility is entirely yours to track the expiry date and renew before it lapses.",
       },
       {
         type: "h2",
@@ -1474,7 +1607,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "KCCA trading licence fees are not fixed — they are assessed based on the nature of your business, the location and size of your premises, and the business category as graded under the Trade (Licensing) (Grading of Business Areas) Instrument, 2017. A small food stall in Makindye will pay significantly less than a large office in the Central Division. The best way to know your specific fee is to visit your nearest KCCA Division office or contact us.",
+        text: "KCCA trading licence fees are not fixed — they are assessed based on the nature of your business, the location and size of your premises, and the business category as graded under the Trade (Licensing) (Grading of Business Areas) Instrument, 2017. A small food stall in Makindye will pay significantly less than a large office in the Central Division. Contact us for guidance on your specific category and expected government fee.",
       },
       {
         type: "h2",
@@ -1515,7 +1648,7 @@ export const ARTICLES: Article[] = [
         type: "ol",
         items: [
           "Submit your application at the relevant KCCA Division office — Kawempe, Nakawa, Lubaga, Makindye, or Central Division — or via the KCCA eCitie portal at kcca.go.ug",
-          "A KCCA Revenue Officer assesses your business category and determines the applicable fee",
+          "A KCCA Revenue Officer assesses your business category and determines the applicable government fee",
           "You receive a KCCA Bank Payment Advice Form",
           "Pay the assessed fee at a designated bank",
           "Present your payment receipt at the Division office",
@@ -1538,18 +1671,30 @@ export const ARTICLES: Article[] = [
         type: "ul",
         items: [
           "Assuming their URSB registration covers the trading licence — it does not. These are two entirely separate requirements.",
-          "Forgetting to track their licence expiry date — KCCA does not always send reminders, and the licence expires exactly one year from the date it was issued.",
+          "Forgetting to track their licence expiry date — your licence expires exactly one year from the date it was issued, KCCA does not always send reminders.",
           "Moving premises without updating their licence — your licence is tied to your registered business address, and a change of location requires a fresh assessment.",
-          "Expanding their business activities without applying for a category change — for example, adding food service to a retail shop requires updating your licence category.",
+          "Expanding their business activities without applying for a category change — adding food service to a retail shop, for example, requires updating your licence category.",
         ],
       },
       {
         type: "h2",
-        text: "How We Can Help",
+        text: "Apply or Renew Your KCCA Licence with Mckeever & Associates",
       },
       {
         type: "para",
-        text: "Mckeever & Associates handles new KCCA trading licence applications, annual renewals, address changes, and category amendments for businesses in Kampala. We manage the paperwork, follow up with KCCA offices, and ensure your licence is obtained or renewed without unnecessary delay. Contact us on WhatsApp to get started.",
+        text: "Mckeever & Associates handles new KCCA trading licence applications, annual renewals, address changes, and category amendments for businesses across all five Kampala divisions. We manage the paperwork, attend the KCCA division offices on your behalf, and follow up until your licence is in your hands.",
+      },
+      {
+        type: "table",
+        headers: ["Service", "Our Fee (Starting From)"],
+        rows: [
+          ["New KCCA Trading Licence Application", "UGX 150,000"],
+          ["Annual Licence Renewal", "UGX 150,000"],
+        ],
+      },
+      {
+        type: "para",
+        text: "Government fees assessed by KCCA are separate and depend on your business category and location. Contact us on WhatsApp to apply or renew your licence without the hassle.",
       },
     ],
   },
@@ -1559,8 +1704,8 @@ export const ARTICLES: Article[] = [
     title: "Beneficial Ownership Filing with URSB — What Every Company Director Must Know",
     description:
       "Since 2022, all Ugandan companies must file a Beneficial Ownership declaration (Form 1) with URSB. Here is who qualifies as a beneficial owner, what documents are required, and the penalties for non-compliance.",
-    date: "January 2026",
-    dateISO: "2026-01-10",
+    date: "March 2026",
+    dateISO: "2026-03-13",
     category: "Company Registration",
     readTime: "6 min read",
     sections: [
@@ -1609,7 +1754,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "For each beneficial owner, you must disclose:",
+        text: "For each beneficial owner, the following information must be disclosed to URSB:",
       },
       {
         type: "ul",
@@ -1640,7 +1785,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "callout",
-        text: "New companies must file beneficial ownership information at the time of incorporation. For existing companies, this should have been filed by February 2023. If your company has not yet filed, do so as soon as possible — failure to file blocks you from conducting other URSB transactions.",
+        text: "New companies must file beneficial ownership information at the time of incorporation. Existing companies that have not yet filed must do so immediately — failure to file blocks you from conducting any other URSB transactions.",
       },
       {
         type: "h2",
@@ -1648,7 +1793,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "para",
-        text: "Beneficial ownership is not a one-off filing. Whenever there is a change in who owns or controls your company, you must notify URSB within 14 days of the change. This includes changes in shareholding, new director appointments with significant control, and changes in the identity of any person with significant influence over the business.",
+        text: "Beneficial ownership is not a one-off filing. Whenever there is a change in who owns or controls your company, you must notify URSB within 14 days of the change. This includes changes in shareholding, new director appointments with significant control, and changes in the identity of any person exercising significant influence over the business.",
       },
       {
         type: "h2",
@@ -1672,11 +1817,15 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "h2",
-        text: "How Mckeever & Associates Can Help",
+        text: "File Your Beneficial Ownership Declaration with Mckeever",
       },
       {
         type: "para",
-        text: "We assist companies with preparing and filing their Beneficial Ownership declarations, including complex structures involving corporate shareholders and foreign nationals. We also set up systems to ensure you remain compliant when ownership or control changes occur. Contact us on WhatsApp to get your declaration filed promptly.",
+        text: "Beneficial ownership declarations require careful preparation — especially for companies with corporate shareholders, multiple directors, or foreign nationals in the ownership structure. Mckeever & Associates assists companies with preparing and filing Form 1, including complex structures, and sets up systems to ensure you are notified when changes need to be reported.",
+      },
+      {
+        type: "para",
+        text: "Beneficial ownership filing is included as standard in our company registration service. For existing companies that still need to file, contact us on WhatsApp and we will get it done promptly.",
       },
     ],
   },
