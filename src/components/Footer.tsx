@@ -15,7 +15,7 @@ const Footer = () => (
         <div>
           <h3 className="mb-3 font-display text-lg font-semibold">{COMPANY_NAME}</h3>
           <p className="text-sm text-primary-foreground/70">
-            Business registration, tax compliance and trading licences for Ugandan entrepreneurs.
+            Company registration, tax compliance and trading licences for Ugandan entrepreneurs.
           </p>
           <p className="mt-4 text-xs text-primary-foreground/50">
             {COMPANY_NAME} is the trading name of {LEGAL_NAME}, a URSB‑registered Ugandan business.

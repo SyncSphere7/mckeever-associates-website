@@ -7,14 +7,14 @@ import { useSEO } from "@/hooks/use-seo";
 import { ARTICLES } from "@/data/articles";
 
 const CATEGORY_COLORS: Record<string, string> = {
-  "Business Registration": "bg-blue-50 text-blue-700",
+  "Company Registration": "bg-blue-50 text-blue-700",
   "URA Tax & Compliance": "bg-amber-50 text-amber-700",
   "KCCA Licences": "bg-green-50 text-green-700",
 };
 
 const Resources = () => {
   useSEO({
-    title: "Resources — Guides on Business Registration & Tax Compliance in Uganda",
+    title: "Resources — Guides on Company Registration & Tax Compliance in Uganda",
     description:
       "Free guides and articles on company registration with URSB, URA VAT and PAYE, KCCA trading licences, and choosing the right business structure in Uganda.",
     path: "/resources",
@@ -27,7 +27,7 @@ const Resources = () => {
         <div className="container mx-auto max-w-3xl text-center">
           <h1 className="font-display text-4xl font-bold">Resources</h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            Practical guides written for Ugandan entrepreneurs — on business registration, tax compliance, and trading licences.
+            Practical guides written for Ugandan entrepreneurs — on company registration, tax compliance, and trading licences.
           </p>
         </div>
       </ScrollReveal>

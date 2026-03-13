@@ -60,9 +60,9 @@ const TESTIMONIALS = [
 
 const Index = () => {
   useSEO({
-    title: "Business Registration & Tax Compliance in Uganda",
+    title: "Company Registration & Tax Compliance in Uganda",
     description:
-      "Mckeever & Associates helps Ugandan entrepreneurs with URSB business registration, URA tax compliance, and KCCA trading licences. Clear pricing, professional service in Kampala.",
+      "Mckeever & Associates helps Ugandan entrepreneurs with URSB company registration, URA tax compliance, and KCCA trading licences. Clear pricing, professional service in Kampala.",
     path: "/",
   });
 
@@ -75,7 +75,7 @@ const Index = () => {
             <div className="mx-auto max-w-3xl text-center">
               <img src={logo} alt="Mckeever & Associates" className="mx-auto mb-8 h-20 md:h-24" />
               <h1 className="font-display text-4xl font-bold leading-tight tracking-tight md:text-5xl lg:text-6xl">
-                Business Registration & Tax Compliance, Done For You.
+                Company Registration & Tax Compliance, Done For You.
               </h1>
               <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
                 Mckeever & Associates helps Ugandan entrepreneurs handle URSB registrations, URA taxes and KCCA trading licences so they can focus on running the business.

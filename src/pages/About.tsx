@@ -38,7 +38,7 @@ const About = () => {
           <h2 className="mb-6 font-display text-2xl font-bold">Our Story</h2>
           <div className="space-y-4 text-foreground/90 leading-relaxed">
             <p>
-              {COMPANY_NAME} was founded with a simple mission: make business registration and tax compliance accessible to every Ugandan entrepreneur. Over 12 years later, that mission hasn't changed.
+              {COMPANY_NAME} was founded with a simple mission: make company registration and tax compliance accessible to every Ugandan entrepreneur. Over 12 years later, that mission hasn't changed.
             </p>
             <p>
               We've helped hundreds of businesses register with URSB, stay compliant with URA, and obtain their KCCA trading licences. From sole proprietors opening their first shop to established companies restructuring their tax affairs, we bring the same level of care and professionalism to every client.

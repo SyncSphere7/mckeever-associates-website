@@ -78,7 +78,7 @@ const KCCALicences = () => {
         </ScrollReveal>
         <div className="grid gap-3 sm:grid-cols-2">
           {[
-            "Business registration certificate or details",
+            "Company registration certificate or details",
             "Business location / physical address",
             "Tenancy agreement or proof of occupancy",
             "National ID of the business owner / director",

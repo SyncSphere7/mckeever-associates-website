@@ -9,9 +9,9 @@ import { useSEO } from "@/hooks/use-seo";
 
 const Services = () => {
   useSEO({
-    title: "Services & Pricing — Business Registration, URA Tax & KCCA Licences",
+    title: "Services & Pricing — Company Registration, URA Tax & KCCA Licences",
     description:
-      "View clear, upfront pricing for URSB business registration, URA tax compliance, and KCCA trading licences. Mckeever & Associates — serving Ugandan entrepreneurs.",
+      "View clear, upfront pricing for URSB company registration, URA tax compliance, and KCCA trading licences. Mckeever & Associates — serving Ugandan entrepreneurs.",
     path: "/services",
   });
 
@@ -29,11 +29,11 @@ const Services = () => {
       </ScrollReveal>
     </section>
 
-    {/* Business Registration */}
+    {/* Registration Services */}
     <section className="border-t border-border py-16">
       <div className="container">
         <ScrollReveal>
-          <h2 className="mb-8 font-display text-3xl font-bold">Business Registration (URSB)</h2>
+          <h2 className="mb-8 font-display text-3xl font-bold">Registration Services (URSB)</h2>
         </ScrollReveal>
         <div className="grid gap-8 md:grid-cols-2">
           <ScrollReveal delay={0.1}>

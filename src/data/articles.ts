@@ -26,7 +26,7 @@ export const ARTICLES: Article[] = [
       "A step-by-step guide to incorporating a limited company with URSB, including required documents, costs, timelines, and the annual obligations you must not miss.",
     date: "January 2026",
     dateISO: "2026-01-15",
-    category: "Business Registration",
+    category: "Company Registration",
     readTime: "7 min read",
     sections: [
       {
@@ -370,7 +370,7 @@ export const ARTICLES: Article[] = [
       "The key differences between registering a business name and incorporating a limited company with URSB — and how to decide which structure fits your situation.",
     date: "October 2025",
     dateISO: "2025-10-05",
-    category: "Business Registration",
+    category: "Company Registration",
     readTime: "6 min read",
     sections: [
       {
@@ -599,7 +599,7 @@ export const ARTICLES: Article[] = [
       "URSB struck off nearly 300,000 companies in 2023 alone. Learn the five most common mistakes that lead to deregistration — and the heavy penalties that follow.",
     date: "March 2026",
     dateISO: "2026-03-01",
-    category: "Business Registration",
+    category: "Company Registration",
     readTime: "6 min read",
     sections: [
       {

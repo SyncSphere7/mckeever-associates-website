@@ -29,7 +29,7 @@ const SERVICES = [
 
 const Contact = () => {
   useSEO({
-    title: "Contact Us — Get Help with Business Registration & Tax Compliance",
+    title: "Contact Us — Get Help with Company Registration & Tax Compliance",
     description:
       "Reach Mckeever & Associates by WhatsApp, phone, or email. Based at Padre Pio House, Kampala. We're happy to help with URSB registrations, URA taxes, and KCCA licences.",
     path: "/contact",
@@ -62,7 +62,7 @@ const Contact = () => {
           <div className="container mx-auto max-w-3xl text-center">
             <h1 className="font-display text-4xl font-bold">Contact Us</h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              Get in touch — we'd love to help with your business registration, taxes or licences.
+              Get in touch — we'd love to help with your company registration, taxes or licences.
             </p>
           </div>
         </ScrollReveal>

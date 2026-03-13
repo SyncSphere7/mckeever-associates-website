@@ -30,15 +30,15 @@ const FAQS = [
   },
   {
     q: "What if I need multiple services?",
-    a: "We offer bundled packages — for example, business registration + TIN registration + KCCA licence. Contact us for a combined quote and save time and money.",
+    a: "We offer bundled packages — for example, company registration + TIN registration + KCCA licence. Contact us for a combined quote and save time and money.",
   },
 ];
 
 const FAQsPage = () => {
   useSEO({
-    title: "FAQs — Business Registration, URA Taxes & KCCA Licences in Uganda",
+    title: "FAQs — Company Registration, URA Taxes & KCCA Licences in Uganda",
     description:
-      "Answers to common questions about business registration timelines, URA tax documents, KCCA trading licence fees, and how Mckeever & Associates works.",
+      "Answers to common questions about company registration timelines, URA tax documents, KCCA trading licence fees, and how Mckeever & Associates works.",
     path: "/faqs",
     structuredData: {
       "@context": "https://schema.org",
