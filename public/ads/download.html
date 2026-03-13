@@ -2,120 +2,193 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Mckeever & Associates — Ad Downloads</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mckeever &amp; Associates — Ad Downloads</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <style>
-    *{box-sizing:border-box;margin:0;padding:0;}
-    body{font-family:sans-serif;background:#f5f5f5;padding:32px;color:#1A2B4A;}
-    h1{font-size:22px;margin-bottom:8px;}
-    .intro{color:#666;margin-bottom:24px;font-size:14px;}
-    .section-title{font-size:18px;font-weight:700;color:#C0392B;margin:32px 0 16px;padding-top:16px;border-top:2px solid #eee;}
-    .ad-section{background:white;border-radius:12px;padding:24px;margin-bottom:24px;box-shadow:0 1px 4px rgba(0,0,0,0.08);}
-    .ad-section h2{font-size:14px;margin-bottom:14px;color:#1A2B4A;}
-    .sizes{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;}
-    .size-btn{display:flex;flex-direction:column;align-items:center;gap:5px;}
-    button{background:#C0392B;color:white;border:none;border-radius:7px;padding:9px 14px;font-size:12px;cursor:pointer;font-weight:600;}
-    button:hover{background:#a93226;}
-    button:disabled{background:#ccc;cursor:not-allowed;}
-    .size-label{font-size:10px;color:#888;text-align:center;}
-    .preview-frame{width:100%;max-width:360px;aspect-ratio:1;border:1px solid #eee;border-radius:8px;overflow:hidden;margin-bottom:12px;}
-    iframe{width:100%;height:100%;border:none;}
-    .instructions{background:#FFF8F8;border:1px solid #f5c6c6;border-radius:8px;padding:16px;margin-bottom:28px;font-size:13px;line-height:1.7;}
-    .instructions strong{color:#C0392B;}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; background: #f0f0f0; padding: 20px; color: #1A2B4A; }
+    h1 { font-size: 20px; margin-bottom: 6px; }
+    .intro { color: #555; margin-bottom: 16px; font-size: 13px; }
+    .notice {
+      background: #fff8f8; border: 1px solid #f5c6c6; border-radius: 8px;
+      padding: 14px 16px; margin-bottom: 24px; font-size: 13px; line-height: 1.7;
+    }
+    .notice strong { color: #C0392B; }
+    .section-title {
+      font-size: 17px; font-weight: 700; color: #C0392B;
+      margin: 28px 0 14px; padding-top: 14px; border-top: 2px solid #ddd;
+    }
+    .ad-card {
+      background: white; border-radius: 10px; padding: 18px;
+      margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+    .ad-card h3 { font-size: 13px; color: #1A2B4A; margin-bottom: 12px; line-height: 1.4; }
+    .preview-wrap {
+      width: 100%; aspect-ratio: 1 / 1; border: 1px solid #eee;
+      border-radius: 6px; overflow: hidden; margin-bottom: 14px; background: #fafafa;
+    }
+    .preview-wrap iframe { width: 100%; height: 100%; border: none; }
+    .size-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .dl-btn {
+      background: #C0392B; color: white; border: none; border-radius: 6px;
+      padding: 8px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
+      min-width: 90px;
+    }
+    .dl-btn:disabled { background: #bbb; cursor: not-allowed; }
+    .dl-btn .dim { font-size: 10px; font-weight: 400; opacity: 0.85; }
+    .status-msg { font-size: 12px; color: #888; margin-top: 8px; min-height: 18px; }
   </style>
 </head>
 <body>
-  <h1>Mckeever & Associates — Ad Creatives</h1>
-  <div class="intro">Download any ad at the correct size for each platform. Fonts load first — rendering takes a few seconds.</div>
-  <div class="instructions">
-    <strong>How to use:</strong> Click a size button. The button shows "Loading fonts…" then "Rendering…" — wait for it to complete and the PNG saves automatically to your Downloads folder, ready to upload to Facebook Ads Manager, LinkedIn, or Google Ads.
-  </div>
 
-  <div class="section-title">★ Original 3 Campaign Ads</div>
-  <div id="original-ads"></div>
-  <div class="section-title">Content Calendar — 20 Post Visuals</div>
-  <div id="calendar-ads"></div>
+<h1>Mckeever &amp; Associates — Ad Creatives</h1>
+<p class="intro">23 ads total · 5 download sizes per ad · PNG exported to your Downloads folder</p>
 
-  <script>
-    const ORIGINAL = [
-      { id:'angle1', label:'Ad 1 — Pain Point: Stop Chasing Government Offices', file:'angle1-ad.html' },
-      { id:'angle2', label:'Ad 2 — Outcome: 2–3 Days Company Registration', file:'angle2-ad.html' },
-      { id:'angle3', label:'Ad 3 — Trust: 12+ Years. Hundreds of Companies', file:'angle3-ad.html' },
-    ];
-    const CALENDAR = [
-      { id:'post01', label:'Week 1 — Post 1: Why Register Your Company', file:'post01-ursb-why-register.html' },
-      { id:'post02', label:'Week 1 — Post 2: 2–3 Days Company Registration', file:'post02-ursb-how-long.html' },
-      { id:'post03', label:'Week 1 — Post 3: Story — Namukasa Grace (Uganda)', file:'post03-story-namukasa.html' },
-      { id:'post04', label:'Week 1 — Post 4: Business Name vs Company Registration', file:'post04-ursb-bizname-vs-company.html' },
-      { id:'post05', label:'Week 1 — Post 5: Story — Wei Chen (China)', file:'post05-story-wei-chen.html' },
-      { id:'post06', label:'Week 2 — Post 6: No TIN Means No Business', file:'post06-ura-tin-why.html' },
-      { id:'post07', label:'Week 2 — Post 7: VAT Registration UGX 150M+', file:'post07-ura-vat.html' },
-      { id:'post08', label:'Week 2 — Post 8: Story — Rajesh Sharma (India)', file:'post08-story-rajesh.html' },
-      { id:'post09', label:'Week 2 — Post 9: 3 Tax Myths Costing You Money', file:'post09-ura-tax-myths.html' },
-      { id:'post10', label:'Week 2 — Post 10: Story — Sophie Leclerc (France)', file:'post10-story-sophie.html' },
-      { id:'post11', label:'Week 3 — Post 11: KCCA Will Close You Without Warning', file:'post11-kcca-who-needs.html' },
-      { id:'post12', label:'Week 3 — Post 12: 5–10 Days KCCA Trading Licence', file:'post12-kcca-how-long.html' },
-      { id:'post13', label:'Week 3 — Post 13: Story — Liu Jing (China)', file:'post13-story-liu-jing.html' },
-      { id:'post14', label:'Week 3 — Post 14: Expired Licence = Same Fine', file:'post14-kcca-renewal.html' },
-      { id:'post15', label:'Week 3 — Post 15: Get Your KCCA Licence Now (CTA)', file:'post15-kcca-cta.html' },
-      { id:'post16', label:'Week 4 — Post 16: One Team, Everything Handled', file:'post16-all-services.html' },
-      { id:'post17', label:'Week 4 — Post 17: Story — Thomas Muller (Germany)', file:'post17-story-thomas.html' },
-      { id:'post18', label:'Week 4 — Post 18: Register First, Grow Second', file:'post18-register-first.html' },
-      { id:'post19', label:'Week 4 — Post 19: Story — Atuhaire Prossy (Uganda)', file:'post19-story-atuhaire.html' },
-      { id:'post20', label:'Week 4 — Post 20: 12+ Years — Final CTA', file:'post20-final-cta.html' },
-    ];
+<div class="notice">
+  <strong>How to download:</strong> Click any size button below an ad. It will say "Loading…" then save a
+  PNG automatically to your phone's Downloads folder. Each export takes a few seconds while fonts render.
+  Works best in Chrome or Safari on desktop. On mobile, the PNG saves to your photo library or Files app.
+</div>
 
-    const SIZES = [
-      { label:'Facebook/Instagram Square', w:1080, h:1080, p:'meta-square' },
-      { label:'Facebook/Instagram Portrait', w:1080, h:1350, p:'meta-portrait' },
-      { label:'LinkedIn', w:1200, h:627, p:'linkedin' },
-      { label:'Google Landscape', w:1200, h:628, p:'google-landscape' },
-      { label:'Google Rectangle', w:300, h:250, p:'google-rect' },
-    ];
+<div class="section-title">&#9733; Original 3 Campaign Ads</div>
+<div id="original-ads"></div>
 
-    function downloadAd(adId, adFile, w, h, platform) {
-      const btn = document.getElementById('btn-'+adId+'-'+platform);
-      btn.disabled = true; btn.textContent = 'Loading fonts…';
-      const iframe = document.createElement('iframe');
-      iframe.style.cssText = 'position:fixed;left:-9999px;top:0;width:'+w+'px;height:'+h+'px;border:none;';
-      document.body.appendChild(iframe);
-      iframe.src = adFile;
-      iframe.onload = () => {
-        const doc = iframe.contentDocument;
-        btn.textContent = 'Rendering…';
-        const ready = doc.fonts ? doc.fonts.ready : Promise.resolve();
-        ready.then(() => requestAnimationFrame(() => {
-          html2canvas(doc.body, { width:w, height:h, windowWidth:w, windowHeight:h, scale:2, useCORS:true, allowTaint:true, backgroundColor:null, logging:false })
-          .then(canvas => {
-            const a = document.createElement('a');
-            a.download = 'mckeever-'+adId+'-'+platform+'-'+w+'x'+h+'.png';
-            a.href = canvas.toDataURL('image/png'); a.click();
-            document.body.removeChild(iframe);
-            btn.disabled = false; btn.textContent = '↓ '+w+'×'+h;
-          }).catch(() => {
-            document.body.removeChild(iframe);
-            btn.disabled = false; btn.textContent = '↓ '+w+'×'+h;
-            alert('Render failed. Open the ad HTML in a new tab and screenshot it manually.');
-          });
-        }));
-      };
-    }
+<div class="section-title">Content Calendar — 20 Post Visuals</div>
+<div id="calendar-ads"></div>
 
-    function buildSection(ads, containerId) {
-      const c = document.getElementById(containerId);
-      ads.forEach(ad => {
-        const s = document.createElement('div'); s.className = 'ad-section';
-        s.innerHTML = '<h2>'+ad.label+'</h2>'
-          +'<div class="preview-frame"><iframe src="'+ad.file+'" scrolling="no"></iframe></div>'
-          +'<div class="sizes">'+SIZES.map(sz =>
-            '<div class="size-btn"><button id="btn-'+ad.id+'-'+sz.p+'" onclick="downloadAd(''+ad.id+'',''+ad.file+'','+sz.w+','+sz.h+',''+sz.p+'')">&darr; '+sz.w+'&times;'+sz.h+'</button><span class="size-label">'+sz.label+'</span></div>'
-          ).join('')+'</div>';
-        c.appendChild(s);
+<script>
+var ADS = [
+  { group: "original", id: "a1", label: "Ad 1 \u2014 Pain Point: Stop Chasing Government Offices", file: "angle1-ad.html" },
+  { group: "original", id: "a2", label: "Ad 2 \u2014 Outcome: 2\u20133 Days Company Registration", file: "angle2-ad.html" },
+  { group: "original", id: "a3", label: "Ad 3 \u2014 Trust: 12+ Years. Hundreds of Companies", file: "angle3-ad.html" },
+  { group: "calendar", id: "p01", label: "Week 1 \u2022 Post 1: Why Register Your Company (URSB)", file: "post01-ursb-why-register.html" },
+  { group: "calendar", id: "p02", label: "Week 1 \u2022 Post 2: 2\u20133 Days \u2014 Company Registration", file: "post02-ursb-how-long.html" },
+  { group: "calendar", id: "p03", label: "Week 1 \u2022 Post 3: Story \u2014 Namukasa Grace (Uganda)", file: "post03-story-namukasa.html" },
+  { group: "calendar", id: "p04", label: "Week 1 \u2022 Post 4: Business Name vs Company Registration", file: "post04-ursb-bizname-vs-company.html" },
+  { group: "calendar", id: "p05", label: "Week 1 \u2022 Post 5: Story \u2014 Wei Chen (China)", file: "post05-story-wei-chen.html" },
+  { group: "calendar", id: "p06", label: "Week 2 \u2022 Post 6: No TIN Means No Business (URA)", file: "post06-ura-tin-why.html" },
+  { group: "calendar", id: "p07", label: "Week 2 \u2022 Post 7: VAT Registration \u2014 UGX 150M+", file: "post07-ura-vat.html" },
+  { group: "calendar", id: "p08", label: "Week 2 \u2022 Post 8: Story \u2014 Rajesh Sharma (India)", file: "post08-story-rajesh.html" },
+  { group: "calendar", id: "p09", label: "Week 2 \u2022 Post 9: 3 Tax Myths Costing You Money", file: "post09-ura-tax-myths.html" },
+  { group: "calendar", id: "p10", label: "Week 2 \u2022 Post 10: Story \u2014 Sophie Leclerc (France)", file: "post10-story-sophie.html" },
+  { group: "calendar", id: "p11", label: "Week 3 \u2022 Post 11: KCCA Will Close You Without Warning", file: "post11-kcca-who-needs.html" },
+  { group: "calendar", id: "p12", label: "Week 3 \u2022 Post 12: 5\u201310 Days \u2014 KCCA Trading Licence", file: "post12-kcca-how-long.html" },
+  { group: "calendar", id: "p13", label: "Week 3 \u2022 Post 13: Story \u2014 Liu Jing (China)", file: "post13-story-liu-jing.html" },
+  { group: "calendar", id: "p14", label: "Week 3 \u2022 Post 14: Expired Licence = Same Fine", file: "post14-kcca-renewal.html" },
+  { group: "calendar", id: "p15", label: "Week 3 \u2022 Post 15: Get Your KCCA Licence Now (CTA)", file: "post15-kcca-cta.html" },
+  { group: "calendar", id: "p16", label: "Week 4 \u2022 Post 16: One Team. Everything Handled", file: "post16-all-services.html" },
+  { group: "calendar", id: "p17", label: "Week 4 \u2022 Post 17: Story \u2014 Thomas M\u00fcller (Germany)", file: "post17-story-thomas.html" },
+  { group: "calendar", id: "p18", label: "Week 4 \u2022 Post 18: Register First. Grow Second", file: "post18-register-first.html" },
+  { group: "calendar", id: "p19", label: "Week 4 \u2022 Post 19: Story \u2014 Atuhaire Prossy (Uganda)", file: "post19-story-atuhaire.html" },
+  { group: "calendar", id: "p20", label: "Week 4 \u2022 Post 20: 12+ Years \u2014 Final CTA", file: "post20-final-cta.html" }
+];
+
+var SIZES = [
+  { label: "Square 1080", w: 1080, h: 1080, key: "sq" },
+  { label: "Portrait 1080", w: 1080, h: 1350, key: "pt" },
+  { label: "LinkedIn", w: 1200, h: 627, key: "li" },
+  { label: "Google Wide", w: 1200, h: 628, key: "gw" },
+  { label: "Google Rect", w: 300, h: 250, key: "gr" }
+];
+
+function buildCards(group, containerId) {
+  var container = document.getElementById(containerId);
+  var subset = ADS.filter(function(a) { return a.group === group; });
+  subset.forEach(function(ad) {
+    var card = document.createElement("div");
+    card.className = "ad-card";
+
+    var title = document.createElement("h3");
+    title.textContent = ad.label;
+    card.appendChild(title);
+
+    var previewWrap = document.createElement("div");
+    previewWrap.className = "preview-wrap";
+    var iframe = document.createElement("iframe");
+    iframe.src = ad.file;
+    iframe.setAttribute("scrolling", "no");
+    iframe.setAttribute("loading", "lazy");
+    previewWrap.appendChild(iframe);
+    card.appendChild(previewWrap);
+
+    var sizeRow = document.createElement("div");
+    sizeRow.className = "size-row";
+
+    var statusMsg = document.createElement("div");
+    statusMsg.className = "status-msg";
+
+    SIZES.forEach(function(sz) {
+      var btn = document.createElement("button");
+      btn.className = "dl-btn";
+      btn.innerHTML = "\u2193 " + sz.w + "\u00d7" + sz.h + "<span class='dim'>" + sz.label + "</span>";
+      btn.addEventListener("click", function() {
+        downloadAd(ad.id, ad.file, sz.w, sz.h, sz.key, statusMsg, sizeRow);
       });
-    }
+      sizeRow.appendChild(btn);
+    });
 
-    buildSection(ORIGINAL, 'original-ads');
-    buildSection(CALENDAR, 'calendar-ads');
-  </script>
+    card.appendChild(sizeRow);
+    card.appendChild(statusMsg);
+    container.appendChild(card);
+  });
+}
+
+function downloadAd(adId, adFile, w, h, key, statusEl, rowEl) {
+  var btns = rowEl.querySelectorAll("button");
+  btns.forEach(function(b) { b.disabled = true; });
+  statusEl.textContent = "Loading ad and fonts\u2026";
+
+  var iframe = document.createElement("iframe");
+  iframe.style.position = "fixed";
+  iframe.style.left = "-9999px";
+  iframe.style.top = "0";
+  iframe.style.width = w + "px";
+  iframe.style.height = h + "px";
+  iframe.style.border = "none";
+  iframe.style.zIndex = "-1";
+  document.body.appendChild(iframe);
+  iframe.src = adFile;
+
+  iframe.onload = function() {
+    var doc = iframe.contentDocument || iframe.contentWindow.document;
+    statusEl.textContent = "Rendering\u2026";
+    var fontReady = (doc.fonts && doc.fonts.ready) ? doc.fonts.ready : Promise.resolve();
+    fontReady.then(function() {
+      setTimeout(function() {
+        html2canvas(doc.body, {
+          width: w,
+          height: h,
+          windowWidth: w,
+          windowHeight: h,
+          scale: 2,
+          useCORS: true,
+          allowTaint: true,
+          backgroundColor: null,
+          logging: false
+        }).then(function(canvas) {
+          var link = document.createElement("a");
+          link.download = "mckeever-" + adId + "-" + key + "-" + w + "x" + h + ".png";
+          link.href = canvas.toDataURL("image/png");
+          link.click();
+          document.body.removeChild(iframe);
+          btns.forEach(function(b) { b.disabled = false; });
+          statusEl.textContent = "\u2713 Saved to Downloads";
+          setTimeout(function() { statusEl.textContent = ""; }, 4000);
+        }).catch(function(err) {
+          document.body.removeChild(iframe);
+          btns.forEach(function(b) { b.disabled = false; });
+          statusEl.textContent = "Export failed. Try again.";
+          console.error(err);
+        });
+      }, 800);
+    });
+  };
+}
+
+buildCards("original", "original-ads");
+buildCards("calendar", "calendar-ads");
+</script>
 </body>
 </html>
