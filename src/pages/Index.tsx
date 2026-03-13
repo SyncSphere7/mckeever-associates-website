@@ -20,7 +20,7 @@ const SERVICES = [
     icon: Building2,
     title: "Company Registration",
     price: "From 800,000/=",
-    description: "Full incorporation with URSB — includes postal address, certified Form 18 and board resolution. Full Business Setup bundle from 1,000,000/=.",
+    description: "Local company incorporation with URSB — includes postal address, certified Form 18 and board resolution. Full Business Setup bundle from 1,000,000/=. Foreign company registration available — price on request.",
     link: "/company-registration",
   },
   {
@@ -71,9 +71,9 @@ const TESTIMONIALS = [
 
 const Index = () => {
   useSEO({
-    title: "Company Registration & Tax Compliance in Uganda",
+    title: "Company Registration & Tax Compliance in Uganda | Mckeever & Associates",
     description:
-      "Mckeever & Associates helps Ugandan entrepreneurs with URSB company registration, URA tax compliance, and KCCA trading licences. Clear pricing, professional service in Kampala.",
+      "Mckeever & Associates helps Ugandan entrepreneurs and foreign investors with URSB company registration, URA TIN, EFRIS, tax returns, and KCCA trading licences. Local companies from UGX 800,000. Foreign company registration quoted on request. Based in Kampala.",
     path: "/",
   });
 

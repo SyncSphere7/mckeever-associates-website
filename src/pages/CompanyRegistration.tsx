@@ -1,4 +1,4 @@
-import { CheckCircle, MessageCircle, Building2, FileText, Package } from "lucide-react";
+import { CheckCircle, MessageCircle, Building2, FileText, Package, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -88,9 +88,9 @@ const SECTIONS = [
 
 const CompanyRegistration = () => {
   useSEO({
-    title: "Company Registration Uganda — URSB Incorporation & Business Name Registration",
+    title: "Company Registration Uganda — Local & Foreign Company Incorporation | Mckeever & Associates",
     description:
-      "Register a limited company or business name in Uganda with Mckeever & Associates. We handle all URSB paperwork, submissions and follow-up. Clear pricing, fast turnaround.",
+      "Register a local or foreign company in Uganda with Mckeever & Associates. URSB incorporation, business name registration, postal address, certified Form 18 and board resolution. Local companies from UGX 800,000. Foreign company registration quoted on request.",
     path: "/company-registration",
     structuredData: {
       "@context": "https://schema.org",
@@ -99,28 +99,39 @@ const CompanyRegistration = () => {
       provider: {
         "@type": "ProfessionalService",
         name: "Mckeever & Associates Consultancy",
+        url: "https://mckeever-associates-website.vercel.app",
+        telephone: "+256-787-308-564",
+        areaServed: "Uganda",
       },
       areaServed: "Uganda",
       description:
-        "URSB company incorporation and business name registration services for Ugandan entrepreneurs. Full end-to-end service with clear pricing.",
+        "URSB company incorporation and business name registration for Ugandan local and foreign companies. Includes postal address, certified Form 18 and board resolution for bank account opening.",
       offers: [
         {
           "@type": "Offer",
-          name: "Company Registration Only",
+          name: "Local Company Registration Only",
           price: "800000",
           priceCurrency: "UGX",
+          description: "Includes postal address, certified Form 18, board resolution for bank account opening.",
         },
         {
           "@type": "Offer",
-          name: "Full Business Setup",
+          name: "Full Business Setup (Local Company)",
           price: "1000000",
           priceCurrency: "UGX",
+          description: "Company registration + Non-Individual TIN + KCCA Trading Licence application. KCCA licence fees not included.",
         },
         {
           "@type": "Offer",
           name: "Business Name Registration",
           price: "300000",
           priceCurrency: "UGX",
+          description: "For sole traders and partnerships registered with URSB.",
+        },
+        {
+          "@type": "Offer",
+          name: "Foreign Company Registration",
+          description: "Branch registration and external company filing at URSB for foreign investors. Price on request.",
         },
       ],
     },
@@ -213,8 +224,11 @@ const CompanyRegistration = () => {
         <div className="container">
           <ScrollReveal>
             <h2 className="mb-2 font-display text-2xl font-bold text-center">Company Registration Pricing</h2>
-            <p className="mb-10 text-center text-muted-foreground">
+            <p className="mb-1 text-center text-muted-foreground">
               Choose company registration only, or bundle with TIN and KCCA for better value.
+            </p>
+            <p className="mb-10 text-center text-sm font-medium text-primary">
+              Prices below are for Ugandan local companies.
             </p>
           </ScrollReveal>
           <div className="mx-auto grid max-w-3xl gap-6 md:grid-cols-2">
@@ -282,6 +296,55 @@ const CompanyRegistration = () => {
                     </li>
                   ))}
                 </ul>
+              </div>
+            </div>
+          </ScrollReveal>
+
+          {/* Foreign Company Registration */}
+          <ScrollReveal delay={0.4}>
+            <div className="mx-auto mt-10 max-w-3xl">
+              <div
+                data-testid="card-package-foreign-company"
+                className="rounded-xl border-2 border-foreground/20 bg-card p-6"
+              >
+                <div className="flex flex-wrap items-start justify-between gap-4">
+                  <div className="flex items-center gap-3">
+                    <Globe className="h-7 w-7 shrink-0 text-foreground/70" />
+                    <div>
+                      <h3 className="font-display text-lg font-semibold">Foreign Company Registration</h3>
+                      <p className="text-sm text-muted-foreground">Branch registration & external company filing at URSB</p>
+                    </div>
+                  </div>
+                  <div className="text-right">
+                    <p className="text-xl font-bold text-foreground">Price on Request</p>
+                    <p className="text-xs text-muted-foreground">Quoted individually</p>
+                  </div>
+                </div>
+                <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                  {[
+                    "External company filing with URSB",
+                    "Branch office registration in Uganda",
+                    "Foreign director and shareholder documentation",
+                    "Registered address in Uganda",
+                    "Liaison with UIA for investment certificate (if required)",
+                    "Post-registration TIN and compliance guidance",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-2 text-sm">
+                      <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-foreground/60" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-5 border-t border-border pt-4">
+                  <p className="mb-3 text-sm text-muted-foreground">
+                    Every foreign company registration is different. WhatsApp us with your details and we will send you a tailored quote.
+                  </p>
+                  <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+                    <Button variant="outline" className="gap-2" data-testid="button-foreign-company-quote">
+                      <MessageCircle className="h-4 w-4" /> Request a Quote
+                    </Button>
+                  </a>
+                </div>
               </div>
             </div>
           </ScrollReveal>

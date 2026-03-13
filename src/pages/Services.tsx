@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle, MessageCircle } from "lucide-react";
+import { ArrowRight, CheckCircle, MessageCircle, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
@@ -9,9 +9,9 @@ import { useSEO } from "@/hooks/use-seo";
 
 const Services = () => {
   useSEO({
-    title: "Services & Pricing — Company Registration, URA Tax & KCCA Licences",
+    title: "Services & Pricing — Company Registration, URA Tax & KCCA Licences | Mckeever & Associates",
     description:
-      "View clear, upfront pricing for URSB company registration, URA tax compliance, and KCCA trading licences. Mckeever & Associates — serving Ugandan entrepreneurs.",
+      "Clear upfront pricing for Ugandan local company registration (from UGX 800,000), business name registration, foreign company registration (on request), URA TIN, EFRIS, tax returns, and KCCA trading licences. Mckeever & Associates, Kampala.",
     path: "/services",
   });
 
@@ -34,7 +34,8 @@ const Services = () => {
       <div className="container">
         <ScrollReveal>
           <h2 className="mb-2 font-display text-3xl font-bold">Registration Services (URSB)</h2>
-          <p className="mb-8 text-muted-foreground">Company and business name registration with the Uganda Registration Services Bureau.</p>
+          <p className="mb-1 text-muted-foreground">Company and business name registration with the Uganda Registration Services Bureau.</p>
+          <p className="mb-8 text-sm font-medium text-primary">Prices shown below are for Ugandan local companies. Foreign company registration is available — price on request.</p>
         </ScrollReveal>
         <div className="grid gap-6 md:grid-cols-3">
           <ScrollReveal delay={0.1}>
@@ -110,7 +111,28 @@ const Services = () => {
             </Card>
           </ScrollReveal>
         </div>
+        {/* Foreign Company */}
         <ScrollReveal delay={0.35}>
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-xl border-2 border-foreground/20 bg-card px-6 py-5">
+            <div className="flex items-center gap-3">
+              <Globe className="h-6 w-6 shrink-0 text-foreground/60" />
+              <div>
+                <p className="font-semibold">Foreign Company Registration</p>
+                <p className="text-sm text-muted-foreground">Branch registration & external company filing at URSB</p>
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center gap-4">
+              <p className="text-lg font-bold text-foreground">Price on Request</p>
+              <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+                <Button variant="outline" size="sm" className="gap-2" data-testid="button-foreign-services-quote">
+                  <MessageCircle className="h-4 w-4" /> Request a Quote
+                </Button>
+              </a>
+            </div>
+          </div>
+        </ScrollReveal>
+
+        <ScrollReveal delay={0.45}>
           <div className="mt-6 text-center">
             <Link to="/company-registration">
               <Button variant="outline" className="gap-2">
