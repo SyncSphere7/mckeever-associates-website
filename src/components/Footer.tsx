@@ -26,7 +26,7 @@ const Footer = () => (
           <h4 className="mb-3 font-display text-sm font-semibold uppercase tracking-wider">Quick Links</h4>
           <ul className="space-y-2 text-sm text-primary-foreground/70">
             {[
-              { label: "Company Registration", to: "/services" },
+              { label: "Company Registration", to: "/company-registration" },
               { label: "URA Tax & Compliance", to: "/ura-tax" },
               { label: "KCCA Licences", to: "/kcca-licences" },
               { label: "About Us", to: "/about" },

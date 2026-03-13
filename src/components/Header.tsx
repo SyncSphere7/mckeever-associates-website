@@ -13,7 +13,7 @@ const XIcon = ({ className }: { className?: string }) => (
 
 const NAV_ITEMS = [
   { label: "Home", to: "/" },
-  { label: "Company Registration", to: "/services" },
+  { label: "Company Registration", to: "/company-registration" },
   { label: "URA Tax & Compliance", to: "/ura-tax" },
   { label: "KCCA Licences", to: "/kcca-licences" },
   { label: "About Us", to: "/about" },
