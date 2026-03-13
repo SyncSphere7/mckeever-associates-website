@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mckeever & Associates - Angle 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <style>
+        html, body {
+            margin: 0; padding: 0;
+            width: 100vw; height: 100vh;
+            overflow: hidden;
+            font-family: 'Source Sans 3', sans-serif;
+            background-color: #FAF8F5;
+        }
+        .ad-container {
+            width: 100vw; height: 100vh;
+            display: flex; flex-direction: column;
+            text-decoration: none;
+        }
+        .top-panel {
+            height: 60vh;
+            background-color: #1A2B4A;
+            color: white;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 10vw;
+            box-sizing: border-box;
+        }
+        .logo-container {
+            position: absolute;
+            top: 6vh;
+            right: 6vw;
+            height: 6vh;
+            /* Filter to turn dark logo to white */
+            filter: brightness(0) invert(1);
+        }
+        .logo-container img {
+            height: 100%;
+            object-fit: contain;
+        }
+        .hero-group {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 2vh;
+            margin-top: 4vh;
+        }
+        .number-huge {
+            font-family: 'Playfair Display', serif;
+            font-size: 26vh;
+            font-weight: 800;
+            color: #C0392B;
+            line-height: 0.8;
+            letter-spacing: -0.5vw;
+        }
+        .days-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 10vh;
+            font-weight: 700;
+            color: white;
+            margin-left: 2vw;
+            letter-spacing: -0.2vw;
+        }
+        .headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 7vh;
+            font-weight: 600;
+            color: white;
+            line-height: 1.1;
+            max-width: 80vw;
+            margin-top: 2vh;
+        }
+        .bottom-panel {
+            height: 40vh;
+            background-color: #FAF8F5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 4vh 8vw;
+            box-sizing: border-box;
+            position: relative;
+        }
+        .supporting-text {
+            font-size: 4.2vh;
+            font-weight: 600;
+            color: #1A2B4A;
+            margin-bottom: 5vh;
+            line-height: 1.3;
+            max-width: 85vw;
+        }
+        .cta-button {
+            background-color: #C0392B;
+            color: white;
+            font-size: 3.5vh;
+            font-weight: 700;
+            padding: 2.5vh 6vw;
+            border-radius: 1vw;
+            text-transform: uppercase;
+            letter-spacing: 0.2vw;
+            display: inline-block;
+            margin-bottom: 3vh;
+            box-shadow: 0 1.5vh 3vh rgba(192, 57, 43, 0.2);
+            transition: transform 0.2s ease;
+        }
+        .badges {
+            position: absolute;
+            bottom: 4vh;
+            font-size: 2.4vh;
+            font-weight: 600;
+            color: #6B7280;
+            letter-spacing: 0.3vw;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <a href="https://wa.me/256758035932" class="ad-container" target="_blank" rel="noopener noreferrer">
+        <div class="top-panel">
+            <div class="logo-container">
+                <img src="logo.png" alt="Mckeever & Associates">
+            </div>
+            <div class="hero-group">
+                <div class="number-huge">2–3</div>
+                <div class="days-text">Days</div>
+            </div>
+            <div class="headline">Company Registered.</div>
+        </div>
+        <div class="bottom-panel">
+            <div class="supporting-text">Full URSB incorporation. Clear pricing. No office visits.</div>
+            <div class="cta-button">Get Started Today</div>
+            <div class="badges">URSB &middot; URA &middot; KCCA</div>
+        </div>
+    </a>
+</body>
+</html>
