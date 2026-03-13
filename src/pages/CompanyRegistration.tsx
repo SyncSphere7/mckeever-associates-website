@@ -235,8 +235,8 @@ const CompanyRegistration = () => {
           </ScrollReveal>
           <div className="mx-auto grid max-w-2xl gap-6 sm:grid-cols-2">
             {[
-              { label: "Business Name Registration", time: "3 – 5 working days" },
-              { label: "Company Incorporation (Limited)", time: "5 – 10 working days" },
+              { label: "Business Name Registration", time: "2 – 3 working days" },
+              { label: "Company Incorporation (Limited)", time: "2 – 3 working days" },
             ].map((item, i) => (
               <ScrollReveal key={item.label} delay={i * 0.1}>
                 <div className="rounded-xl border border-border bg-background p-6 text-center">

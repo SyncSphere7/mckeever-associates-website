@@ -6,7 +6,7 @@ import { useSEO } from "@/hooks/use-seo";
 const FAQS = [
   {
     q: "How long does business name registration take?",
-    a: "A business name registration with URSB typically takes 3–5 working days once all documents are submitted. Company incorporation (limited company) can take 5–10 working days.",
+    a: "A business name registration with URSB typically takes 2–3 working days once all documents are submitted. Company incorporation (limited company) also takes 2–3 working days.",
   },
   {
     q: "What documents do I need for URA TIN registration?",
