@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "RpsyTJxL9mtzTjUGpSGa1"
+uri = "file://public/ads/mckeever-content-calendar.txt"
+type = "text"
+title = "Mckeever & Associates — 1-Month Social Media Content Calendar"
