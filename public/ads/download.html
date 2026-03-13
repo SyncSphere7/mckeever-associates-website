@@ -1,124 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <title>Mckeever & Associates — Ad Downloads</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: sans-serif; background: #f5f5f5; padding: 32px; color: #1A2B4A; }
-    h1 { font-size: 22px; margin-bottom: 8px; }
-    p { color: #666; margin-bottom: 32px; font-size: 14px; }
-    .ad-section { background: white; border-radius: 12px; padding: 24px; margin-bottom: 32px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
-    .ad-section h2 { font-size: 16px; margin-bottom: 16px; color: #C0392B; }
-    .sizes { display: flex; flex-wrap: wrap; gap: 12px; }
-    .size-btn { display: flex; flex-direction: column; align-items: center; gap: 6px; }
-    button {
-      background: #C0392B; color: white; border: none; border-radius: 8px;
-      padding: 10px 16px; font-size: 13px; cursor: pointer; font-weight: 600;
-      transition: background 0.2s;
-    }
-    button:hover { background: #a93226; }
-    button:disabled { background: #ccc; cursor: not-allowed; }
-    .size-label { font-size: 11px; color: #888; }
-    .preview-frame {
-      width: 100%; max-width: 400px; aspect-ratio: 1; border: 1px solid #eee;
-      border-radius: 8px; overflow: hidden; margin-bottom: 16px;
-    }
-    iframe { width: 100%; height: 100%; border: none; }
-    .instructions { background: #FFF8F8; border: 1px solid #f5c6c6; border-radius: 8px; padding: 16px; margin-bottom: 32px; font-size: 13px; line-height: 1.6; }
-    .instructions strong { color: #C0392B; }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:sans-serif;background:#f5f5f5;padding:32px;color:#1A2B4A;}
+    h1{font-size:22px;margin-bottom:8px;}
+    .intro{color:#666;margin-bottom:24px;font-size:14px;}
+    .section-title{font-size:18px;font-weight:700;color:#C0392B;margin:32px 0 16px;padding-top:16px;border-top:2px solid #eee;}
+    .ad-section{background:white;border-radius:12px;padding:24px;margin-bottom:24px;box-shadow:0 1px 4px rgba(0,0,0,0.08);}
+    .ad-section h2{font-size:14px;margin-bottom:14px;color:#1A2B4A;}
+    .sizes{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;}
+    .size-btn{display:flex;flex-direction:column;align-items:center;gap:5px;}
+    button{background:#C0392B;color:white;border:none;border-radius:7px;padding:9px 14px;font-size:12px;cursor:pointer;font-weight:600;}
+    button:hover{background:#a93226;}
+    button:disabled{background:#ccc;cursor:not-allowed;}
+    .size-label{font-size:10px;color:#888;text-align:center;}
+    .preview-frame{width:100%;max-width:360px;aspect-ratio:1;border:1px solid #eee;border-radius:8px;overflow:hidden;margin-bottom:12px;}
+    iframe{width:100%;height:100%;border:none;}
+    .instructions{background:#FFF8F8;border:1px solid #f5c6c6;border-radius:8px;padding:16px;margin-bottom:28px;font-size:13px;line-height:1.7;}
+    .instructions strong{color:#C0392B;}
   </style>
 </head>
 <body>
   <h1>Mckeever & Associates — Ad Creatives</h1>
-  <p>Download each ad at the correct size for every platform.</p>
-
+  <div class="intro">Download any ad at the correct size for each platform. Fonts load first — rendering takes a few seconds.</div>
   <div class="instructions">
-    <strong>How to use:</strong> Click the download button for your desired platform size. The image will save to your Downloads folder as a PNG, ready to upload directly to Facebook Ads Manager, LinkedIn Campaign Manager, or Google Ads.
+    <strong>How to use:</strong> Click a size button. The button shows "Loading fonts…" then "Rendering…" — wait for it to complete and the PNG saves automatically to your Downloads folder, ready to upload to Facebook Ads Manager, LinkedIn, or Google Ads.
   </div>
 
-  <div id="ads"></div>
+  <div class="section-title">★ Original 3 Campaign Ads</div>
+  <div id="original-ads"></div>
+  <div class="section-title">Content Calendar — 20 Post Visuals</div>
+  <div id="calendar-ads"></div>
 
   <script>
-    const ADS = [
-      { id: 'angle1', label: 'Ad 1 — Pain Point: "Stop Chasing Government Offices"', file: 'angle1-ad.html' },
-      { id: 'angle2', label: 'Ad 2 — Outcome: "Company Registered in 2–3 Days"', file: 'angle2-ad.html' },
-      { id: 'angle3', label: 'Ad 3 — Trust: "12+ Years. Hundreds of Companies."', file: 'angle3-ad.html' },
+    const ORIGINAL = [
+      { id:'angle1', label:'Ad 1 — Pain Point: Stop Chasing Government Offices', file:'angle1-ad.html' },
+      { id:'angle2', label:'Ad 2 — Outcome: 2–3 Days Company Registration', file:'angle2-ad.html' },
+      { id:'angle3', label:'Ad 3 — Trust: 12+ Years. Hundreds of Companies', file:'angle3-ad.html' },
+    ];
+    const CALENDAR = [
+      { id:'post01', label:'Week 1 — Post 1: Why Register Your Company', file:'post01-ursb-why-register.html' },
+      { id:'post02', label:'Week 1 — Post 2: 2–3 Days Company Registration', file:'post02-ursb-how-long.html' },
+      { id:'post03', label:'Week 1 — Post 3: Story — Namukasa Grace (Uganda)', file:'post03-story-namukasa.html' },
+      { id:'post04', label:'Week 1 — Post 4: Business Name vs Company Registration', file:'post04-ursb-bizname-vs-company.html' },
+      { id:'post05', label:'Week 1 — Post 5: Story — Wei Chen (China)', file:'post05-story-wei-chen.html' },
+      { id:'post06', label:'Week 2 — Post 6: No TIN Means No Business', file:'post06-ura-tin-why.html' },
+      { id:'post07', label:'Week 2 — Post 7: VAT Registration UGX 150M+', file:'post07-ura-vat.html' },
+      { id:'post08', label:'Week 2 — Post 8: Story — Rajesh Sharma (India)', file:'post08-story-rajesh.html' },
+      { id:'post09', label:'Week 2 — Post 9: 3 Tax Myths Costing You Money', file:'post09-ura-tax-myths.html' },
+      { id:'post10', label:'Week 2 — Post 10: Story — Sophie Leclerc (France)', file:'post10-story-sophie.html' },
+      { id:'post11', label:'Week 3 — Post 11: KCCA Will Close You Without Warning', file:'post11-kcca-who-needs.html' },
+      { id:'post12', label:'Week 3 — Post 12: 5–10 Days KCCA Trading Licence', file:'post12-kcca-how-long.html' },
+      { id:'post13', label:'Week 3 — Post 13: Story — Liu Jing (China)', file:'post13-story-liu-jing.html' },
+      { id:'post14', label:'Week 3 — Post 14: Expired Licence = Same Fine', file:'post14-kcca-renewal.html' },
+      { id:'post15', label:'Week 3 — Post 15: Get Your KCCA Licence Now (CTA)', file:'post15-kcca-cta.html' },
+      { id:'post16', label:'Week 4 — Post 16: One Team, Everything Handled', file:'post16-all-services.html' },
+      { id:'post17', label:'Week 4 — Post 17: Story — Thomas Muller (Germany)', file:'post17-story-thomas.html' },
+      { id:'post18', label:'Week 4 — Post 18: Register First, Grow Second', file:'post18-register-first.html' },
+      { id:'post19', label:'Week 4 — Post 19: Story — Atuhaire Prossy (Uganda)', file:'post19-story-atuhaire.html' },
+      { id:'post20', label:'Week 4 — Post 20: 12+ Years — Final CTA', file:'post20-final-cta.html' },
     ];
 
     const SIZES = [
-      { label: 'Facebook/Instagram Square', w: 1080, h: 1080, platform: 'meta-square' },
-      { label: 'Facebook/Instagram Portrait', w: 1080, h: 1350, platform: 'meta-portrait' },
-      { label: 'LinkedIn', w: 1200, h: 627, platform: 'linkedin' },
-      { label: 'Google Display Landscape', w: 1200, h: 628, platform: 'google-landscape' },
-      { label: 'Google Display Rectangle', w: 300, h: 250, platform: 'google-rectangle' },
+      { label:'Facebook/Instagram Square', w:1080, h:1080, p:'meta-square' },
+      { label:'Facebook/Instagram Portrait', w:1080, h:1350, p:'meta-portrait' },
+      { label:'LinkedIn', w:1200, h:627, p:'linkedin' },
+      { label:'Google Landscape', w:1200, h:628, p:'google-landscape' },
+      { label:'Google Rectangle', w:300, h:250, p:'google-rect' },
     ];
 
     function downloadAd(adId, adFile, w, h, platform) {
-      const btn = document.getElementById(`btn-${adId}-${platform}`);
-      btn.disabled = true;
-      btn.textContent = 'Loading fonts…';
-
+      const btn = document.getElementById('btn-'+adId+'-'+platform);
+      btn.disabled = true; btn.textContent = 'Loading fonts…';
       const iframe = document.createElement('iframe');
-      iframe.style.cssText = `position:fixed;left:-9999px;top:0;width:${w}px;height:${h}px;border:none;`;
+      iframe.style.cssText = 'position:fixed;left:-9999px;top:0;width:'+w+'px;height:'+h+'px;border:none;';
       document.body.appendChild(iframe);
       iframe.src = adFile;
-
       iframe.onload = () => {
         const doc = iframe.contentDocument;
         btn.textContent = 'Rendering…';
-
-        // Wait for ALL fonts inside the iframe to finish loading before capture
-        const fontsReady = doc.fonts ? doc.fonts.ready : Promise.resolve();
-        fontsReady.then(() => {
-          // Extra tick to let layout settle after font swap
-          requestAnimationFrame(() => {
-            html2canvas(doc.body, {
-              width: w, height: h,
-              windowWidth: w, windowHeight: h,
-              scale: 2,           // 2× for sharper output
-              useCORS: true,
-              allowTaint: true,
-              backgroundColor: null,
-              logging: false,
-            }).then(canvas => {
-              const link = document.createElement('a');
-              link.download = `mckeever-${adId}-${platform}-${w}x${h}.png`;
-              link.href = canvas.toDataURL('image/png');
-              link.click();
-              document.body.removeChild(iframe);
-              btn.disabled = false;
-              btn.textContent = `↓ ${w}×${h}`;
-            }).catch(() => {
-              btn.disabled = false;
-              btn.textContent = `↓ ${w}×${h}`;
-              document.body.removeChild(iframe);
-              alert('Could not render. Try opening the ad HTML file in a new tab and using your browser screenshot tool.');
-            });
+        const ready = doc.fonts ? doc.fonts.ready : Promise.resolve();
+        ready.then(() => requestAnimationFrame(() => {
+          html2canvas(doc.body, { width:w, height:h, windowWidth:w, windowHeight:h, scale:2, useCORS:true, allowTaint:true, backgroundColor:null, logging:false })
+          .then(canvas => {
+            const a = document.createElement('a');
+            a.download = 'mckeever-'+adId+'-'+platform+'-'+w+'x'+h+'.png';
+            a.href = canvas.toDataURL('image/png'); a.click();
+            document.body.removeChild(iframe);
+            btn.disabled = false; btn.textContent = '↓ '+w+'×'+h;
+          }).catch(() => {
+            document.body.removeChild(iframe);
+            btn.disabled = false; btn.textContent = '↓ '+w+'×'+h;
+            alert('Render failed. Open the ad HTML in a new tab and screenshot it manually.');
           });
-        });
+        }));
       };
     }
 
-    const container = document.getElementById('ads');
-    ADS.forEach(ad => {
-      const section = document.createElement('div');
-      section.className = 'ad-section';
-      section.innerHTML = `
-        <h2>${ad.label}</h2>
-        <div class="preview-frame"><iframe src="${ad.file}" scrolling="no"></iframe></div>
-        <div class="sizes">${SIZES.map(s => `
-          <div class="size-btn">
-            <button id="btn-${ad.id}-${s.platform}" onclick="downloadAd('${ad.id}','${ad.file}',${s.w},${s.h},'${s.platform}')">
-              ↓ ${s.w}×${s.h}
-            </button>
-            <span class="size-label">${s.label}</span>
-          </div>
-        `).join('')}</div>
-      `;
-      container.appendChild(section);
-    });
+    function buildSection(ads, containerId) {
+      const c = document.getElementById(containerId);
+      ads.forEach(ad => {
+        const s = document.createElement('div'); s.className = 'ad-section';
+        s.innerHTML = '<h2>'+ad.label+'</h2>'
+          +'<div class="preview-frame"><iframe src="'+ad.file+'" scrolling="no"></iframe></div>'
+          +'<div class="sizes">'+SIZES.map(sz =>
+            '<div class="size-btn"><button id="btn-'+ad.id+'-'+sz.p+'" onclick="downloadAd(''+ad.id+'',''+ad.file+'','+sz.w+','+sz.h+',''+sz.p+'')">&darr; '+sz.w+'&times;'+sz.h+'</button><span class="size-label">'+sz.label+'</span></div>'
+          ).join('')+'</div>';
+        c.appendChild(s);
+      });
+    }
+
+    buildSection(ORIGINAL, 'original-ads');
+    buildSection(CALENDAR, 'calendar-ads');
   </script>
 </body>
 </html>
