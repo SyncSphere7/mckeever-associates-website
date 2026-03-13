@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
-import { WHATSAPP_LINK } from "@/constants/contact";
+import { WHATSAPP_LINK, PHONE_LINK } from "@/constants/contact";
 import logo from "@/assets/logo.png";
 import { useSEO } from "@/hooks/use-seo";
 
@@ -47,9 +47,20 @@ const WHY_US = [
 ];
 
 const STEPS = [
-  { step: "1", title: "Get in touch", description: "WhatsApp us, call us on +256-787-308-564, or visit our offices at Padre Pio House, 4th Floor, Lumumba Avenue. Office visits are STRICTLY by appointment." },
-  { step: "2", title: "We prepare & submit documents", description: "We handle all forms, applications and follow‑ups." },
-  { step: "3", title: "You receive certificates", description: "Licences, tax confirmations and certificates delivered to you." },
+  {
+    step: "1",
+    title: "Get in touch",
+    description: null,
+    descriptionNode: (
+      <>
+        WhatsApp us, call us on{" "}
+        <a href={PHONE_LINK} className="font-medium text-primary hover:underline">+256-787-308-564</a>
+        , or visit our offices at Padre Pio House, 4th Floor, Lumumba Avenue. Office visits are STRICTLY by appointment.
+      </>
+    ),
+  },
+  { step: "2", title: "We prepare & submit documents", description: "We handle all forms, applications and follow‑ups.", descriptionNode: null },
+  { step: "3", title: "You receive certificates", description: "Licences, tax confirmations and certificates delivered to you.", descriptionNode: null },
 ];
 
 const TESTIMONIALS = [
@@ -157,7 +168,7 @@ const Index = () => {
                     {s.step}
                   </div>
                   <h3 className="font-display text-lg font-semibold">{s.title}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{s.description}</p>
+                  <p className="mt-2 text-sm text-muted-foreground">{s.descriptionNode ?? s.description}</p>
                 </div>
               </ScrollReveal>
             ))}

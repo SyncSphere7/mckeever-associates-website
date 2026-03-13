@@ -8,7 +8,7 @@ import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
-import { WHATSAPP_LINK, PHONE_NUMBER, LOCATION, OPENING_HOURS, EMAIL, SOCIAL_LINKS } from "@/constants/contact";
+import { WHATSAPP_LINK, PHONE_NUMBER, PHONE_LINK, LOCATION, OPENING_HOURS, EMAIL, SOCIAL_LINKS } from "@/constants/contact";
 import { useSEO } from "@/hooks/use-seo";
 
 const XIcon = ({ className }: { className?: string }) => (
@@ -134,7 +134,7 @@ const Contact = () => {
                     <Phone className="h-8 w-8 text-primary" />
                     <div>
                       <p className="font-semibold">Phone</p>
-                      <p className="text-sm text-muted-foreground">{PHONE_NUMBER}</p>
+                      <a href={PHONE_LINK} className="text-sm text-muted-foreground hover:text-primary transition-colors">{PHONE_NUMBER}</a>
                     </div>
                   </div>
 

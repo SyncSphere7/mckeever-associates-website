@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { MessageCircle, Facebook, Instagram, Linkedin } from "lucide-react";
-import { WHATSAPP_LINK, COMPANY_NAME, LEGAL_NAME, PHONE_NUMBER, SOCIAL_LINKS } from "@/constants/contact";
+import { WHATSAPP_LINK, COMPANY_NAME, LEGAL_NAME, PHONE_NUMBER, PHONE_LINK, SOCIAL_LINKS } from "@/constants/contact";
 
 const XIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
@@ -45,7 +45,7 @@ const Footer = () => (
 
         <div>
           <h4 className="mb-3 font-display text-sm font-semibold uppercase tracking-wider">Get In Touch</h4>
-          <p className="text-sm text-primary-foreground/70">Phone: {PHONE_NUMBER}</p>
+          <p className="text-sm text-primary-foreground/70">Phone: <a href={PHONE_LINK} className="hover:text-primary-foreground transition-colors">{PHONE_NUMBER}</a></p>
           <a
             href={WHATSAPP_LINK}
             target="_blank"
