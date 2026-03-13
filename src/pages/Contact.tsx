@@ -206,7 +206,7 @@ const Contact = () => {
                 View on Google Maps
               </a>
               <a
-                href="https://share.google/M1D4ec5SOwD7rupi4"
+                href="https://g.page/r/CdmmtuV6hbRBEAI/review"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
