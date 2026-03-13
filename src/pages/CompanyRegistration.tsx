@@ -1,37 +1,60 @@
-import { CheckCircle, MessageCircle, Building2, FileText } from "lucide-react";
+import { CheckCircle, MessageCircle, Building2, FileText, Package } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Layout from "@/components/Layout";
 import ScrollReveal from "@/components/ScrollReveal";
 import { WHATSAPP_LINK } from "@/constants/contact";
 import { useSEO } from "@/hooks/use-seo";
 
-const SERVICES = [
+const COMPANY_PACKAGES = [
   {
-    title: "Company Registration (Limited Company)",
-    price: "700,000/=",
-    highlight: true,
-    items: [
-      "Name search and reservation with URSB",
-      "Preparation of all incorporation documents",
-      "Filing with the URSB online portal",
-      "Follow-up until certificate of incorporation is issued",
-      "Director resolutions and statutory forms",
-      "Registered office address guidance",
-      "Basic post-incorporation compliance guidance",
-    ],
-  },
-  {
-    title: "Business Name Registration (Sole Trader / Partnership)",
-    price: "From 250,000/=",
+    id: "company-only",
+    label: null,
+    title: "Company Registration Only",
+    price: "800,000/=",
+    note: "Starting price — increases with workload",
     highlight: false,
     items: [
-      "Business name search at URSB",
-      "Name reservation",
-      "Final registration and certificate of registration",
-      "Basic compliance guidance",
+      "Name search and reservation with URSB",
+      "Memorandum & Articles of Association",
+      "All statutory incorporation forms",
+      "Filing through the URSB OBRS portal",
+      "Follow-up until certificate of incorporation",
+      "Postal address for your company",
+      "Certified Form 18",
+      "Board resolution for bank account opening",
     ],
   },
+  {
+    id: "full-setup",
+    label: "Best Value — Save 100,000/=",
+    title: "Full Business Setup",
+    price: "1,000,000/=",
+    note: "Normally 1,100,000/= if bought separately",
+    highlight: true,
+    items: [
+      "Everything in Company Registration",
+      "Postal address for your company",
+      "Certified Form 18",
+      "Board resolution for bank account opening",
+      "Non-Individual TIN registration (URA)",
+      "KCCA Trading Licence application",
+    ],
+    disclaimer: "KCCA licence fees not included — paid separately to KCCA.",
+  },
 ];
+
+const BUSINESS_NAME = {
+  title: "Business Name Registration",
+  subtitle: "For sole traders & partnerships",
+  price: "300,000/=",
+  note: "Starting price — increases with workload",
+  items: [
+    "Business name search at URSB",
+    "Name reservation",
+    "Final registration and certificate",
+    "Basic compliance guidance",
+  ],
+};
 
 const DOCUMENTS = [
   "National IDs of all directors / shareholders",
@@ -83,14 +106,20 @@ const CompanyRegistration = () => {
       offers: [
         {
           "@type": "Offer",
-          name: "Company Registration (Limited Company)",
-          price: "700000",
+          name: "Company Registration Only",
+          price: "800000",
+          priceCurrency: "UGX",
+        },
+        {
+          "@type": "Offer",
+          name: "Full Business Setup",
+          price: "1000000",
           priceCurrency: "UGX",
         },
         {
           "@type": "Offer",
           name: "Business Name Registration",
-          price: "250000",
+          price: "300000",
           priceCurrency: "UGX",
         },
       ],
@@ -179,48 +208,82 @@ const CompanyRegistration = () => {
         </div>
       </section>
 
-      {/* Pricing */}
+      {/* Pricing — Company Packages */}
       <section className="border-t border-border py-16">
         <div className="container">
           <ScrollReveal>
-            <h2 className="mb-2 font-display text-2xl font-bold text-center">Pricing</h2>
+            <h2 className="mb-2 font-display text-2xl font-bold text-center">Company Registration Pricing</h2>
             <p className="mb-10 text-center text-muted-foreground">
-              Clear, upfront pricing. No hidden charges.
+              Choose company registration only, or bundle with TIN and KCCA for better value.
             </p>
           </ScrollReveal>
           <div className="mx-auto grid max-w-3xl gap-6 md:grid-cols-2">
-            {SERVICES.map((service, i) => (
-              <ScrollReveal key={service.title} delay={i * 0.15}>
+            {COMPANY_PACKAGES.map((pkg, i) => (
+              <ScrollReveal key={pkg.id} delay={i * 0.15}>
                 <div
-                  className={`h-full rounded-xl border p-6 ${
-                    service.highlight
+                  data-testid={`card-package-${pkg.id}`}
+                  className={`relative h-full rounded-xl border p-6 ${
+                    pkg.highlight
                       ? "border-primary bg-primary/5 shadow-md"
                       : "border-border bg-card"
                   }`}
                 >
-                  {service.highlight && (
+                  {pkg.label && (
                     <span className="mb-3 inline-block rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground">
-                      Most Popular
+                      {pkg.label}
                     </span>
                   )}
-                  <h3 className="font-display text-lg font-semibold">{service.title}</h3>
-                  <p className="mt-1 text-2xl font-bold text-primary">{service.price}</p>
+                  <h3 className="font-display text-lg font-semibold">{pkg.title}</h3>
+                  <p className="mt-1 text-2xl font-bold text-primary">{pkg.price}</p>
+                  <p className="mt-0.5 text-xs text-muted-foreground">{pkg.note}</p>
                   <ul className="mt-4 space-y-2">
-                    {service.items.map((item) => (
+                    {pkg.items.map((item) => (
                       <li key={item} className="flex items-start gap-2 text-sm">
                         <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                         {item}
                       </li>
                     ))}
                   </ul>
+                  {"disclaimer" in pkg && pkg.disclaimer && (
+                    <p className="mt-4 text-xs text-muted-foreground border-t border-border pt-3">
+                      * {pkg.disclaimer}
+                    </p>
+                  )}
                 </div>
               </ScrollReveal>
             ))}
           </div>
-          <ScrollReveal delay={0.2}>
-            <p className="mt-6 text-center text-sm text-muted-foreground">
-              Government filing fees (if applicable) are billed separately and disclosed upfront.
-            </p>
+
+          {/* Business Name Registration */}
+          <ScrollReveal delay={0.3}>
+            <div className="mx-auto mt-6 max-w-3xl">
+              <div
+                data-testid="card-package-business-name"
+                className="rounded-xl border border-border bg-card p-6"
+              >
+                <div className="flex flex-wrap items-start justify-between gap-4">
+                  <div className="flex items-center gap-3">
+                    <Package className="h-6 w-6 shrink-0 text-primary" />
+                    <div>
+                      <h3 className="font-display text-lg font-semibold">{BUSINESS_NAME.title}</h3>
+                      <p className="text-sm text-muted-foreground">{BUSINESS_NAME.subtitle}</p>
+                    </div>
+                  </div>
+                  <div className="text-right">
+                    <p className="text-2xl font-bold text-primary">{BUSINESS_NAME.price}</p>
+                    <p className="text-xs text-muted-foreground">{BUSINESS_NAME.note}</p>
+                  </div>
+                </div>
+                <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                  {BUSINESS_NAME.items.map((item) => (
+                    <li key={item} className="flex items-start gap-2 text-sm">
+                      <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </ScrollReveal>
         </div>
       </section>
@@ -296,6 +359,7 @@ const CompanyRegistration = () => {
               <Button
                 size="lg"
                 className="mt-6 gap-2 bg-primary-foreground text-primary hover:bg-primary-foreground/90"
+                data-testid="button-whatsapp-cta"
               >
                 <MessageCircle className="h-5 w-5" /> Chat on WhatsApp
               </Button>

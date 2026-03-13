@@ -94,8 +94,35 @@ const KCCALicences = () => {
       </div>
     </section>
 
-    {/* Process */}
+    {/* Pricing */}
     <section className="border-t border-border py-16">
+      <div className="container">
+        <ScrollReveal>
+          <h2 className="mb-2 font-display text-2xl font-bold text-center">Pricing</h2>
+          <p className="mb-10 text-center text-muted-foreground">
+            Our professional fee — starting price, increases with workload.
+          </p>
+        </ScrollReveal>
+        <ScrollReveal delay={0.1}>
+          <div
+            data-testid="card-pricing-kcca"
+            className="mx-auto max-w-md rounded-xl border border-primary bg-primary/5 p-8 text-center shadow-md"
+          >
+            <p className="font-display text-lg font-semibold">KCCA Trading Licence</p>
+            <p className="mt-2 text-3xl font-bold text-primary">From 150,000/=</p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              New applications, renewals and category changes
+            </p>
+            <p className="mt-4 text-xs text-muted-foreground border-t border-border pt-4">
+              * KCCA licence fees are not included — paid separately by the client directly to KCCA.
+            </p>
+          </div>
+        </ScrollReveal>
+      </div>
+    </section>
+
+    {/* Process */}
+    <section className="border-t border-border bg-card py-16">
       <div className="container">
         <ScrollReveal>
           <h2 className="mb-10 text-center font-display text-2xl font-bold">Simple 3-Step Process</h2>
@@ -104,7 +131,7 @@ const KCCALicences = () => {
           {[
             { step: "1", title: "Contact us", desc: "Tell us about your business and what you need." },
             { step: "2", title: "We handle everything", desc: "We prepare and submit your KCCA application." },
-            { step: "3", title: "You get your licence", desc: "Receive your trading licence without the hassle." },
+            { step: "3", title: "You get your licence", desc: "Receive your trading licence within 24 hours." },
           ].map((s, i) => (
             <ScrollReveal key={s.step} delay={i * 0.15}>
               <div className="text-center">
@@ -127,8 +154,13 @@ const KCCALicences = () => {
           <h2 className="font-display text-2xl font-bold text-primary-foreground">
             Need a KCCA trading licence?
           </h2>
+          <p className="mt-2 text-primary-foreground/80">WhatsApp us and we'll get it sorted fast.</p>
           <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-            <Button size="lg" className="mt-6 gap-2 bg-primary-foreground text-primary hover:bg-primary-foreground/90">
+            <Button
+              size="lg"
+              className="mt-6 gap-2 bg-primary-foreground text-primary hover:bg-primary-foreground/90"
+              data-testid="button-whatsapp-kcca"
+            >
               <MessageCircle className="h-5 w-5" /> Chat on WhatsApp
             </Button>
           </a>
