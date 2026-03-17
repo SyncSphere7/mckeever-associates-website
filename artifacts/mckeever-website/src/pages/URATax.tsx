@@ -53,7 +53,7 @@ const PRICING = [
   },
   {
     service: "Non-Individual TIN Registration",
-    price: "From 150,000/=",
+    price: "From 100,000/=",
     note: "For companies, partnerships and NGOs",
   },
   {
@@ -68,7 +68,7 @@ const PRICING = [
   },
   {
     service: "Tax Returns (PAYE / VAT / Income Tax)",
-    price: "From 100,000/=",
+    price: "From 50,000/=",
     note: "Per return — price increases depending on employees, transactions and data volume",
   },
 ];

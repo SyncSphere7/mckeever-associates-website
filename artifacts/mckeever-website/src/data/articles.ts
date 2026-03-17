@@ -146,7 +146,6 @@ export const ARTICLES: Article[] = [
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
           ["Company Registration Only", "UGX 450,000"],
-          ["Full Business Setup (Company + TIN + KCCA Application)", "UGX 650,000"],
           ["Business Name Registration", "UGX 200,000"],
         ],
       },
@@ -288,7 +287,6 @@ export const ARTICLES: Article[] = [
         rows: [
           ["Business Name Registration", "UGX 200,000"],
           ["Company Registration Only", "UGX 450,000"],
-          ["Full Business Setup (Company + TIN + KCCA)", "UGX 650,000"],
         ],
       },
       {
@@ -696,7 +694,7 @@ export const ARTICLES: Article[] = [
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
           ["Individual TIN Registration", "UGX 50,000"],
-          ["Non-Individual TIN Registration (Company)", "UGX 150,000"],
+          ["Non-Individual TIN Registration (Company)", "UGX 100,000"],
         ],
       },
       {
@@ -828,9 +826,9 @@ export const ARTICLES: Article[] = [
         type: "table",
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
-          ["Non-Individual TIN Registration", "UGX 150,000"],
-          ["Monthly Tax Returns (VAT, PAYE, WHT)", "UGX 100,000 per return type"],
-          ["Annual Income Tax Return", "UGX 150,000"],
+          ["Non-Individual TIN Registration", "UGX 100,000"],
+          ["Monthly Tax Returns (VAT, PAYE, WHT)", "UGX 50,000 per return type"],
+          ["Annual Income Tax Return", "UGX 50,000"],
           ["EFRIS Registration", "UGX 200,000"],
         ],
       },
@@ -977,7 +975,7 @@ export const ARTICLES: Article[] = [
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
           ["VAT Registration", "UGX 150,000"],
-          ["Monthly VAT Return Filing", "UGX 100,000 per month"],
+          ["Monthly VAT Return Filing", "UGX 50,000 per month"],
           ["EFRIS Registration", "UGX 200,000"],
         ],
       },
@@ -1109,8 +1107,8 @@ export const ARTICLES: Article[] = [
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
           ["PAYE Registration", "UGX 100,000"],
-          ["Monthly PAYE Return Filing", "UGX 100,000 per month"],
-          ["Annual PAYE Reconciliation Return", "UGX 150,000"],
+          ["Monthly PAYE Return Filing", "UGX 50,000 per month"],
+          ["Annual PAYE Reconciliation Return", "UGX 50,000"],
         ],
       },
       {
@@ -1228,7 +1226,7 @@ export const ARTICLES: Article[] = [
         type: "table",
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
-          ["Monthly Withholding Tax Return Filing", "UGX 100,000 per month"],
+          ["Monthly Withholding Tax Return Filing", "UGX 50,000 per month"],
           ["WHT compliance review and catch-up", "Contact us for quotation"],
         ],
       },
@@ -1370,8 +1368,8 @@ export const ARTICLES: Article[] = [
         type: "table",
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
-          ["Annual Income Tax Return (company or individual)", "UGX 150,000"],
-          ["Provisional Tax Return", "UGX 100,000"],
+          ["Annual Income Tax Return (company or individual)", "UGX 50,000"],
+          ["Provisional Tax Return", "UGX 50,000"],
           ["Tax Amnesty assessment and filing", "Contact us for quotation"],
         ],
       },
@@ -1803,8 +1801,8 @@ export const ARTICLES: Article[] = [
         type: "table",
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
-          ["New KCCA Trading Licence Application", "UGX 150,000"],
-          ["Annual Licence Renewal", "UGX 150,000"],
+          ["New KCCA Trading Licence Application", "UGX 100,000"],
+          ["Annual Licence Renewal", "UGX 100,000"],
         ],
       },
       {

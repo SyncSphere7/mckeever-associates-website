@@ -109,7 +109,7 @@ const KCCALicences = () => {
             className="mx-auto max-w-md rounded-xl border border-primary bg-primary/5 p-8 text-center shadow-md"
           >
             <p className="font-display text-lg font-semibold">KCCA Trading Licence</p>
-            <p className="mt-2 text-3xl font-bold text-primary">From 150,000/=</p>
+            <p className="mt-2 text-3xl font-bold text-primary">From 100,000/=</p>
             <p className="mt-2 text-sm text-muted-foreground">
               New applications, renewals and category changes
             </p>

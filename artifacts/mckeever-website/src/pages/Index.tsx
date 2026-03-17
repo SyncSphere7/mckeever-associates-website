@@ -20,7 +20,7 @@ const SERVICES = [
     icon: Building2,
     title: "Company Registration",
     price: "From 450,000/=",
-    description: "Local company incorporation with URSB — includes postal address, certified Form 18 and board resolution. Full Business Setup bundle from 650,000/=. Foreign company registration available — price on request.",
+    description: "Local company incorporation with URSB — includes postal address, certified Form 18 and board resolution. Foreign company registration available — price on request.",
     link: "/company-registration",
   },
   {
@@ -33,7 +33,7 @@ const SERVICES = [
   {
     icon: Store,
     title: "KCCA Trading Licences",
-    price: "From 150,000/=",
+    price: "From 100,000/=",
     description: "New licence applications, renewals and category changes for businesses in Kampala. KCCA licence fee paid separately.",
     link: "/kcca-licences",
   },

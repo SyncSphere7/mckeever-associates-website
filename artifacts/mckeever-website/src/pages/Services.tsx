@@ -11,7 +11,7 @@ const Services = () => {
   useSEO({
     title: "Services & Pricing — Company Registration, URA Tax & KCCA Licences | Mckeever & Associates",
     description:
-      "Clear upfront pricing for Ugandan local company registration (from UGX 450,000), business name registration (from UGX 200,000), foreign company registration (on request), URA TIN, EFRIS, tax returns, and KCCA trading licences. Mckeever & Associates, Kampala.",
+      "Clear upfront pricing for Ugandan local company registration (from UGX 450,000), business name registration (from UGX 200,000), foreign company registration (on request), URA TIN registration from UGX 50,000, EFRIS, tax returns from UGX 50,000, and KCCA trading licences from UGX 100,000. Mckeever & Associates, Kampala.",
     path: "/services",
   });
 
@@ -37,7 +37,7 @@ const Services = () => {
           <p className="mb-1 text-muted-foreground">Company and business name registration with the Uganda Registration Services Bureau.</p>
           <p className="mb-8 text-sm font-medium text-primary">Prices shown below are for Ugandan local companies. Foreign company registration is available — price on request.</p>
         </ScrollReveal>
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           <ScrollReveal delay={0.1}>
             <Card className="h-full">
               <CardContent className="p-6">
@@ -61,35 +61,6 @@ const Services = () => {
           </ScrollReveal>
 
           <ScrollReveal delay={0.2}>
-            <Card className="h-full border-primary bg-primary/5 shadow-md">
-              <CardContent className="p-6">
-                <span className="mb-3 inline-block rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground">
-                  Best Value — Save 100,000/=
-                </span>
-                <h3 className="font-display text-xl font-semibold">Full Business Setup</h3>
-                <p className="mt-1 text-2xl font-bold text-primary">From 650,000/=</p>
-                <p className="text-xs text-muted-foreground">Normally 750,000/= if bought separately</p>
-                <ul className="mt-4 space-y-2">
-                  {[
-                    "Everything in Company Registration",
-                    "Postal address & certified Form 18",
-                    "Board resolution for bank account",
-                    "Non-Individual TIN (URA)",
-                    "KCCA Trading Licence application",
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-2 text-sm">
-                      <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> {item}
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-4 text-xs text-muted-foreground border-t border-border pt-3">
-                  * KCCA licence fees not included — paid separately to KCCA.
-                </p>
-              </CardContent>
-            </Card>
-          </ScrollReveal>
-
-          <ScrollReveal delay={0.3}>
             <Card className="h-full">
               <CardContent className="p-6">
                 <h3 className="font-display text-xl font-semibold">Business Name Registration</h3>
@@ -156,10 +127,10 @@ const Services = () => {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {[
             { service: "Individual TIN", price: "From 50,000/=" },
-            { service: "Non-Individual TIN", price: "From 150,000/=" },
+            { service: "Non-Individual TIN", price: "From 100,000/=" },
             { service: "EFRIS Registration", price: "From 200,000/=" },
             { service: "EFRIS Receipt / Invoice", price: "From 100,000/= per issuance" },
-            { service: "Tax Returns (PAYE / VAT / Income Tax)", price: "From 100,000/=" },
+            { service: "Tax Returns (PAYE / VAT / Income Tax)", price: "From 50,000/=" },
           ].map((item, i) => (
             <ScrollReveal key={item.service} delay={i * 0.08}>
               <div className="flex items-center justify-between rounded-lg border border-border bg-background px-5 py-4">
@@ -192,7 +163,7 @@ const Services = () => {
         <ScrollReveal delay={0.1}>
           <div className="inline-flex flex-wrap items-center justify-between rounded-lg border border-border bg-card px-6 py-4 gap-8">
             <p className="font-medium">KCCA Trading Licence (all types)</p>
-            <p className="text-lg font-bold text-primary">From 150,000/=</p>
+            <p className="text-lg font-bold text-primary">From 100,000/=</p>
           </div>
           <p className="mt-2 text-sm text-muted-foreground">* KCCA licence fees not included — paid separately to KCCA.</p>
         </ScrollReveal>

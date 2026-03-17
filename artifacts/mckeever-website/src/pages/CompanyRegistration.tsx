@@ -24,23 +24,6 @@ const COMPANY_PACKAGES = [
       "Board resolution for bank account opening",
     ],
   },
-  {
-    id: "full-setup",
-    label: "Best Value — Save 100,000/=",
-    title: "Full Business Setup",
-    price: "650,000/=",
-    note: "Normally 750,000/= if bought separately",
-    highlight: true,
-    items: [
-      "Everything in Company Registration",
-      "Postal address for your company",
-      "Certified Form 18",
-      "Board resolution for bank account opening",
-      "Non-Individual TIN registration (URA)",
-      "KCCA Trading Licence application",
-    ],
-    disclaimer: "KCCA licence fees not included — paid separately to KCCA.",
-  },
 ];
 
 const BUSINESS_NAME = {
@@ -110,21 +93,14 @@ const CompanyRegistration = () => {
         {
           "@type": "Offer",
           name: "Local Company Registration Only",
-          price: "800000",
+          price: "450000",
           priceCurrency: "UGX",
           description: "Includes postal address, certified Form 18, board resolution for bank account opening.",
         },
         {
           "@type": "Offer",
-          name: "Full Business Setup (Local Company)",
-          price: "1000000",
-          priceCurrency: "UGX",
-          description: "Company registration + Non-Individual TIN + KCCA Trading Licence application. KCCA licence fees not included.",
-        },
-        {
-          "@type": "Offer",
           name: "Business Name Registration",
-          price: "300000",
+          price: "200000",
           priceCurrency: "UGX",
           description: "For sole traders and partnerships registered with URSB.",
         },
