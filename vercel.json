@@ -1,0 +1,6 @@
+{
+  "buildCommand": "pnpm --filter @workspace/mckeever-website run build",
+  "outputDirectory": "artifacts/mckeever-website/dist/public",
+  "installCommand": "pnpm install",
+  "framework": null
+}
