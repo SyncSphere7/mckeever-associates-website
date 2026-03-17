@@ -19,9 +19,7 @@ const COMPANY_PACKAGES = [
       "All statutory incorporation forms",
       "Filing through the URSB OBRS portal",
       "Follow-up until certificate of incorporation",
-      "Postal address for your company",
-      "Certified Form 18",
-      "Board resolution for bank account opening",
+      "Beneficial ownership form filing",
     ],
   },
 ];
