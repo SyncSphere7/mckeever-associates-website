@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Mckeever & Associates"
+version = "1.0.0"
+id = "artifacts/mckeever-website"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 22018
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/mckeever-website run dev"
+
+[services.env]
+PORT = "22018"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/mckeever-website", "run", "build"]
+publicDir = "artifacts/mckeever-website/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
