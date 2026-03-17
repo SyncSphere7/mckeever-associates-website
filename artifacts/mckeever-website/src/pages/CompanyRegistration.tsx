@@ -232,11 +232,6 @@ const CompanyRegistration = () => {
                       </li>
                     ))}
                   </ul>
-                  {"disclaimer" in pkg && pkg.disclaimer && (
-                    <p className="mt-4 text-xs text-muted-foreground border-t border-border pt-3">
-                      * {pkg.disclaimer}
-                    </p>
-                  )}
                 </div>
               </ScrollReveal>
             ))}
