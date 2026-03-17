@@ -10,7 +10,7 @@ const COMPANY_PACKAGES = [
     id: "company-only",
     label: null,
     title: "Company Registration Only",
-    price: "800,000/=",
+    price: "450,000/=",
     note: "Starting price — increases with workload",
     highlight: false,
     items: [
@@ -28,8 +28,8 @@ const COMPANY_PACKAGES = [
     id: "full-setup",
     label: "Best Value — Save 100,000/=",
     title: "Full Business Setup",
-    price: "1,000,000/=",
-    note: "Normally 1,100,000/= if bought separately",
+    price: "650,000/=",
+    note: "Normally 750,000/= if bought separately",
     highlight: true,
     items: [
       "Everything in Company Registration",
@@ -46,7 +46,7 @@ const COMPANY_PACKAGES = [
 const BUSINESS_NAME = {
   title: "Business Name Registration",
   subtitle: "For sole traders & partnerships",
-  price: "300,000/=",
+  price: "200,000/=",
   note: "Starting price — increases with workload",
   items: [
     "Business name search at URSB",
@@ -90,7 +90,7 @@ const CompanyRegistration = () => {
   useSEO({
     title: "Company Registration Uganda — Local & Foreign Company Incorporation | Mckeever & Associates",
     description:
-      "Register a local or foreign company in Uganda with Mckeever & Associates. URSB incorporation, business name registration, postal address, certified Form 18 and board resolution. Local companies from UGX 800,000. Foreign company registration quoted on request.",
+      "Register a local or foreign company in Uganda with Mckeever & Associates. URSB incorporation, business name registration, postal address, certified Form 18 and board resolution. Local companies from UGX 450,000. Foreign company registration quoted on request.",
     path: "/company-registration",
     structuredData: {
       "@context": "https://schema.org",

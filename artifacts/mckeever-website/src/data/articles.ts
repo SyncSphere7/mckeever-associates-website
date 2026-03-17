@@ -145,9 +145,9 @@ export const ARTICLES: Article[] = [
         type: "table",
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
-          ["Company Registration Only", "UGX 800,000"],
-          ["Full Business Setup (Company + TIN + KCCA Application)", "UGX 1,000,000"],
-          ["Business Name Registration", "UGX 300,000"],
+          ["Company Registration Only", "UGX 450,000"],
+          ["Full Business Setup (Company + TIN + KCCA Application)", "UGX 650,000"],
+          ["Business Name Registration", "UGX 200,000"],
         ],
       },
       {
@@ -191,7 +191,7 @@ export const ARTICLES: Article[] = [
       {
         type: "ul",
         items: [
-          "Cheaper and faster to register — from UGX 300,000 with Mckeever & Associates",
+          "Cheaper and faster to register — from UGX 200,000 with Mckeever & Associates",
           "Simpler administration with fewer ongoing obligations",
           "You personally own all profits — and all debts",
           "If the business cannot pay its debts, your personal assets (savings, property) can be used to settle them",
@@ -213,7 +213,7 @@ export const ARTICLES: Article[] = [
           "More credible with banks, investors, and large corporate or institutional clients",
           "Required for most government tenders and formal procurement processes",
           "Can have multiple shareholders — easier to bring in partners or investors formally",
-          "Registration from UGX 800,000 with Mckeever & Associates, including postal address and bank account resolution",
+          "Registration from UGX 450,000 with Mckeever & Associates, including postal address and bank account resolution",
           "Must file Annual Returns with URSB every year within 42 days of your Annual General Meeting",
         ],
       },
@@ -232,7 +232,7 @@ export const ARTICLES: Article[] = [
           ["Credibility for tenders and loans", "Lower", "Higher"],
           ["Beneficial ownership filing required", "No", "Yes — mandatory under 2022 Act"],
           ["Complexity of ongoing administration", "Low", "Medium"],
-          ["Mckeever & Associates fee (from)", "UGX 300,000", "UGX 800,000"],
+          ["Mckeever & Associates fee (from)", "UGX 200,000", "UGX 450,000"],
         ],
       },
       {
@@ -286,9 +286,9 @@ export const ARTICLES: Article[] = [
         type: "table",
         headers: ["Service", "Our Fee (Starting From)"],
         rows: [
-          ["Business Name Registration", "UGX 300,000"],
-          ["Company Registration Only", "UGX 800,000"],
-          ["Full Business Setup (Company + TIN + KCCA)", "UGX 1,000,000"],
+          ["Business Name Registration", "UGX 200,000"],
+          ["Company Registration Only", "UGX 450,000"],
+          ["Full Business Setup (Company + TIN + KCCA)", "UGX 650,000"],
         ],
       },
       {

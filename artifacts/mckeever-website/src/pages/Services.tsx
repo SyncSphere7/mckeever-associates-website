@@ -11,7 +11,7 @@ const Services = () => {
   useSEO({
     title: "Services & Pricing — Company Registration, URA Tax & KCCA Licences | Mckeever & Associates",
     description:
-      "Clear upfront pricing for Ugandan local company registration (from UGX 800,000), business name registration, foreign company registration (on request), URA TIN, EFRIS, tax returns, and KCCA trading licences. Mckeever & Associates, Kampala.",
+      "Clear upfront pricing for Ugandan local company registration (from UGX 450,000), business name registration (from UGX 200,000), foreign company registration (on request), URA TIN, EFRIS, tax returns, and KCCA trading licences. Mckeever & Associates, Kampala.",
     path: "/services",
   });
 
@@ -42,7 +42,7 @@ const Services = () => {
             <Card className="h-full">
               <CardContent className="p-6">
                 <h3 className="font-display text-xl font-semibold">Company Registration Only</h3>
-                <p className="mt-1 text-2xl font-bold text-primary">From 800,000/=</p>
+                <p className="mt-1 text-2xl font-bold text-primary">From 450,000/=</p>
                 <ul className="mt-4 space-y-2">
                   {[
                     "Name search & reservation",
@@ -67,8 +67,8 @@ const Services = () => {
                   Best Value — Save 100,000/=
                 </span>
                 <h3 className="font-display text-xl font-semibold">Full Business Setup</h3>
-                <p className="mt-1 text-2xl font-bold text-primary">From 1,000,000/=</p>
-                <p className="text-xs text-muted-foreground">Normally 1,100,000/= if bought separately</p>
+                <p className="mt-1 text-2xl font-bold text-primary">From 650,000/=</p>
+                <p className="text-xs text-muted-foreground">Normally 750,000/= if bought separately</p>
                 <ul className="mt-4 space-y-2">
                   {[
                     "Everything in Company Registration",
@@ -94,7 +94,7 @@ const Services = () => {
               <CardContent className="p-6">
                 <h3 className="font-display text-xl font-semibold">Business Name Registration</h3>
                 <p className="text-sm text-muted-foreground">Sole traders & partnerships</p>
-                <p className="mt-1 text-2xl font-bold text-primary">From 300,000/=</p>
+                <p className="mt-1 text-2xl font-bold text-primary">From 200,000/=</p>
                 <ul className="mt-4 space-y-2">
                   {[
                     "Business name search at URSB",

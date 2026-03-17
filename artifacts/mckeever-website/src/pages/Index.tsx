@@ -12,15 +12,15 @@ const SERVICES = [
   {
     icon: FileText,
     title: "Business Name Registration",
-    price: "From 300,000/=",
+    price: "From 200,000/=",
     description: "Register your business name with URSB for sole traders and partnerships. We handle the name search, reservation and final registration.",
     link: "/company-registration",
   },
   {
     icon: Building2,
     title: "Company Registration",
-    price: "From 800,000/=",
-    description: "Local company incorporation with URSB — includes postal address, certified Form 18 and board resolution. Full Business Setup bundle from 1,000,000/=. Foreign company registration available — price on request.",
+    price: "From 450,000/=",
+    description: "Local company incorporation with URSB — includes postal address, certified Form 18 and board resolution. Full Business Setup bundle from 650,000/=. Foreign company registration available — price on request.",
     link: "/company-registration",
   },
   {
@@ -73,7 +73,7 @@ const Index = () => {
   useSEO({
     title: "Company Registration & Tax Compliance in Uganda | Mckeever & Associates",
     description:
-      "Mckeever & Associates helps Ugandan entrepreneurs and foreign investors with URSB company registration, URA TIN, EFRIS, tax returns, and KCCA trading licences. Local companies from UGX 800,000. Foreign company registration quoted on request. Based in Kampala.",
+      "Mckeever & Associates helps Ugandan entrepreneurs and foreign investors with URSB company registration, URA TIN, EFRIS, tax returns, and KCCA trading licences. Local companies from UGX 450,000. Foreign company registration quoted on request. Based in Kampala.",
     path: "/",
   });
 
